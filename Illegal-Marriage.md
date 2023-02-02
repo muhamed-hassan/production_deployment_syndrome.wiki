@@ -6,6 +6,6 @@ Which means no harm for all involved parties in the contract and there is a puni
 
 ***
 
-**Legal marriage** is built on a mature mutual acceptance from both parties (groom and bride) via the approval of a counselor, usually a bride's father or something similar like an uncle if he is dead to test a man's qualities then a visit to the entire family of the bride AKA father and mother. 
+**Legal marriage** is built on a mature mutual acceptance from both parties (groom and bride) for a long term healthy stable relationship without crossing the boundaries of each other as privacy via the approval of a counselor, usually a bride's father or something similar like an uncle if he is dead to test a man's qualities then a visit to the entire family of the bride AKA father and mother. 
 
 Later a legal contract is made to grant both parties (groom and bride) rights.

@@ -15,3 +15,7 @@ Later a legal [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) is ma
 Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ in the below text before deciding to build a legal family.
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 21 ) And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought. [Sura Ar-Room - Aya 21]`
+
+***
+
+# [Ignorance](https://en.wikipedia.org/wiki/Ignorance) is a [terror phenomena](https://en.wikipedia.org/wiki/Terrorism) which shall be eliminated upon identification via spreading [education](https://en.wikipedia.org/wiki/Education) [worldwide](https://en.wikipedia.org/wiki/Earth) via [Government](https://en.wikipedia.org/wiki/Government)s.

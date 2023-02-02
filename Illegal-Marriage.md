@@ -9,3 +9,7 @@ Which means no harm for all involved parties in the contract and there is a puni
 **Legal marriage** is built on a mature mutual acceptance from both parties (groom and bride) for a long term healthy stable relationship to have a kids upon an agreement AKA a family without crossing the boundaries of each other as privacy via the approval of a counselor, usually a bride's father or something similar like an uncle if he is dead to test a man's qualities then a visit to the entire family of the bride AKA father and mother. 
 
 Later a legal contract is made to grant both parties (groom and bride) rights.
+
+Just think a bit for both males and females in the below text before deciding to build a legal family.
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 21 ) And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought. [Sura Ar-Room - Aya 21]`

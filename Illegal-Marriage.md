@@ -1,14 +1,14 @@
-**Illegal marriage** because the marriage contract is invalid due to both contract parties (groom and bride) are forced to do so and they're not educated enough to resist such force.
+**Illegal marriage** because the marriage contract 📄 🖊 is invalid due to both contract parties (groom and bride) are forced to do so and they're not educated enough to resist such force.
 
-Any contract in the world shall be defined according this formula: **Justice = Causality + Damage Effect**
+Any contract 📄 🖊 in the world shall be defined according this formula: **Justice = Causality + Damage Effect**
 
-Which means no harm for all involved parties in the contract and there is a punishment that shall happen in the [court 👨‍⚖️ 📝 ⚖](https://en.wikipedia.org/wiki/Justice) after reporting the incident to the #security_authorities 🕵 👮 🚔 🚨 due to the damage effect on the hurt party.
+Which means no harm for all involved parties in the contract 📄 🖊 and there is a punishment that shall happen in the [court 👨‍⚖️ 📝 ⚖](https://en.wikipedia.org/wiki/Justice) after reporting the incident to the #security_authorities 🕵 👮 🚔 🚨 due to the damage effect on the hurt party.
 
 ***
 
 **Legal marriage** is built on a [mature](https://en.wikipedia.org/wiki/Maturity_(psychological)) 🧠 ❤ mutual acceptance ✅ 💯 from both parties (groom and bride) for a long term healthy stable relationship to have a kids 👶 upon an agreement AKA a family 👨‍👩‍👧‍👦 without crossing the boundaries of each other as [privacy](https://en.wikipedia.org/wiki/Privacy) 🛡 via the approval ✅ 📝 of a counselor, usually a bride's father 🧔 or something similar like an uncle 👨 if he is dead ⚰ to test a man's qualities then a visit to the entire family 👨‍👩‍👧‍👦 of the bride AKA father and mother. 
 
-Later a legal contract is made to grant both parties (groom and bride) rights.
+Later a legal contract 📄 🖊 is made to grant both parties (groom and bride) rights.
 
 Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ in the below text before deciding to build a legal family.
 

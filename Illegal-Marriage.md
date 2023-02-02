@@ -1,0 +1,1 @@
+**Illegal marriage** because the marriage contract is invalid due to both contract parties (groom and bride) are forced to do so and they're not educated enough to resist such force.

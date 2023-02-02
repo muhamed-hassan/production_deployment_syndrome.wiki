@@ -18,4 +18,4 @@ Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and
 
 ***
 
-# [Ignorance](https://en.wikipedia.org/wiki/Ignorance) is a [terror phenomena](https://en.wikipedia.org/wiki/Terrorism) which shall be eliminated upon identification via spreading [education](https://en.wikipedia.org/wiki/Education) [worldwide](https://en.wikipedia.org/wiki/Earth) via [Government](https://en.wikipedia.org/wiki/Government)s.
+# [Ignorance](https://en.wikipedia.org/wiki/Ignorance) 🤡 🙀 is a [terror phenomena](https://en.wikipedia.org/wiki/Terrorism) which shall be eliminated upon identification via spreading [education](https://en.wikipedia.org/wiki/Education) [worldwide](https://en.wikipedia.org/wiki/Earth) via [Government](https://en.wikipedia.org/wiki/Government)s.

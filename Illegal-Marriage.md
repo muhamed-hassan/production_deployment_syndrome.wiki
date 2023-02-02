@@ -3,3 +3,7 @@
 Any contract in the world shall be defined according this formula: **Justice = Causality + Damage Effect**
 
 Which means no harm for all involved parties in the contract and there is a punishment that shall happen in the court after reporting the incident to the #security_authorities due to the damage effect on the hurt party.
+
+***
+
+Legal marriage is built on a mature mutual acceptance from both parties (groom and bride) via the approval of a counselor, usually a bride's father or something similar like an uncle if he is did to test a man's qualities then a visit to the entire family of the bride AKA father and mother. 

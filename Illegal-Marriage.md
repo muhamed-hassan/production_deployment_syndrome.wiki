@@ -10,6 +10,6 @@ Which means no harm for all involved parties in the contract and there is a puni
 
 Later a legal contract is made to grant both parties (groom and bride) rights.
 
-Just think a bit for both males and females in the below text before deciding to build a legal family.
+Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ in the below text before deciding to build a legal family.
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 21 ) And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought. [Sura Ar-Room - Aya 21]`

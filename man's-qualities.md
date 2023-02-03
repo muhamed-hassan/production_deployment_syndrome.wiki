@@ -6,7 +6,7 @@
 
 ***
 
-Start an open discussion that exposes life skills implicitly which determines if he is a **MAN 🧠 💪** can start a healthy stable family 👨‍👩‍👧‍👦 or an asshole came from an [illegal family](https://en.wikipedia.org/wiki/Prostitution).
+Start an open discussion that exposes life skills implicitly which determines if he is a **MAN 🧠 💪** can start a healthy stable family 👨‍👩‍👧‍👦 or an [asshole 🤡](https://en.wikipedia.org/wiki/Joker_(character)) came from an [illegal family](https://en.wikipedia.org/wiki/Prostitution).
 
 ## Life skills ([Soft Skills](https://en.wikipedia.org/wiki/Soft_skills)): 
 

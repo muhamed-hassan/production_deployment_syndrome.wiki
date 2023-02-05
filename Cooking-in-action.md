@@ -8,3 +8,11 @@ First of all you need to know the raw materials you're about to combine ➕ to m
 * Alkaline substances
   - [Cooking Oil](https://en.wikipedia.org/wiki/Cooking_oil)
   - [Ghee](https://en.wikipedia.org/wiki/Ghee)
+
+***
+
+The `next state` is preparing the meal via kitchen tools as knives 🔪.
+
+***
+
+The `next state` is using fire 🔥 through cooker to cook the meal properly.

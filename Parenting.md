@@ -6,7 +6,7 @@
 
 ### [Baby](https://en.wikipedia.org/wiki/Infant) caring 👶 🍼 from its mother and father ONLY without any **external interference 🛡 ⛔ 🚫**:
 
-* custom made milk NOT breast feeding
+* custom made milk 🍼 NOT breast feeding
 * protective wear for outputs of digestive system
 * moderate room temperature
 * noise isolation

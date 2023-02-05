@@ -7,3 +7,4 @@ First of all you need to know the raw materials you're about to combine ➕ to m
 * [Water](https://en.wikipedia.org/wiki/Water) 💧
 * Alkaline substances
   - [Cooking Oil](https://en.wikipedia.org/wiki/Cooking_oil)
+  - [Ghee](https://en.wikipedia.org/wiki/Ghee)

@@ -20,7 +20,7 @@ Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 21 ) And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought. [Sura Ar-Room - Aya 21]`
 
-> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 222 ) And they ask you about menstruation. Say, "It is harm, so keep away from wives during menstruation. And do not approach them until they are pure. And when they have purified themselves, then come to them from where Allah has ordained for you. Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."` [Sura Al-Baqara - Aya 222]
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 222 ) And they ask you about `[`menstruation`](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene)`. Say, "It is harm, so keep away from wives during `[`menstruation`](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene)`. And do not approach them until they are pure. And when they have purified themselves, then come to them from where Allah has ordained for you. Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."` [Sura Al-Baqara - Aya 222]
 
 ***
 

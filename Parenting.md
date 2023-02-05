@@ -20,7 +20,7 @@
 
 ### For managing kids production, Just check the below references for more details: 
 
-* The female has to take an anti-pregnancy tablets, however it doesn't affect the sexual relationship with her husband 
+* The [female ♀️](https://en.wikipedia.org/wiki/Female) has to take an anti-pregnancy tablets, however it doesn't affect the sexual relationship with her [husband ♂️](https://en.wikipedia.org/wiki/Male)
 
 * The recommended period between each kid is **5 years**, so each kid can take a reasonable amount of care
   - Always teach the elder kid supporting the parents in helping the younger ones

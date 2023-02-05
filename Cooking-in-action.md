@@ -11,7 +11,7 @@ First of all you need to know the raw materials you're about to combine ➕ to m
 
 ***
 
-The `next state` is preparing the meal via kitchen tools as knives 🔪.
+The `next state` is preparing the meal via [kitchen](https://en.wikipedia.org/wiki/Kitchen) tools as knives 🔪.
 
 ***
 

@@ -1,7 +1,7 @@
-First of all you need to know the raw materials you're about to combine to make an eatable meal.
+First of all you need to know the raw materials you're about to combine ➕ to make an eatable meal 🍽 💯 ✅.
 
-* [Vegetables](https://en.wikipedia.org/wiki/Vegetable)
-* Meats ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆)
+* [Vegetables](https://en.wikipedia.org/wiki/Vegetable) 🍋 🍅 🍆 🥔 🥕 🌶
+* Meats 🍖 🍗 🥩 ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆)
 * Spices
 * Salt
 * [Water](https://en.wikipedia.org/wiki/Water)

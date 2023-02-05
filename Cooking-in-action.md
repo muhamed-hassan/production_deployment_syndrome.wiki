@@ -2,7 +2,7 @@ First of all you need to know the raw materials you're about to combine ➕ to m
 
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) 🍋 🍅 🍆 🥔 🥕 🌶
 * Meats 🍖 🍗 🥩 ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆)
-* Spices
+* [Spices](https://en.wikipedia.org/wiki/Spice)
 * [Salt](https://en.wikipedia.org/wiki/List_of_edible_salts)
 * [Water](https://en.wikipedia.org/wiki/Water) 💧
 * Alkaline substances

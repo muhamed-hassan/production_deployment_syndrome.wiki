@@ -14,3 +14,4 @@
 * providing safe area for self-movement to build the [tissues of its muscles](https://en.wikipedia.org/wiki/Muscular_system) gradually 
 * room with safe rubber walls that can absorb hits
 * not looking to special body part during bathing 🚿 or cleaning to raise it on maintaining privacy
+* let it sleep upon need in a calm dark area

@@ -7,7 +7,7 @@
 ### [Baby](https://en.wikipedia.org/wiki/Infant) caring 👶 🍼 from its mother and father ONLY without any **external interference 🛡 ⛔ 🚫**:
 
 * [Custom made milk 🍼](https://en.wikipedia.org/wiki/Infant_formula) NOT [breast feeding](https://en.wikipedia.org/wiki/Breast) 🛡 ⛔ 🚫
-* Protective wear for outputs of digestive system
+* Protective wear for outputs of [digestive system](https://en.wikipedia.org/wiki/Human_digestive_system)
 * Moderate room temperature 🌡
 * Noise isolation 🔇 🔕
 * A lot of self-toys for brain 🧠 and senses building purposes without intervention unless there is a need

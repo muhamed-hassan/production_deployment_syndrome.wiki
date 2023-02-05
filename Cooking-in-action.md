@@ -1,8 +1,8 @@
 First of all you need to know the raw materials you're about to combine to make an eatable meal.
 
-* Vegetables
-* Meats
+* [Vegetables](https://en.wikipedia.org/wiki/Vegetable)
+* Meats ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆)
 * Spices
-* salt
-* Water
+* Salt
+* [Water](https://en.wikipedia.org/wiki/Water)
 * Alkaline substances

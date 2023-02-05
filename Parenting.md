@@ -13,7 +13,7 @@
 * A lot of self-toys for [brain 🧠](https://en.wikipedia.org/wiki/Human_brain) and [senses](https://en.wikipedia.org/wiki/Sense) building purposes without intervention unless there is a need
 * Providing safe area for self-movement to build the [tissues of its muscles](https://en.wikipedia.org/wiki/Muscular_system) gradually 
 * Room with safe rubber walls that can absorb hits
-* Not looking to special body parts during bathing 🚿 or cleaning to raise it on maintaining its privacy
+* Not looking to **special body parts** during bathing 🚿 or cleaning to raise it on maintaining its privacy
 * Let it sleep upon need in a calm dark area
 
 ***

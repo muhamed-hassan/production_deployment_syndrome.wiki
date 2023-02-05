@@ -30,7 +30,7 @@ Start an open discussion that exposes life skills implicitly which determines if
 
 * [Brainstorming](https://en.wikipedia.org/wiki/Brainstorming)
 
-* How to admit mistakes to be resolved later via the future family (husband and wife) without external interference AKA [maturity](https://en.wikipedia.org/wiki/Maturity_(psychological)) without having this [mental disorder](https://en.wikipedia.org/wiki/Immature_personality_disorder).
+* How to admit mistakes to be resolved later via the future family (husband and wife) without external interference 🛡 ⛔ 🚫 AKA [maturity](https://en.wikipedia.org/wiki/Maturity_(psychological)) without having this [mental disorder](https://en.wikipedia.org/wiki/Immature_personality_disorder).
 
 * [Business etiquette](https://en.wikipedia.org/wiki/Work_etiquette)
 

@@ -12,4 +12,4 @@
 * noise isolation 🔇 🔕
 * a lot of self-toys for brain and senses building purposes without intervention unless there is a need
 * room with safe rubber walls that can absorb hits
-* not looking to special body part during pathing or cleaning to raise it on maintaining privacy
+* not looking to special body part during bathing 🚿 or cleaning to raise it on maintaining privacy

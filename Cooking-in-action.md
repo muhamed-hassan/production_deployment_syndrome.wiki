@@ -6,3 +6,4 @@ First of all you need to know the raw materials you're about to combine ➕ to m
 * [Salt](https://en.wikipedia.org/wiki/List_of_edible_salts)
 * [Water](https://en.wikipedia.org/wiki/Water) 💧
 * Alkaline substances
+  - [Cooking Oil](https://en.wikipedia.org/wiki/Cooking_oil)

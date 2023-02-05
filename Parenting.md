@@ -6,4 +6,10 @@
 
 ### [Baby](https://en.wikipedia.org/wiki/Infant) caring 👶 🍼 from its mother and father ONLY without any **external interference 🛡 ⛔ 🚫**:
 
-TODO ...
+* custom made milk NOT breast feeding
+* protective wear for outputs of digestive system
+* moderate room temperature
+* noise isolation
+* a lot of self-toys for brain and senses building purposes without intervention unless there is a need
+* room with safe rubber walls that can absorb hits
+* not looking to special body part during pathing or cleaning to raise it on maintaining privacy

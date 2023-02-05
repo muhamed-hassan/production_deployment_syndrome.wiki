@@ -23,7 +23,7 @@
 
 * The [female ♀️](https://en.wikipedia.org/wiki/Female) has to take an anti-pregnancy tablets 💊 **after each sexual session 🛏** with her [husband ♂️](https://en.wikipedia.org/wiki/Male) to prevent creating a [zygote](https://en.wikipedia.org/wiki/Zygote) inside her [womb](https://en.wikipedia.org/wiki/Uterus) 
 
-* The recommended period between each kid is **5 years**, so each kid can take a reasonable amount ⌛ of care
+* The recommended period between each kid is **5 years**, so each kid can take a reasonable amount ⌛ of [care](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/kids-care)
   - Always teach the elder kid supporting the parents in helping the younger ones
 
 * References:

@@ -15,3 +15,16 @@
 * Room with safe rubber walls that can absorb hits
 * Not looking to special body parts during bathing 🚿 or cleaning to raise it on maintaining its privacy
 * Let it sleep upon need in a calm dark area
+
+***
+
+### For managing kids production, Just check the below references for more details: 
+
+* The female has to take an anti-pregnancy tablets, however it doesn't affect the sexual relationship with her husband 
+
+* The recommended period between each kid is **5 years**, so each one can take a reasonable amount of care
+  - Always teach the elder kid supporting the parents in helping the younger ones
+
+* References:
+  - [Birth Control](https://en.wikipedia.org/wiki/Birth_control)
+  - [Combined Oral Contraceptive Pill](https://en.wikipedia.org/wiki/Combined_oral_contraceptive_pill)

@@ -9,7 +9,7 @@
 * custom made milk 🍼 NOT [breast feeding](https://en.wikipedia.org/wiki/Breast) 🛡 ⛔ 🚫
 * protective wear for outputs of digestive system
 * moderate room temperature 🌡
-* noise isolation
+* noise isolation 🔇 🔕
 * a lot of self-toys for brain and senses building purposes without intervention unless there is a need
 * room with safe rubber walls that can absorb hits
 * not looking to special body part during pathing or cleaning to raise it on maintaining privacy

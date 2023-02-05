@@ -15,4 +15,4 @@ The `next state` is preparing the meal via [kitchen](https://en.wikipedia.org/wi
 
 ***
 
-The `next state` is using fire 🔥 through cooker to cook the meal properly.
+The `next state` is using fire 🔥 through gas-stove to cook the meal properly.

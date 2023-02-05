@@ -20,7 +20,7 @@
 
 ### For managing kids production, Just check the below references for more details: 
 
-* The [female ♀️](https://en.wikipedia.org/wiki/Female) has to take an anti-pregnancy tablets after each sexual session with her [husband ♂️](https://en.wikipedia.org/wiki/Male) to prevent creating a zigot inside her whomb 
+* The [female ♀️](https://en.wikipedia.org/wiki/Female) has to take an anti-pregnancy tablets after each sexual session with her [husband ♂️](https://en.wikipedia.org/wiki/Male) to prevent creating a zigot inside her [womb](https://en.wikipedia.org/wiki/Uterus) 
 
 * The recommended period between each kid is **5 years**, so each kid can take a reasonable amount of care
   - Always teach the elder kid supporting the parents in helping the younger ones

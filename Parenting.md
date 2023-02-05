@@ -10,7 +10,8 @@
 * [Protective wear for outputs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Protective-wear-for-outputs) of [digestive system](https://en.wikipedia.org/wiki/Human_digestive_system)
 * Moderate room temperature 🌡
 * Noise isolation 🔇 🔕
-* A lot of self-toys for [brain 🧠](https://en.wikipedia.org/wiki/Human_brain) and [perception](https://en.wikipedia.org/wiki/Sense) building purposes without intervention unless there is a need
+* A lot of [self-toys](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/self-toys) for [brain 🧠](https://en.wikipedia.org/wiki/Human_brain) and [perception](https://en.wikipedia.org/wiki/Sense) building purposes without intervention unless there is a need
+  - AKA interaction with matter
 * Providing safe area for self-movement to build the [tissues of its muscles 💪](https://en.wikipedia.org/wiki/Muscular_system) gradually 
 * Room with safe rubber walls that can absorb hits
 * Not looking to **special body parts** during bathing 🚿 or cleaning 💩 to raise it on maintaining its privacy 🛡

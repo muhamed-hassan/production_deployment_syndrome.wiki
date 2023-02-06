@@ -10,5 +10,7 @@ Recommended height for each covered side is **1 meter** using this material.
 
 ### You can use a sponge mattress as an alternative:
 
+Height is 20 cm, then measure the width of the walls to buy a proper one.
+
 ![yogabedcool-iso-45-right-2028](https://user-images.githubusercontent.com/17825804/216984060-69172e3e-d378-40c3-872d-74d48ec0074f.png)
 

@@ -2,6 +2,8 @@
 
 ### [How to do parenting?](https://www.wikihow.com/Category:Parenting)
 
+### Always ask your workplace about the details of the [parental leave](https://en.wikipedia.org/wiki/Parental_leave) to have enough time to balance between your work and your family regardless if you're a male ♂️ or a female ♀️.
+
 ***
 
 ### [Baby](https://en.wikipedia.org/wiki/Infant) caring 👶 🍼 from its mother and father ONLY without any **external interference 🛡 ⛔ 🚫**:

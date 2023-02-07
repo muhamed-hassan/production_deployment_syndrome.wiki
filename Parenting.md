@@ -2,7 +2,7 @@
 
 ### [How to do parenting?](https://www.wikihow.com/Category:Parenting)
 
-### Always ask your workplace about the details of the [parental leave](https://en.wikipedia.org/wiki/Parental_leave) to have enough time to balance between your work and your family regardless if you're a male ♂️ or a female ♀️.
+### Always ask your workplace about the details of the [parental leave](https://en.wikipedia.org/wiki/Parental_leave) to have enough time to balance between your work and your family regardless if you're a [male ♂️](https://en.wikipedia.org/wiki/Male) or a [female ♀️](https://en.wikipedia.org/wiki/Female).
 
 ***
 

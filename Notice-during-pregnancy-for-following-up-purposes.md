@@ -1,4 +1,4 @@
-You have to buy pregnancy self-check up tool from the pharmacy.
+You have to buy a [pregnancy self-check up tool](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/pregnancy-self-check-up-tool) from the pharmacy.
 
 Upon confirmation you have to go to the nearest governmental hospital to ask for medical advice from a female doctor to avoid 😳 embarrassing yourself from a corrupted gay male doctors as they shouldn't get specialized in that discipline because it belongs to females only.
 

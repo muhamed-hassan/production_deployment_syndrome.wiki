@@ -4,6 +4,10 @@
 
 ### Always ask your [workplace](https://en.wikipedia.org/wiki/Workplace) about the details of the [parental leave](https://en.wikipedia.org/wiki/Parental_leave) to have enough time ⏱ to balance between your work 🏢 and your family 👨‍👩‍👧‍👦 regardless if you're a [male ♂️](https://en.wikipedia.org/wiki/Male) or a [female ♀️](https://en.wikipedia.org/wiki/Female).
 
+### Special vacations for [females ♀️](https://en.wikipedia.org/wiki/Female) to be asked upon need as well:
+* **Maternity Leave**
+* **Unpaid Leave** to cover the home and kids if this responsibility becomes heavy a bit and intersect with daily work.
+
 ***
 
 ### [Baby](https://en.wikipedia.org/wiki/Infant) caring 👶 🍼 from its mother and father ONLY without any **external interference 🛡 ⛔ 🚫**:

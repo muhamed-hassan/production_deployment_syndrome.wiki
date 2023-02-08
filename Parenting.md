@@ -32,6 +32,8 @@
 * The recommended period between each kid is **5 years**, so each kid can take a reasonable amount ⌛ of [care](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/kids-care)
   - Always teach the elder kid supporting the parents in helping the younger ones
 
+* Notice during pregnancy for following up purposes.
+
 * References:
   - [Birth Control](https://en.wikipedia.org/wiki/Birth_control)
   - [Combined Oral Contraceptive Pill](https://en.wikipedia.org/wiki/Combined_oral_contraceptive_pill)

@@ -1,4 +1,4 @@
-It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furniture_retailer) in your [city](https://en.wikipedia.org/wiki/City) and be moved to your home address 🏘 per agreement with the store AKA delivery.
+It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furniture_retailer) in your [city](https://en.wikipedia.org/wiki/City) and be moved to your home address 🏘 per agreement 📝 with the store AKA delivery 🚚.
 
 ***
 
@@ -9,7 +9,7 @@ It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furnitu
 * Room 3
   - is empty and get equipped upon need AKA having kids 👶
 * Living 
-  - is equipped with [sofa](https://en.wikipedia.org/wiki/Couch) beside TV 📺 and Computer 🖥
+  - is equipped with [sofa](https://en.wikipedia.org/wiki/Couch) beside TV 📺 and Computer 🖥 ⌨ 🖱 🖨
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator)

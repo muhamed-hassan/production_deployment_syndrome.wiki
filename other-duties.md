@@ -12,4 +12,4 @@
   - Is overtaken via husband during wife's sickness 🤢 🤕 🤒 💉 💊 🛏 🤧 🤮 🛡
 
 * Continues self development to be better for herself without fucken comparing with others because it's a [mental disorder](https://en.wikipedia.org/wiki/Immature_personality_disorder)
-  - Daughter, please note that: LIFE IS NOT A FUCKEN RACE TO COMPARE YOURSELF WITH OTHERS. it's just a life to be lived in the best possible clean 😇 🛡 way.
+  - Daughter, please note that: LIFE IS NOT A FUCKEN 🤬 RACE TO COMPARE YOURSELF WITH OTHERS. it's just a life to be lived in the best possible clean 😇 🛡 way.

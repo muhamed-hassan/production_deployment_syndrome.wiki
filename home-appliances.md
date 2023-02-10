@@ -20,5 +20,5 @@ It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furnitu
     - [Eating table](https://en.wikipedia.org/wiki/Table_(furniture))
 * [Bathroom](https://en.wikipedia.org/wiki/Bathroom)
   - is equipped with:
-    - Gas water heater
+    - [Gas water heater](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Gas-water-heater)
     - [Towels](https://en.wikipedia.org/wiki/Towel) 

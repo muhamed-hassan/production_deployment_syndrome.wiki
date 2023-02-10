@@ -1,6 +1,6 @@
 It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furniture_retailer) in your [city](https://en.wikipedia.org/wiki/City) and be moved to your home address 🏘 per agreement 📝 with the store AKA delivery 🚚.
 
-To facilitate the purchasing process, start looking for payment option of installments over long run.
+To facilitate the purchasing process, start looking for payment option of **installments over long run**.
 
 ***
 

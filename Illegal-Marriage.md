@@ -22,7 +22,7 @@ Later a legal [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) is ma
 
 Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ in the below text before deciding to build a legal family.
 
-**No fucken 🤬 stranger than the people who belongs to home shall enter it. Just wife and husband and their kids if any. To avoid polluting it with shit 🎭 💩.**
+**No fucken 🤬 stranger than the people who belongs to home shall enter it. Just wife and husband and their kids if any. To avoid polluting it with shit 🎭 💩 🤡 😈 👽 🙀 💃 🐷 🐍 🥂 🎠 🚬 🚭.**
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 21 ) And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought. [Sura Ar-Room - Aya 21]`
 

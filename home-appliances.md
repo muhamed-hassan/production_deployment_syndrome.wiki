@@ -8,7 +8,7 @@ It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furnitu
   - is empty and get equipped upon need AKA having kids 👶
 * Room 3
   - is empty and get equipped upon need AKA having kids 👶
-* Living 
+* [Living](https://en.wikipedia.org/wiki/Living_room) 
   - is equipped with [sofa](https://en.wikipedia.org/wiki/Couch) beside TV 📺 and Computer 🖥 ⌨ 🖱 🖨
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:

@@ -1,6 +1,6 @@
 # **Illegal marriage** 🚫 ❌ 
 
-because the marriage [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) is invalid due to both contract parties (groom and bride) are forced to do so and they're not educated enough to resist such force.
+because the marriage [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) is invalid due to both contract parties (groom and bride) are forced to do so and they're [not educated](https://en.wikipedia.org/wiki/Uncontacted_peoples) enough to resist such force.
 
 Any [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) in the world shall be defined according this formula: **Justice = Causality + Damage Effect**
 

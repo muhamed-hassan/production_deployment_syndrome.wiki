@@ -5,7 +5,7 @@
 * Room 3
   - is empty and get equipped upon need AKA having kids 👶
 * Living 
-  - is equipped with sofa beside TV 📺 and Computer 🖥
+  - is equipped with [sofa](https://en.wikipedia.org/wiki/Couch) beside TV 📺 and Computer 🖥
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator)

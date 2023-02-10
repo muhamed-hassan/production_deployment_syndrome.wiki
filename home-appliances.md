@@ -6,3 +6,11 @@
   - is empty and get equipped upon need
 * Living 
   - is equipped with sofa beside TV and Computer
+* Kitchen
+  - is equipped with:
+    - Fridge
+    - Gas Oven
+    - Clothes washing machine
+* Bathroom
+  - is equipped with:
+    - Gas water heater

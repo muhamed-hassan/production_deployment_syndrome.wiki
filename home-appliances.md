@@ -18,6 +18,6 @@ It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furnitu
     - [Kitchenware](https://en.wikipedia.org/wiki/Kitchenware)
     - [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
     - [Eating table](https://en.wikipedia.org/wiki/Table_(furniture))
-* Bathroom
+* [Bathroom](https://en.wikipedia.org/wiki/Bathroom)
   - is equipped with:
     - Gas water heater

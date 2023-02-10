@@ -1,4 +1,4 @@
-It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furniture_retailer) in your city and be moved to your home address per agreement with the store.
+It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furniture_retailer) in your [city](https://en.wikipedia.org/wiki/City) and be moved to your home address 🏘 per agreement with the store AKA delivery.
 
 ***
 

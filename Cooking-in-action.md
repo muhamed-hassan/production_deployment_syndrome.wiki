@@ -1,3 +1,7 @@
+Shopping 🛒 the materials from the [grocery store](https://en.wikipedia.org/wiki/Grocery_store) upon need and it's better to plan it weekly, also be aware about [official holidays](https://en.wikipedia.org/wiki/Public_holiday) to avoid food shortage at your home.
+
+***
+
 First of all you need to know the raw materials you're about to combine ➕ to make an eatable meal 🍽 💯 ✅.
 
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) 🍋 🍅 🍆 🥔 🥕 🌶

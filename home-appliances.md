@@ -1,5 +1,5 @@
 * Room 1 [Personal room (wife and husband)] 
-  - Bed 🛏 and Cupboard. 
+  - [Bed 🛏](https://en.wikipedia.org/wiki/Bed) and Cupboard. 
 * Room 2
   - is empty and get equipped upon need AKA having kids
 * Room 3
@@ -8,12 +8,12 @@
   - is equipped with sofa beside TV 📺 and Computer 🖥
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
-    - Fridge
+    - [Fridge](https://en.wikipedia.org/wiki/Refrigerator)
     - [Gas Oven](https://en.wikipedia.org/wiki/Gas_stove)
-    - Clothes washing machine
+    - [Clothes washing machine](https://en.wikipedia.org/wiki/Washing_machine)
     - [Kitchenware](https://en.wikipedia.org/wiki/Kitchenware)
     - Cupboard
-    - Eating table
+    - [Eating table](https://en.wikipedia.org/wiki/Table_(furniture))
 * Bathroom
   - is equipped with:
     - Gas water heater

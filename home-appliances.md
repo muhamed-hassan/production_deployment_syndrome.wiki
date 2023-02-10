@@ -9,7 +9,7 @@
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
     - Fridge
-    - Gas Oven
+    - [Gas Oven](https://en.wikipedia.org/wiki/Gas_stove)
     - Clothes washing machine
     - [Kitchenware](https://en.wikipedia.org/wiki/Kitchenware)
     - Cupboard

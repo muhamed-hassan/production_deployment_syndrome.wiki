@@ -2,7 +2,7 @@ It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furnitu
 
 ***
 
-* Room 1 [Personal room (wife and husband)] 
+* Room 1 [Personal room ([wife](https://en.wikipedia.org/wiki/Female) ♀️ and [husband](https://en.wikipedia.org/wiki/Male) ♂️)] 
   - [Bed 🛏](https://en.wikipedia.org/wiki/Bed) and [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
 * Room 2
   - is empty and get equipped upon need AKA having kids 👶

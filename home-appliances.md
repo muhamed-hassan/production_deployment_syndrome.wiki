@@ -1,2 +1,2 @@
-* Personal room (wife and husband) 
+* Room 1 [Personal room (wife and husband)] 
   - Bed and Cupboard. 

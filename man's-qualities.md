@@ -6,9 +6,9 @@
   - Flat model: [3 rooms, 1 living, 1 kitchen, 1 bathroom, 1 balcony].   
   - Plan for flat utilities as:
     - Gas subscription 
-    - Water subscription 
-    - Electricity subscription 
-    - Landline subscription 
+    - Water 💧 subscription 
+    - Electricity 🔌 💡 ⚡ subscription 
+    - Landline ☎ 📞 subscription 
     - Internet subscription 
   - Note that, this flat that you're going to buy have a payment method called installments over a long run.
   - Know how to write postal [address](https://en.wikipedia.org/wiki/Address) to receive mails later

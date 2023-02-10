@@ -1,0 +1,12 @@
+* Cleaning the home upon need
+  - Is overtaken via husband during wife's sickness
+
+* Taking care of cooking and raw food planning
+  - Is overtaken via husband during wife's sickness
+  - Husband has to take care of buying raw food upon need and can be a **shared responsibility** as well
+
+* Taking care of kids if any
+  - Is overtaken via husband during wife's sickness
+
+* Buying cloths for selves and for kids if any is a **shared responsibility** upon need
+  - Is overtaken via husband during wife's sickness

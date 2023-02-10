@@ -10,3 +10,5 @@
 
 * Buying cloths for selves and for kids if any is a **shared responsibility** upon need
   - Is overtaken via husband during wife's sickness
+
+* Continues self development to better for herself without fucken comparing with others because it's a [mental disorder](https://en.wikipedia.org/wiki/Immature_personality_disorder)

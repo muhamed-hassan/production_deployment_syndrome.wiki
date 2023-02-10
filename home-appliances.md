@@ -1,9 +1,9 @@
 * Room 1 [Personal room (wife and husband)] 
   - Bed and Cupboard. 
 * Room 2
-  - is empty and get equipped upon need
+  - is empty and get equipped upon need AKA having kids
 * Room 3
-  - is empty and get equipped upon need
+  - is empty and get equipped upon need AKA having kids
 * Living 
   - is equipped with sofa beside TV and Computer
 * Kitchen

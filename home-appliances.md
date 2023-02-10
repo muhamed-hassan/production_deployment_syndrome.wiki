@@ -11,6 +11,8 @@
     - Fridge
     - Gas Oven
     - Clothes washing machine
+    - Kitchenware
+    - Cupboard
 * Bathroom
   - is equipped with:
     - Gas water heater

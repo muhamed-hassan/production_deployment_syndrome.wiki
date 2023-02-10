@@ -1,3 +1,7 @@
+It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furniture_retailer) in your city and be moved to your home address per agreement with the store.
+
+***
+
 * Room 1 [Personal room (wife and husband)] 
   - [Bed 🛏](https://en.wikipedia.org/wiki/Bed) and [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
 * Room 2

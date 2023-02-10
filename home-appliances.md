@@ -6,12 +6,12 @@
   - is empty and get equipped upon need AKA having kids
 * Living 
   - is equipped with sofa beside TV 📺 and Computer 🖥
-* Kitchen
+* [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
     - Fridge
     - Gas Oven
     - Clothes washing machine
-    - Kitchenware
+    - [Kitchenware](https://en.wikipedia.org/wiki/Kitchenware)
     - Cupboard
 * Bathroom
   - is equipped with:

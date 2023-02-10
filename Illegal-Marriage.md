@@ -16,7 +16,7 @@ Think in the future as [males](https://en.wikipedia.org/wiki/Male) ♂️ and [f
 
 Also reading a bit in [**human rights**](https://en.wikipedia.org/wiki/Human_rights) to educate yourself well about your self-rights and its boundaries and avoiding crossing it subconsciously.
 
-Beside that you need to teach yourselves how to [cook](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Cooking-in-action).
+Beside that you need to teach yourselves how to [cook 🔪 🥄 🥘 🍱 🍖 🍲 🥧](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Cooking-in-action).
 
 Later a legal [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) is made to grant both parties (groom and bride) rights.
 

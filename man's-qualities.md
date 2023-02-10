@@ -5,7 +5,7 @@
 * Did you plan to buy a flat from the government or not yet via it's public channels for long term stay?
   - Flat model: [3 rooms, 1 living, 1 kitchen, 1 bathroom, 1 balcony].   
   - Note that, this flat that you're going to buy have a payment method called installments over a long run.
-  - Also you'll be asked about home appliances because the female has other duties.
+  - Also you'll be asked about [home appliances](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/home-appliances) because the female has other duties.
 
 ***
 

@@ -13,6 +13,7 @@
     - Clothes washing machine
     - [Kitchenware](https://en.wikipedia.org/wiki/Kitchenware)
     - Cupboard
+    - Eating table
 * Bathroom
   - is equipped with:
     - Gas water heater

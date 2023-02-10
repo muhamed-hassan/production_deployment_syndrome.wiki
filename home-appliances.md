@@ -21,3 +21,4 @@ It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furnitu
 * [Bathroom](https://en.wikipedia.org/wiki/Bathroom)
   - is equipped with:
     - Gas water heater
+    - [Towels](https://en.wikipedia.org/wiki/Towel) 

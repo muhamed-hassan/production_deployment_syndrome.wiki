@@ -11,7 +11,7 @@
     - Landline subscription 
     - Internet subscription 
   - Note that, this flat that you're going to buy have a payment method called installments over a long run.
-  - Know how to write postal address to receive mails later
+  - Know how to write postal [address](https://en.wikipedia.org/wiki/Address) to receive mails later
   - Also you'll be asked about [home appliances](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/home-appliances) because the female has other duties.
 
 ***

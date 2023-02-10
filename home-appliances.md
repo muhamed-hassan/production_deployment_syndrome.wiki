@@ -7,6 +7,14 @@ Start looking for payment option of **installments over long run**.
 Just ask the `sales person` regarding that option for more details.
 > Do you have the `installments method` for that item or not?
 
+Then mark the purchased items as can be brought via `installments method` or not. 
+
+So you can be aware about the: 
+* **cash-purchases** which shall be paid immediately and 
+* **future-purchases** which will be bought via the `installments method`. 
+
+Just follow the instructions of the store. No need to memorize anything.
+
 ***
 
 * Room 1 [Personal room ([wife](https://en.wikipedia.org/wiki/Female) ♀️ and [husband](https://en.wikipedia.org/wiki/Male) ♂️)] 

@@ -5,6 +5,7 @@ Manage your savings 💰 wisely to facilitate the purchasing process whether usi
 Start looking for payment option of **installments over long run**.
 
 Just ask the `sales person` regarding that option for more details.
+> Do you have the `installments method` for that item or not?
 
 ***
 

@@ -49,6 +49,8 @@ Start an open discussion that exposes life skills implicitly which determines if
 
 Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ in the below text before deciding to build a legal family.
 
+Also teach yourselves to be a good husband and wife beside father and mother in the future upon mutual acceptance. The shortest path between 2 points is a straight line NOT the fucken STATAN 😈 way.
+
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 32 ) And do not approach unlawful sexual intercourse. Indeed, it is ever an immorality and is evil as a way.` [Sura Al-Israa - Aya 32]
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 235 ) There is no blame upon you for that to which you [indirectly] allude concerning a proposal to women or for what you conceal within yourselves. Allah knows that you will have them in mind. But do not promise them secretly except for saying a proper saying. And do not determine to undertake a marriage contract until the decreed period reaches its end. And know that Allah knows what is within yourselves, so beware of Him. And know that Allah is Forgiving and Forbearing.` [Sura Al-Baqara - Aya 235]

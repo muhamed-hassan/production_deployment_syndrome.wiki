@@ -1,4 +1,4 @@
-Shopping 🛒 the materials from the [grocery store](https://en.wikipedia.org/wiki/Grocery_store) upon need and it's better to plan it weekly, also be aware about [official holidays](https://en.wikipedia.org/wiki/Public_holiday) to avoid food shortage at your home.
+Shopping 🛒 the materials from the [grocery store](https://en.wikipedia.org/wiki/Grocery_store) upon need and it's better to plan 📝 it weekly, also be aware about [official holidays](https://en.wikipedia.org/wiki/Public_holiday) to avoid food shortage at your home.
 
 ***
 

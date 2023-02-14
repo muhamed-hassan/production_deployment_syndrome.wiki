@@ -8,7 +8,7 @@ Which means no harm for all involved parties in the [contract 📄 🖊](https:/
 
 ***
 
-**Solution to go the legal and ethical way.**
+**Solution to go the legal and ethical way. 👍 👌**
 
 **|**
 

@@ -37,3 +37,8 @@ Just follow the instructions of the store. No need to memorize anything.
   - is equipped with:
     - [Gas water heater](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Gas-water-heater)
     - [Towels](https://en.wikipedia.org/wiki/Towel) 
+
+***
+
+You can buy [carpets](https://en.wikipedia.org/wiki/Carpet) based on your need according to your imaginary image about your future home.
+* wife and husband ONLY without the intervention of any mother fucker intruder

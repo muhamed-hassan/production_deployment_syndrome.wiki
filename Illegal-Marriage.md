@@ -36,6 +36,8 @@ Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and
 
 **No fucken 🤬 stranger than the people who belongs to home 🏢 shall enter it. Just wife and husband and their kids if any. To avoid polluting it with shit 🎭 💩 🤡 😈 👽 🙀 💃 🐷 🐍 🥂 🎠 🚬 🚭.**
 
+**Note for [males](https://en.wikipedia.org/wiki/Male) ♂️:** another addition to your [manhood](https://en.wikipedia.org/wiki/Masculinity) is covering the life expenses of the new home.
+
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 21 ) And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought. [Sura Ar-Room - Aya 21]`
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 222 ) And they ask you about `[`menstruation`](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene)`. Say, "It is harm, so keep away from wives during `[`menstruation`](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene)`. And do not approach them until they are pure. And when they have purified themselves, then come to them from where Allah has ordained for you. Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."` [Sura Al-Baqara - Aya 222]

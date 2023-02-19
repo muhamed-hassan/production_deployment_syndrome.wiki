@@ -6,4 +6,4 @@
 
 ### Warning ⚠:
 
-**sexual session** is NOT ALLOWED 🚫 ⛔ for both parties during [menstruation](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene) of [female ♀️](https://en.wikipedia.org/wiki/Female) because it'll hurt both of them.
+**sexual session** is NOT ALLOWED 🚫 ⛔ for both parties during [menstruation](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene) of [female ♀️](https://en.wikipedia.org/wiki/Female) because it'll hurt 🤢 🤒 🤧 🤮 both of them.

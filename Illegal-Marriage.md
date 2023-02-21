@@ -6,7 +6,7 @@ Any [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) in the world sh
 
 Which means no harm for all involved parties in the [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) and there is a punishment that shall happen in the [court 👨‍⚖️ 📝 ⚖](https://en.wikipedia.org/wiki/Justice) after reporting the incident to the #security_authorities 🕵 👮 🚔 🚨 due to the damage effect on the hurt party.
 
-[Vocational education](https://en.wikipedia.org/wiki/Vocational_education) is the `minimum level` of education for both parties to consider the marriage is valid ✅ **after mutual acceptance**.
+[Vocational education](https://en.wikipedia.org/wiki/Vocational_education) is the `minimum level` of education for both parties to consider the marriage is valid ✅ **after mutual 🤝 acceptance**.
 
 More [education](https://en.wikipedia.org/wiki/Education) will not affect that much, it's just an education-type for certain purpose in life:
 * [Bachelor degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree)

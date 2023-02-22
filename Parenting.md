@@ -23,7 +23,7 @@
 * Room with safe [rubber walls](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/rubber-walls) that can absorb hits
 * Not looking to **special body parts** during bathing 🚿 or cleaning 💩 to raise it on maintaining its privacy 🛡
 * Let it [sleep 😴](https://en.wikipedia.org/wiki/Sleep) upon need in a calm dark area
-* Be a fucken good example to the baby and don't be the pair of [harley and jocker](https://en.wikipedia.org/wiki/Joker_(character))
+* Be a fucken good ✅ 💯 example to the baby 👶 and don't be the pair of [harley 🤡 and jocker 🙀](https://en.wikipedia.org/wiki/Joker_(character))
 
 ***
 

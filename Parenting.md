@@ -24,7 +24,7 @@
 * Not looking to **special body parts** during bathing 🚿 or cleaning 💩 to raise it on maintaining its privacy 🛡
 * Let it [sleep 😴](https://en.wikipedia.org/wiki/Sleep) upon need in a calm dark area
 * Be a fucken good ✅ 💯 example to the baby 👶 and don't be the pair of [harley 🤡 and jocker 🙀](https://en.wikipedia.org/wiki/Joker_(character))
-  - Kids learn their habits by mimicking the habits of others, so spend a good time with them before seeing the hell during your life time.  
+  - Kids learn their habits by mimicking the habits of others, so spend a good time with them before seeing the hell 🔥 during your life time.  
 
 ***
 

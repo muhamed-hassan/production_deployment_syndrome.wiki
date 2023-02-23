@@ -8,3 +8,6 @@
 
 ![joker-blogroll-1673049590634](https://user-images.githubusercontent.com/17825804/220838136-f1c745fa-521d-4462-93ee-8f3deeedfd0f.jpg)
 
+![https___hypebeast com_image_2021_07_jnd-studios-hyperreal-harley-quinn-statue-01](https://user-images.githubusercontent.com/17825804/220838259-2887dfba-95e2-4f3a-9512-324ee121b8c4.png)
+
+![Jared_Leto_Joker_Suicide_Squad](https://user-images.githubusercontent.com/17825804/220838274-0b6057cf-a8fa-45c8-b128-eeff27a6819a.jpg)

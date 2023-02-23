@@ -1,10 +1,10 @@
 It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furniture_retailer) in your [city](https://en.wikipedia.org/wiki/City) and be moved to your home address 🏘 per agreement 📝 with the store AKA delivery 🚚.
 
+**Used text to search in google-maps which you can find in google-search-engine:** `Furniture stores in moscow`
+
 You can use Google-Maps via your cell-phone or your laptop to get the below results to choose from:
 
 ![image](https://user-images.githubusercontent.com/17825804/220834102-8856f6c8-7a67-4c3c-9d43-f128194bf5a4.png)
-
-**Used text to search in google-maps which you can find in google-search-engine:** `Furniture stores in moscow`
 
 ***
 

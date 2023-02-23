@@ -1,5 +1,10 @@
 Shopping 🛒 the materials from the [grocery store](https://en.wikipedia.org/wiki/Grocery_store) upon need and it's better to plan 📝 it weekly, also be aware about [official holidays](https://en.wikipedia.org/wiki/Public_holiday) to avoid food shortage at your home.
 
+**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `Grocery stores in manchester`
+
+You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your laptop 💻 to get the below results to choose from:
+![image](https://user-images.githubusercontent.com/17825804/220836207-5bfcd84e-f74f-4bb5-b540-caf92104b28e.png)
+
 ***
 
 First of all you need to know the raw materials you're about to combine ➕ to make an eatable meal 🍽 💯 ✅.

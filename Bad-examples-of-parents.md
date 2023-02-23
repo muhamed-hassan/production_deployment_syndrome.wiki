@@ -20,5 +20,5 @@
 
 Solution 📚 to bad ❌ examples in the last 2 pictures will be [social distancing 🛡](https://en.wikipedia.org/wiki/Social_distancing) in every place.
 
-Always teach yourself keeping your personal boundaries. Each person in the world shall see a limit according to its closeness as wife, child, parents, relatives, friends, coworkers, ... etc AKA don't be a mother fucker crazy criminal as harley and joker.
+Always teach 📚 yourself keeping your [personal boundaries](https://en.wikipedia.org/wiki/Personal_boundaries). Each person in the world shall see a limit according to its closeness as wife, child, parents, relatives, friends, coworkers, ... etc AKA don't be a [mother fucker crazy criminal as harley and joker](https://en.wikipedia.org/wiki/Prostitution).
 

@@ -11,3 +11,8 @@
 ![https___hypebeast com_image_2021_07_jnd-studios-hyperreal-harley-quinn-statue-01](https://user-images.githubusercontent.com/17825804/220838259-2887dfba-95e2-4f3a-9512-324ee121b8c4.png)
 
 ![Jared_Leto_Joker_Suicide_Squad](https://user-images.githubusercontent.com/17825804/220838274-0b6057cf-a8fa-45c8-b128-eeff27a6819a.jpg)
+
+![1674053587400](https://user-images.githubusercontent.com/17825804/220840455-292bd5a6-6472-4aad-8e16-2fa7590e6c86.png)
+
+![1675077726974](https://user-images.githubusercontent.com/17825804/220840462-47c1d5f3-7633-410a-8d8e-8097ad310ba9.png)
+

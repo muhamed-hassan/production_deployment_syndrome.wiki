@@ -1,5 +1,11 @@
 # Parents ONLY:
 
+Strangers are not allowed to raise the kids or teach them the life skills to be a good person. 
+
+[Legal education](https://en.wikipedia.org/wiki/Education) is a complementary thing besides the teachings from the parents to avoid poisoning their brains with bad thoughts which the criminals and terrorists have due to their illegal childhood.
+
+***
+
 ![0x0](https://user-images.githubusercontent.com/17825804/221117035-654a542c-0a59-410c-9c54-04066229ba5c.jpg)
 ![05-10-world-teachers-day](https://user-images.githubusercontent.com/17825804/221117049-9bbce937-e9c4-4d38-94c5-42cb6addcf2f.jpg)
 ![163870038-56a139e95f9b58b7d0bd2b4c](https://user-images.githubusercontent.com/17825804/221117064-b490a4dc-7b54-4115-b28f-11d342182179.jpg)

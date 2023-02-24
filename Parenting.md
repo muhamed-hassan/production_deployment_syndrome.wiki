@@ -26,6 +26,7 @@
 * Let it [sleep 😴](https://en.wikipedia.org/wiki/Sleep) upon need in a calm dark area
 * Be a fucken good ✅ 💯 example to the baby 👶 and don't be the pair of [harley 🤡 and jocker 🙀](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
   - Kids learn their habits by mimicking the habits of others, so spend a good time with them before seeing the hell 🔥 during your life time.  
+  - The best teacher is by giving a good example indirectly to write the words over the brain [subconsciously](https://en.wikipedia.org/wiki/Subconscious) as a habit later not directly because it affects the personal boundaries of the kids negatively.
 
 ***
 

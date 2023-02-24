@@ -1,5 +1,5 @@
 ## Before: 
- * Good smell using [perfumes](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/sample-of-perfumes) besides brushing the teeth ✅ 💯.
+ * Good smell using [perfumes](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/sample-of-perfumes) besides [brushing the teeth](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/tooth-brushing) ✅ 💯.
 
 ### Mechanism:
 

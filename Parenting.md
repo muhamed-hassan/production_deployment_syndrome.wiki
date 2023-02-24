@@ -17,6 +17,7 @@
 * [Protective wear for outputs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Protective-wear-for-outputs) of [digestive system](https://en.wikipedia.org/wiki/Human_digestive_system)
 * Moderate room temperature 🌡
 * Noise isolation 🔇 🔕
+* Minimum of **10 minutes** in fresh air daily in balcony for example.
 * A lot of [self-toys](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/self-toys) for [brain 🧠](https://en.wikipedia.org/wiki/Human_brain) and [perception](https://en.wikipedia.org/wiki/Sense) building purposes without intervention unless there is a need
   - AKA interaction with [matter](https://en.wikipedia.org/wiki/Matter)
 * Providing safe area for self-movement to build the [tissues of its muscles 💪](https://en.wikipedia.org/wiki/Muscular_system) gradually 

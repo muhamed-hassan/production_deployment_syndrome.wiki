@@ -25,8 +25,8 @@
 * Not looking to **special body parts** during bathing 🚿 or cleaning 💩 to raise it on maintaining its privacy 🛡
 * Let it [sleep 😴](https://en.wikipedia.org/wiki/Sleep) upon need in a calm dark area
 * Be a fucken good ✅ 💯 example to the baby 👶 and don't be the pair of [harley 🤡 and jocker 🙀](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
-  - Kids learn their habits by mimicking the habits of others, so spend a good time with them before seeing the hell 🔥 during your life time.  
-  - The best teacher is by giving a good example indirectly using a proper voice tone to write the words over the [brain](https://en.wikipedia.org/wiki/Human_brain) 🧠 [subconsciously](https://en.wikipedia.org/wiki/Subconscious) as a habit later not directly because it affects the personal boundaries of the kids negatively.
+  - Kids learn their [habits](https://en.wikipedia.org/wiki/Habit) by mimicking the [habits](https://en.wikipedia.org/wiki/Habit) of others, so spend a good time with them before seeing the hell 🔥 during your life time.  
+  - The best teacher is by giving a good example indirectly using a proper voice tone to write the words over the [brain](https://en.wikipedia.org/wiki/Human_brain) 🧠 [subconsciously](https://en.wikipedia.org/wiki/Subconscious) as a [habit](https://en.wikipedia.org/wiki/Habit) later not directly because it affects the personal boundaries of the kids negatively.
   - Try to get on your knees as much as you can during talking to kids because it looks scary to them. You looks like as a giant person to them.
 
 ***

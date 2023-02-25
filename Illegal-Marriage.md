@@ -14,6 +14,7 @@ More [education](https://en.wikipedia.org/wiki/Education) will not affect that m
 * Master degree
 * [PHD degree](https://en.wikipedia.org/wiki/Doctor_of_Philosophy)
 
+**[`Exceptional cases`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Exceptional-cases-in-marriage-worldwide) in marriage worldwide which represents humanity and doesn't represent usual cases in marriage.**
 ***
 
 **Solution to go the legal and ethical way. 👍 👌**

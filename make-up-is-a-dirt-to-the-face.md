@@ -1,4 +1,4 @@
-# lesbians 🏳️‍🌈 👩‍❤️‍👩 ⚧
+# lesbians 🏳️‍🌈 👩‍❤️‍👩 ⚧ 💩
 
 ![wonder-woman-makeup-halloween-costume-cosplay-scaled](https://user-images.githubusercontent.com/17825804/221348346-1b223bad-7dc5-4459-9e93-d54f72b28662.jpg)
 
@@ -11,7 +11,7 @@
 ***
 ***
 
-# gays 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
+# gays 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧ 💩
 
 ![gq-mens-beauty-november-2019-16x9-lede](https://user-images.githubusercontent.com/17825804/221348379-bb432c1d-f1bf-4b84-a8cd-90514ce1215e.png)
 

@@ -47,7 +47,7 @@ Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and
 
 **Note for [males](https://en.wikipedia.org/wiki/Male) ♂️:** another addition to your [manhood](https://en.wikipedia.org/wiki/Masculinity) is covering the life expenses of the new home by having a money from [stable legal job](https://www.linkedin.com/pulse/how-professional-your-career-whether-youre-working-hassan-eg-/) to avoid being a `GAY 🤡`.
 
-Successful ✅ marriage is marked with self-independence to [males ♂️](https://en.wikipedia.org/wiki/Male) and [females ♀️](https://en.wikipedia.org/wiki/Female) unlike [`prostitution`](https://en.wikipedia.org/wiki/Prostitution) AKA mama in everything 🤡.
+Successful ✅ marriage is marked with self-independence to [males ♂️](https://en.wikipedia.org/wiki/Male) and [females ♀️](https://en.wikipedia.org/wiki/Female) unlike [`prostitution`](https://en.wikipedia.org/wiki/Prostitution) AKA [mama in everything 🤡](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 21 ) And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.` [Sura Ar-Room - Aya 21]
 

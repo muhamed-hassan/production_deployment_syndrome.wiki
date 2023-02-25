@@ -16,3 +16,9 @@
 ![gq-mens-beauty-november-2019-16x9-lede](https://user-images.githubusercontent.com/17825804/221348379-bb432c1d-f1bf-4b84-a8cd-90514ce1215e.png)
 
 ![00_story](https://user-images.githubusercontent.com/17825804/221348384-7c67e27c-d4e1-4c04-b816-10726922d9f1.png)
+
+![Anish+](https://user-images.githubusercontent.com/17825804/221348442-8d9fa61e-1b7e-409e-8f93-5409560e44e5.jpg)
+
+![raphael-renter-uehrmV-ftHM-unsplash-compressor](https://user-images.githubusercontent.com/17825804/221348451-76c2876a-2be0-4497-aa1b-0abf42c762b9.jpg)
+
+

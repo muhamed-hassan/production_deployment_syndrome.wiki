@@ -7,7 +7,8 @@
 
 ### Mechanism:
 
-Over the bed 🛏 in a closed room which contains voice-isolation 🔇 🔕 mechanism as windows and [penis](https://en.wikipedia.org/wiki/Human_penis) into [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system) to avoid 🛡 sexual diseases ([Gonorrhea](https://en.wikipedia.org/wiki/Gonorrhea), [Scabies](https://en.wikipedia.org/wiki/Scabies), [Syphilis](https://en.wikipedia.org/wiki/Syphilis), ... etc) with warm shower 🚿 after each session to avoid 🛡 bacterial [infection 🤮 🤢 🤒](https://en.wikipedia.org/wiki/Infection).
+* Over the bed 🛏 in a [closed room](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/closed-room).
+* [Penis](https://en.wikipedia.org/wiki/Human_penis) into [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system) to avoid 🛡 sexual diseases ([Gonorrhea](https://en.wikipedia.org/wiki/Gonorrhea), [Scabies](https://en.wikipedia.org/wiki/Scabies), [Syphilis](https://en.wikipedia.org/wiki/Syphilis), ... etc) with warm shower 🚿 after each session to avoid 🛡 bacterial [infection 🤮 🤢 🤒](https://en.wikipedia.org/wiki/Infection).
 
 Always keep yourself clean before and after for happy life to avoid fighting on non sense 😉.
 

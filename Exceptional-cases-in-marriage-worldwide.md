@@ -1,1 +1,1 @@
-TODO
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 3 ) And if you fear that you will not deal justly with the orphan girls, then marry those that please you of [other] women, two or three or four. But if you fear that you will not be just, then [marry only] one or those your right hand possesses. That is more suitable that you may not incline [to injustice].` [Sura An-Nisaa - Aya 3]

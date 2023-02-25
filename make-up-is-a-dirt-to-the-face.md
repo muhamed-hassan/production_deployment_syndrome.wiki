@@ -1,1 +1,18 @@
-TODO
+# lesbians:
+
+![wonder-woman-makeup-halloween-costume-cosplay-scaled](https://user-images.githubusercontent.com/17825804/221348346-1b223bad-7dc5-4459-9e93-d54f72b28662.jpg)
+
+![D145_30_683_1200](https://user-images.githubusercontent.com/17825804/221348354-43626ab9-9ddc-4479-ae28-5dc516c3dc31.jpg)
+
+![nose%20makeup](https://user-images.githubusercontent.com/17825804/221348360-fd93fed4-3b76-426d-90b0-1c7ecd2e1123.png)
+
+![0491454cb24f18742b75d35f26c6d2c5](https://user-images.githubusercontent.com/17825804/221348367-1ad469b2-6918-44d3-b6e1-85e7f94bec39.jpg)
+
+***
+***
+
+# gays:
+
+![gq-mens-beauty-november-2019-16x9-lede](https://user-images.githubusercontent.com/17825804/221348379-bb432c1d-f1bf-4b84-a8cd-90514ce1215e.png)
+
+![00_story](https://user-images.githubusercontent.com/17825804/221348384-7c67e27c-d4e1-4c04-b816-10726922d9f1.png)

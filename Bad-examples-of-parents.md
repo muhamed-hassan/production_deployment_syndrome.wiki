@@ -1,3 +1,5 @@
+# [Warriors Signature](https://www.youtube.com/watch?v=XG2debKGves) 
+
 # [Kahkahat Al Entahakat 🤣](https://www.youtube.com/watch?v=oRrCRTgg8eM)
 * bloody hell jokes over fucken violations as cartoon 🤣
 

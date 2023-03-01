@@ -2,6 +2,8 @@
 
 ### [Video 2](https://www.youtube.com/watch?v=e2E1aBQ5yA0)
 
+### [Video 3](https://www.youtube.com/watch?v=YnlIQLgVRl0)
+
 ***
 
 ![harley_quinn_by_patrickbrown_def5b5c-fullview](https://user-images.githubusercontent.com/17825804/220838111-0c62a797-bc0c-4e99-9395-482acd6ec987.jpg)

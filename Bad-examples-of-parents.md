@@ -31,6 +31,8 @@
 
 ![655c74aa73675f49313d5a7986ef5eae](https://user-images.githubusercontent.com/17825804/222095074-15a0d566-21c4-4bd1-af32-12286ecbc61d.png)
 
+![fd760f717df9319c30093d15c603c9bf](https://user-images.githubusercontent.com/17825804/222436497-b7456268-a267-4448-a3a2-89ec14fe16a6.png)
+
 ***
 
 Solution 📚 to bad ❌ examples in the last 2 pictures will be [social distancing 🛡](https://en.wikipedia.org/wiki/Social_distancing) in every place.

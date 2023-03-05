@@ -7,6 +7,8 @@
 ## [Just like animals](https://www.youtube.com/watch?v=qpgTC9MDx1o)
 * [Nasty lyrics](https://www.youtube.com/watch?v=qpgTC9MDx1o)
 
+## [Bad example](https://www.youtube.com/watch?v=OZqGXbWlpbQ) to people who do not know their [human rights](https://en.wikipedia.org/wiki/Human_rights) yet besides countryside savage people who inject poisoned thoughts inside their brain to do such thing. So take care. If you want to take your right or express yourself, then there is a legal channels to do that through a governing system that manages a country not as savage people.
+
 ### [Video 0](https://www.youtube.com/watch?v=L04StAP1VzU)
 * Unrecognized words in [Arabic](https://en.wikipedia.org/wiki/Arabic) which its their [native language](https://en.wikipedia.org/wiki/First_language). 
 * How the fuck an [application (program)](https://en.wikipedia.org/wiki/Computer_program) can be built to support people in their life while they're speaking unrecognized [human language](https://en.wikipedia.org/wiki/Language)???? 

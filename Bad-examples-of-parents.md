@@ -18,6 +18,8 @@
 * [❌ نية جريمة مع سبق الإصرار والترصد](https://www.youtube.com/watch?v=r5GdkrC7kK8)
 * [What the fuck is this shit ???](https://www.youtube.com/watch?v=lpGO4TcLCpc)
 
+### Bad [playlist ❌](https://www.youtube.com/playlist?list=PLxUQsWVyaCPlMwMPMkP-re6wV8HKh0fwb)
+
 ***
 
 ![harley_quinn_by_patrickbrown_def5b5c-fullview](https://user-images.githubusercontent.com/17825804/220838111-0c62a797-bc0c-4e99-9395-482acd6ec987.jpg)

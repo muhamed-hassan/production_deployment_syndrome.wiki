@@ -6,8 +6,8 @@
 
 ### [Video 0](https://www.youtube.com/watch?v=L04StAP1VzU)
 * Unrecognized words in [Arabic](https://en.wikipedia.org/wiki/Arabic) which its their [native language](https://en.wikipedia.org/wiki/First_language). 
-* How the fuck an application (program) can be built to support people in their life while they're speaking unrecognized [human language](https://en.wikipedia.org/wiki/Language)???? 
-  - more topics in data structures and algorithms are used to recognize/interpret voice/words/text to do certain useful life services.
+* How the fuck an [application (program)](https://en.wikipedia.org/wiki/Computer_program) can be built to support people in their life while they're speaking unrecognized [human language](https://en.wikipedia.org/wiki/Language)???? 
+  - Another topics in [data structures](https://en.wikipedia.org/wiki/Data_structure) and [algorithms](https://en.wikipedia.org/wiki/Algorithm) are used to recognize/interpret voice/words/text to do certain useful life services.
 
 ### [Video 1](https://www.youtube.com/watch?v=kGM4uYZzfu0)
 

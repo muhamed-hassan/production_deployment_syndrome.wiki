@@ -36,6 +36,14 @@
 
 ![fd760f717df9319c30093d15c603c9bf](https://user-images.githubusercontent.com/17825804/222436497-b7456268-a267-4448-a3a2-89ec14fe16a6.png)
 
+![312118Image1](https://user-images.githubusercontent.com/17825804/222958769-2533572f-3e80-4937-9e45-1c756d426aee.jpg)
+
+![174361-1605132994](https://user-images.githubusercontent.com/17825804/222958775-1b96a126-bebd-4c8d-abe5-9c4e70e7a8be.jpg)
+
+![422054Image1](https://user-images.githubusercontent.com/17825804/222958778-14dbd415-b12b-488f-997f-77f1f7e094bb.jpg)
+
+![egypt](https://user-images.githubusercontent.com/17825804/222958782-918dd308-de42-43a9-9fa1-869c4ae03322.jpg)
+
 ***
 
 Solution 📚 to bad ❌ examples in the last 2 pictures will be [social distancing 🛡](https://en.wikipedia.org/wiki/Social_distancing) in every place.

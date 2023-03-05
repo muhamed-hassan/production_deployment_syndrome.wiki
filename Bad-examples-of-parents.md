@@ -5,6 +5,7 @@
 * bloody hell jokes over fucken violations as cartoon 🤣
 
 ## [Just like animals](https://www.youtube.com/watch?v=qpgTC9MDx1o)
+* [Nasty lyrics](https://www.youtube.com/watch?v=qpgTC9MDx1o)
 
 ### [Video 0](https://www.youtube.com/watch?v=L04StAP1VzU)
 * Unrecognized words in [Arabic](https://en.wikipedia.org/wiki/Arabic) which its their [native language](https://en.wikipedia.org/wiki/First_language). 

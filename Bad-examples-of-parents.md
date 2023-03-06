@@ -35,6 +35,8 @@
 * [X 5](https://www.youtube.com/watch?v=cMshPNOXIfo)
 * [X 6](https://www.youtube.com/watch?v=uwE73l8H1ww)
   - Business owners mentality and the extension of their families globally. 
+* [X 7](https://youtu.be/kybVrbzNsTk)
+  - Not keeping home's privacy be letting thieves in.
 * [Crazy samples as an example to be followed via those people.](https://www.youtube.com/watch?v=co000GdmTc0)
   - Where they learn [bullying](https://en.wikipedia.org/wiki/Bullying) AKA tal2e7 el falla7en.
 * [FALLA7EEN CLOTHES 🛡](https://www.youtube.com/watch?v=uXLiXx5e_04)

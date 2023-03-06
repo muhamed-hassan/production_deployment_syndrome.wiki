@@ -32,6 +32,7 @@
 * [X 4](https://youtu.be/EpeN8VozPlo)
   - Mama and papa have no existence at all 💩.
 * [Crazy samples as an example to be followed via those people.](https://www.youtube.com/watch?v=co000GdmTc0)
+  - Where they learn [bullying](https://en.wikipedia.org/wiki/Bullying) AKA tal2e7 el falla7en.
 * [FALLA7EEN CLOTHES 🛡](https://www.youtube.com/watch?v=uXLiXx5e_04)
 * [❌ نية جريمة مع سبق الإصرار والترصد](https://www.youtube.com/watch?v=r5GdkrC7kK8)
 * [What the fuck is this shit ???](https://www.youtube.com/watch?v=lpGO4TcLCpc)

@@ -44,3 +44,7 @@
 * References:
   - [Birth Control](https://en.wikipedia.org/wiki/Birth_control)
   - [Combined Oral Contraceptive Pill](https://en.wikipedia.org/wiki/Combined_oral_contraceptive_pill)
+
+***
+
+Note to both wives and husbands that being unemployed and having no good purpose in life causes [depression](https://en.wikipedia.org/wiki/Major_depressive_disorder) and can lead to [suicide](https://en.wikipedia.org/wiki/Suicide). So both husband and wife shall be attached to a [legal job](https://en.wikipedia.org/wiki/Work_(human_activity)) according to their responsibility level in life.

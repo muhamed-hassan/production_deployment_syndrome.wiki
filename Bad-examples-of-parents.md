@@ -26,6 +26,8 @@
 * [X 0](https://www.youtube.com/watch?v=06cZvaViwcg)
 * [X 1](https://www.youtube.com/watch?v=9A4_GnALZd4)
 * [X 2](https://youtu.be/bHwfzrpkRQs)
+* [X 3](https://youtu.be/FuaMg5o9sWQ)
+  - Outsiders. Private education promotion regarding countryside savage people who promotes always to [extremism](https://en.wikipedia.org/wiki/Extremism). 
 * [Crazy samples as an example to be followed via those people.](https://www.youtube.com/watch?v=co000GdmTc0)
 * [FALLA7EEN CLOTHES 🛡](https://www.youtube.com/watch?v=uXLiXx5e_04)
 * [❌ نية جريمة مع سبق الإصرار والترصد](https://www.youtube.com/watch?v=r5GdkrC7kK8)

@@ -25,6 +25,7 @@
 ### [Video 4](https://www.youtube.com/watch?v=38jgSfqd_8I)
 * [X 0](https://www.youtube.com/watch?v=06cZvaViwcg)
 * [X 1](https://www.youtube.com/watch?v=9A4_GnALZd4)
+* [X 2](https://youtu.be/bHwfzrpkRQs)
 * [Crazy samples as an example to be followed via those people.](https://www.youtube.com/watch?v=co000GdmTc0)
 * [FALLA7EEN CLOTHES 🛡](https://www.youtube.com/watch?v=uXLiXx5e_04)
 * [❌ نية جريمة مع سبق الإصرار والترصد](https://www.youtube.com/watch?v=r5GdkrC7kK8)

@@ -25,6 +25,7 @@
 ### [Video 4](https://www.youtube.com/watch?v=38jgSfqd_8I)
 * [**Mo7n** AKA crazy people who are living in a fantasy world that is not connected to reality.](https://www.youtube.com/watch?v=cXNrylM3b5E)
   - [i 0](https://youtu.be/uphte4_UTRY)
+  - [i 1](https://youtu.be/MHgBhgJOO4s)
 * [Falla7a 🤡 in workplace.](https://youtu.be/P8SoYTokl-s)
 * [X 0](https://www.youtube.com/watch?v=06cZvaViwcg)
 * [X 1](https://www.youtube.com/watch?v=9A4_GnALZd4)

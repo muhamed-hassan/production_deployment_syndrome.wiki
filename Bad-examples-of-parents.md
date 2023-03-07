@@ -1,4 +1,6 @@
-# [Warriors Signature 🤣 😉 🤗 😏 🙀](https://www.youtube.com/watch?v=XG2debKGves) 
+# [Warriors Signature 🤣 😉 🤗 😏 🙀](https://www.youtube.com/watch?v=XG2debKGves)
+* [Gangs got mad from the mark.](https://youtu.be/29kjvAey-EM) 
+
 **Life wisdom: 😉** `Hand to Hand Combat 🧠 💪` is a mixture ➕ of [mechanics](https://en.wikipedia.org/wiki/Mechanics) and [physics](https://en.wikipedia.org/wiki/Physics) to get the maximum of each hit 🤜 🕳 to vanish the targets effectively ✅ 💯 not as gays 🥋 🎠 🤡. 
 
 # [Kahkahat Al Entahakat 🤣](https://www.youtube.com/watch?v=oRrCRTgg8eM)

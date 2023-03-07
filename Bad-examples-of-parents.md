@@ -31,7 +31,8 @@
 * [X 3](https://youtu.be/FuaMg5o9sWQ)
   - Outsiders. Private education promotion regarding countryside savage people who promotes always to [extremism]
 (https://en.wikipedia.org/wiki/Extremism). 
-  - [Crazy kids.](https://youtu.be/b3v7dZOz1eo)
+  - [Crazy kids 0](https://youtu.be/b3v7dZOz1eo)
+  - [Crazy kids 1](https://youtu.be/3cD8tRUHvHo)
 * [X 4](https://youtu.be/EpeN8VozPlo)
   - Mama and papa have no existence at all 💩.
 * [X 5](https://www.youtube.com/watch?v=cMshPNOXIfo)

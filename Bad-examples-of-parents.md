@@ -36,6 +36,7 @@
 * [X 4](https://youtu.be/EpeN8VozPlo)
   - Mama and papa have no existence at all 💩.
   - [No brain at all.](https://youtu.be/VORcO3K8L2A)
+  - [Sad reality to reach wealth quickly.](https://youtu.be/fQSTAk3FWcU)
 * [X 5](https://www.youtube.com/watch?v=cMshPNOXIfo)
 * [X 6](https://www.youtube.com/watch?v=uwE73l8H1ww)
   - Business owners mentality and the extension of their families globally. 

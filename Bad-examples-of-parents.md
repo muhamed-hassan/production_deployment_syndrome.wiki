@@ -35,6 +35,7 @@
   - [Crazy kids 1](https://youtu.be/3cD8tRUHvHo)
 * [X 4](https://youtu.be/EpeN8VozPlo)
   - Mama and papa have no existence at all 💩.
+  - [No brain at all.](https://youtu.be/VORcO3K8L2A)
 * [X 5](https://www.youtube.com/watch?v=cMshPNOXIfo)
 * [X 6](https://www.youtube.com/watch?v=uwE73l8H1ww)
   - Business owners mentality and the extension of their families globally. 

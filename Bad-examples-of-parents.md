@@ -35,8 +35,8 @@
 * [X 1](https://www.youtube.com/watch?v=9A4_GnALZd4)
 * [X 2](https://youtu.be/bHwfzrpkRQs)
 * [X 3](https://youtu.be/FuaMg5o9sWQ)
-  - Outsiders. Private education promotion regarding countryside savage people who promotes always to [extremism]
-(https://en.wikipedia.org/wiki/Extremism). 
+  - Outsiders. Private education promotion regarding countryside savage people who promotes always to [extremism.](https://en.wikipedia.org/wiki/Extremism)
+  - [Crazy person supports ISIS in Lebanon.](https://www.youtube.com/watch?v=pAoMyoug274)
   - [Crazy kids 0](https://youtu.be/b3v7dZOz1eo)
   - [Crazy kids 1](https://youtu.be/3cD8tRUHvHo)
   - [Crazy kids 2](https://youtu.be/7nUu5fizwjw)

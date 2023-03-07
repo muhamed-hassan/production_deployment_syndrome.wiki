@@ -36,6 +36,7 @@
 (https://en.wikipedia.org/wiki/Extremism). 
   - [Crazy kids 0](https://youtu.be/b3v7dZOz1eo)
   - [Crazy kids 1](https://youtu.be/3cD8tRUHvHo)
+  - [Crazy kids 2](https://youtu.be/7nUu5fizwjw)
 * [X 4](https://youtu.be/EpeN8VozPlo)
   - Mama and papa have no existence at all 💩.
   - [No brain at all.](https://youtu.be/VORcO3K8L2A)

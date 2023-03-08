@@ -16,6 +16,7 @@
 * Unrecognized words in [Arabic](https://en.wikipedia.org/wiki/Arabic) which its their [native language](https://en.wikipedia.org/wiki/First_language).
   - [i 0](https://youtu.be/y0kopg7SLG4)
   - [i 1](https://youtu.be/1Fq2Akyyiy8) 
+  - [i 2](https://youtu.be/42EUyK3yXlY)
 * How the fuck an [application (program)](https://en.wikipedia.org/wiki/Computer_program) can be built to support people in their life while they're speaking unrecognized [human language](https://en.wikipedia.org/wiki/Language)???? 
   - Another topics in [data structures](https://en.wikipedia.org/wiki/Data_structure) and [algorithms](https://en.wikipedia.org/wiki/Algorithm) are used to recognize/interpret voice/words/text to do certain useful life services.
     - [Speech Recognition](https://en.wikipedia.org/wiki/Speech_recognition)

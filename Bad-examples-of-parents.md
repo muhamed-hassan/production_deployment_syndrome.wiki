@@ -13,7 +13,9 @@
 ## [Bad example ❌](https://www.youtube.com/watch?v=OZqGXbWlpbQ) of people who do not know their [human rights](https://en.wikipedia.org/wiki/Human_rights) yet besides [countryside savage people](https://en.wikipedia.org/wiki/Uncontacted_peoples) who inject 💉 [poisoned thoughts 💩](https://en.wikipedia.org/wiki/Terrorism) inside their [brain 🧠](https://en.wikipedia.org/wiki/Human_brain) to do such thing. So take care 🛡 ⛔ 🚫. If you want to take your right or express yourself, then there is a legal channels to do that through a [governing system](https://en.wikipedia.org/wiki/Government) that manages a [country](https://en.wikipedia.org/wiki/Country) not as [savage people](https://en.wikipedia.org/wiki/Uncontacted_peoples).
 
 ### [Video 0](https://www.youtube.com/watch?v=L04StAP1VzU)
-* Unrecognized words in [Arabic](https://en.wikipedia.org/wiki/Arabic) which its their [native language](https://en.wikipedia.org/wiki/First_language). 
+* Unrecognized words in [Arabic](https://en.wikipedia.org/wiki/Arabic) which its their [native language](https://en.wikipedia.org/wiki/First_language).
+  - [i 0](https://youtu.be/y0kopg7SLG4)
+  - [i 1](https://youtu.be/1Fq2Akyyiy8) 
 * How the fuck an [application (program)](https://en.wikipedia.org/wiki/Computer_program) can be built to support people in their life while they're speaking unrecognized [human language](https://en.wikipedia.org/wiki/Language)???? 
   - Another topics in [data structures](https://en.wikipedia.org/wiki/Data_structure) and [algorithms](https://en.wikipedia.org/wiki/Algorithm) are used to recognize/interpret voice/words/text to do certain useful life services.
     - [Speech Recognition](https://en.wikipedia.org/wiki/Speech_recognition)

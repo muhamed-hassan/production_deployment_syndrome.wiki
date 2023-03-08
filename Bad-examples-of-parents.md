@@ -40,8 +40,7 @@
 * [X 1](https://www.youtube.com/watch?v=9A4_GnALZd4)
 * [X 2](https://youtu.be/bHwfzrpkRQs)
 * [X 3](https://youtu.be/FuaMg5o9sWQ)
-  - Outsiders. Private education promotion regarding countryside savage people who promotes always to [extremism.]
-(https://en.wikipedia.org/wiki/Extremism)
+  - Outsiders. Private education promotion regarding countryside savage people who promotes always to [extremism](https://en.wikipedia.org/wiki/Extremism)
     - [i 0](https://youtu.be/2itkFEXtMcE)
     - [i 1](https://youtu.be/Z9wtowvxN_4)
     - [i 2](https://youtu.be/A6KC9FddCJo)

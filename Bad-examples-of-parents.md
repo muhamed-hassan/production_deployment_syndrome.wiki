@@ -51,6 +51,7 @@
     - [i 6](https://youtu.be/mh79NmOocW4)
     - [i 7](https://www.youtube.com/watch?v=r_pvW54AJBg)
     - [i 8](https://youtu.be/7_hTQd3ixeM)
+    - [i 9](https://youtu.be/iAtKvOWBHPE)
     - [Ignorance that branding to petroleum products 🙀 🥋 🛢 ⛽ ⚗ ❌](https://www.youtube.com/watch?v=7Gdv5ywlIHE) instead of keeping [personal cleanness and hygiene 🤣](https://github.com/muhamed-hassan/self-care).
   - [Crazy person supports ISIS in Lebanon.](https://www.youtube.com/watch?v=pAoMyoug274)
     - ISIS is a general name of global terror gangs who hides under a religious cover regardless of its name.

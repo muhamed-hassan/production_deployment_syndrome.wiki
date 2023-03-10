@@ -45,6 +45,7 @@
 * [X 3](https://youtu.be/FuaMg5o9sWQ)
   - Outsiders. Private education promotion regarding countryside savage people who promotes always to [extremism](https://en.wikipedia.org/wiki/Extremism)
     - [Illegal families](https://en.wikipedia.org/wiki/Prostitution) says: طلب التوظيف عناية إسم مدير بعينه بدون الخضوع لإختبارات وظيفية
+      - Corrupted Citizen = Unqualified Employee
     - [i 0](https://youtu.be/2itkFEXtMcE)
     - [i 1](https://youtu.be/Z9wtowvxN_4)
     - [i 2](https://youtu.be/A6KC9FddCJo)

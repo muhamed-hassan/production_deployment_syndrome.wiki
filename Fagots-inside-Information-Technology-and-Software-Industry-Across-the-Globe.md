@@ -12,6 +12,7 @@
   - [Brazilian Jiu-Jitsu](https://youtu.be/PfQXzqE2tHw)
   - [Japanese Aikido](https://youtu.be/jw_O6N8eLe8)
   - [Korean Taekwondo](https://youtu.be/gnO-1I4oes0)
+  - [Japanese Karate](https://youtu.be/R_ivManmNFg)
 
 ***
 ***

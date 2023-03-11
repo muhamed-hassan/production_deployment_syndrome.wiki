@@ -10,6 +10,7 @@
 * [X 8](https://youtu.be/3dt1jBzSxwU)
 * Sports in Corporates [Private-Sector]
   - [Brazilian Jiu-Jitsu](https://youtu.be/PfQXzqE2tHw)
+  - [Japanese Aikido](https://youtu.be/jw_O6N8eLe8)
 
 ***
 ***

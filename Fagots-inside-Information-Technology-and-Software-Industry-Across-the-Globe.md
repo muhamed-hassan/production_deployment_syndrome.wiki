@@ -6,6 +6,8 @@
 * [X 4](https://youtu.be/QL7oo9PkFCY)
 * [X 5](https://youtu.be/nhxEaa-QWFs)
 * [X 6](https://youtu.be/ptKksQ5FSLk)
+* [X 7](https://youtu.be/30cxeG2Bgd4)
+* [X 8](https://youtu.be/3dt1jBzSxwU)
 
 ***
 ***

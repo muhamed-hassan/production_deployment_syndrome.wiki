@@ -11,6 +11,7 @@
 * [X 9](https://youtu.be/8200wO3kyRw)
 * [X 10](https://youtu.be/Xrwy4bNg9Ho)
 * Bullshit 🤡 🙀 💩 in Corporates [Private-Sector]
+  - [Mo7n part 2](https://youtu.be/D8sKs7PfSFA)
   - [Brazilian Jiu-Jitsu](https://youtu.be/PfQXzqE2tHw)
   - [Japanese Aikido](https://youtu.be/jw_O6N8eLe8)
   - [Korean Taekwondo](https://youtu.be/gnO-1I4oes0)

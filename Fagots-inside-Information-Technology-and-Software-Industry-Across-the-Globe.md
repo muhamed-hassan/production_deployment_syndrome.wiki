@@ -9,6 +9,7 @@
 * [X 7](https://youtu.be/30cxeG2Bgd4)
 * [X 8](https://youtu.be/3dt1jBzSxwU)
 * [X 9](https://youtu.be/8200wO3kyRw)
+* [X 10](https://youtu.be/Xrwy4bNg9Ho)
 * Bullshit 🤡 🙀 💩 in Corporates [Private-Sector]
   - [Brazilian Jiu-Jitsu](https://youtu.be/PfQXzqE2tHw)
   - [Japanese Aikido](https://youtu.be/jw_O6N8eLe8)

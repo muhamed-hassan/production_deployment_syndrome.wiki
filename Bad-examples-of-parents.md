@@ -58,6 +58,7 @@
     - [i 8](https://youtu.be/7_hTQd3ixeM)
     - [i 9](https://youtu.be/iAtKvOWBHPE)
     - [i 10](https://youtu.be/E7n0BHCXpZE)
+    - [Mother fuckers parents who seizing their kids capabilities.](https://youtu.be/9K6pMrUXsUs)
     - [Result of illegal marriage in action](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Fagots-inside-Information-Technology-and-Software-Industry-Across-the-Globe)
     - [Crazy countryside savage parents.](https://www.youtube.com/playlist?list=PLaCGDH6_Ev57WkFvfLJuxEPH0CcG-Hlwu)
     - [Sample crazy mothers of countryside savage people.](https://youtu.be/rQXPqhQWnJk)

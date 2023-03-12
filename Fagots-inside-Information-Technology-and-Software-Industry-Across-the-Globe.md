@@ -11,13 +11,13 @@
 * [X 9](https://youtu.be/8200wO3kyRw)
 * [X 10](https://youtu.be/Xrwy4bNg9Ho)
 * Bullshit 🤡 🙀 💩 in Corporates [Private-Sector]
-  - [Mo7n part 2](https://youtu.be/D8sKs7PfSFA)
+  - [Mo7n part 2 💌](https://youtu.be/D8sKs7PfSFA)
   - [Authentic Oriental Belly Dancing 💃](https://youtu.be/SkKylSHfSPM)
-  - [Brazilian Jiu-Jitsu](https://youtu.be/PfQXzqE2tHw)
-  - [Japanese Aikido](https://youtu.be/jw_O6N8eLe8)
-  - [Korean Taekwondo](https://youtu.be/gnO-1I4oes0)
-  - [Japanese Karate](https://youtu.be/R_ivManmNFg)
-  - [Chinese Kung-Fu](https://youtu.be/D2W605JFCTU)
+  - [Brazilian Jiu-Jitsu 🤼‍♀️](https://youtu.be/PfQXzqE2tHw)
+  - [Japanese Aikido 🎨](https://youtu.be/jw_O6N8eLe8)
+  - [Korean Taekwondo 🎽](https://youtu.be/gnO-1I4oes0)
+  - [Japanese Karate 🥋](https://youtu.be/R_ivManmNFg)
+  - [Chinese Kung-Fu 🥊](https://youtu.be/D2W605JFCTU)
   - [hypocrites](https://youtu.be/yrR2GgnDUqQ)
 
 ***

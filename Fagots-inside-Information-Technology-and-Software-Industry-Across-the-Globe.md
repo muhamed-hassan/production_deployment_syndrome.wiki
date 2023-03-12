@@ -12,6 +12,7 @@
 * [X 10](https://youtu.be/Xrwy4bNg9Ho)
 * Bullshit 🤡 🙀 💩 in Corporates [Private-Sector]
   - [Mo7n part 2 💌](https://youtu.be/D8sKs7PfSFA)
+    - [Naughty teenagers](https://en.wikipedia.org/wiki/Immature_personality_disorder) 
   - [Authentic Oriental Belly Dancing 💃](https://youtu.be/SkKylSHfSPM)
   - [Brazilian Jiu-Jitsu 🤼‍♀️](https://youtu.be/PfQXzqE2tHw)
   - [Japanese Aikido 🎨](https://youtu.be/jw_O6N8eLe8)

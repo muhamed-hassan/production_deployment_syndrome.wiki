@@ -68,6 +68,7 @@
   - [Crazy kids 2](https://youtu.be/7nUu5fizwjw)
   - [Crazy kids 3](https://youtu.be/FTikSZVoNmo)
   - [Crazy kids 4](https://youtu.be/Blq7dSWLmb4)
+  - [Crazy kids 5](https://youtu.be/i0_sudMpJWY)
 * [X 4](https://youtu.be/EpeN8VozPlo)
   - Mama and papa have no existence at all 💩.
   - [No brain at all.](https://youtu.be/VORcO3K8L2A)

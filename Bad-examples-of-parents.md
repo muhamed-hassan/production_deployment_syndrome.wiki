@@ -96,29 +96,7 @@
 
 ***
 
-![harley_quinn_by_patrickbrown_def5b5c-fullview](https://user-images.githubusercontent.com/17825804/220838111-0c62a797-bc0c-4e99-9395-482acd6ec987.jpg)
-
-![joker-blogroll-1673049590634](https://user-images.githubusercontent.com/17825804/220838136-f1c745fa-521d-4462-93ee-8f3deeedfd0f.jpg)
-
-![https___hypebeast com_image_2021_07_jnd-studios-hyperreal-harley-quinn-statue-01](https://user-images.githubusercontent.com/17825804/220838259-2887dfba-95e2-4f3a-9512-324ee121b8c4.png)
-
-![Jared_Leto_Joker_Suicide_Squad](https://user-images.githubusercontent.com/17825804/220838274-0b6057cf-a8fa-45c8-b128-eeff27a6819a.jpg)
-
-![1674053587400](https://user-images.githubusercontent.com/17825804/220840455-292bd5a6-6472-4aad-8e16-2fa7590e6c86.png)
-
-![1675077726974](https://user-images.githubusercontent.com/17825804/220840462-47c1d5f3-7633-410a-8d8e-8097ad310ba9.png)
-
-![655c74aa73675f49313d5a7986ef5eae](https://user-images.githubusercontent.com/17825804/222095074-15a0d566-21c4-4bd1-af32-12286ecbc61d.png)
-
-![fd760f717df9319c30093d15c603c9bf](https://user-images.githubusercontent.com/17825804/222436497-b7456268-a267-4448-a3a2-89ec14fe16a6.png)
-
-![312118Image1](https://user-images.githubusercontent.com/17825804/222958769-2533572f-3e80-4937-9e45-1c756d426aee.jpg)
-
-![174361-1605132994](https://user-images.githubusercontent.com/17825804/222958775-1b96a126-bebd-4c8d-abe5-9c4e70e7a8be.jpg)
-
-![422054Image1](https://user-images.githubusercontent.com/17825804/222958778-14dbd415-b12b-488f-997f-77f1f7e094bb.jpg)
-
-![egypt](https://user-images.githubusercontent.com/17825804/222958782-918dd308-de42-43a9-9fa1-869c4ae03322.jpg)
+# [Samples of countryside savage dogs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Countryside-savage-dogs)
 
 ***
 

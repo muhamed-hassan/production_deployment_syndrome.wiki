@@ -49,6 +49,7 @@
         - ابن/بنت الناس -> ابن/بنت الزنا فى اللغة العربية ولا يصح تعليمها للأطفال 
           - تعنى شخص لا يعرف أباه وأمه و من المفترض أن يقال بإسم إبن/بنت الأب/الأم مباشرة  
       - علم فراسة الفلاحين غير مجدى فى الواقع ولابد دراسة علم النفس بدلا من الاعتماد على جهل اليهود
+        - [Psychology:](https://en.wikipedia.org/wiki/Psychology) The science of personality analysis NOT fucken rumors from the uneducated stuff.
       - [What the hell???](https://youtu.be/DtyF7-L_wIw)
     - [i 0](https://youtu.be/2itkFEXtMcE)
     - [i 1](https://youtu.be/Z9wtowvxN_4)

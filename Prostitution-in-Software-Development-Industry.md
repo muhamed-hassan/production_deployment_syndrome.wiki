@@ -17,3 +17,14 @@
 ![sz0cb1xt5u161](https://user-images.githubusercontent.com/17825804/224642223-5368dfe7-bdba-40aa-a6ff-58ad4830a617.png)
 
 ![nvrpt44due141](https://user-images.githubusercontent.com/17825804/224642233-97d8a8b8-2de2-4899-81a7-7ed4c4a81365.png)
+
+![wp11076841](https://user-images.githubusercontent.com/17825804/224815664-cc72efb0-6856-4e86-899b-0b39b0cad8a5.jpg)
+
+![2795585-article-what-is-a-genius-iq-scoreecf71fe1-aadb-424b-b6ce-9a15002d2fdd-5a56782989eacc003758bb57](https://user-images.githubusercontent.com/17825804/224815685-609edd65-8e33-4d2a-8493-01346a9eaac0.png)
+
+![iq-scale-distribution-infographic_74440-1836](https://user-images.githubusercontent.com/17825804/224815691-8a82241d-fd9c-458b-84a1-9a50836c2c31.png)
+
+![Piis5O3](https://user-images.githubusercontent.com/17825804/224815697-e95fc4fd-d347-4060-a2ed-daccf97deaf5.jpg)
+
+![wallpaper-strange-funny-weird-crazy-absurd-awesome-720](https://user-images.githubusercontent.com/17825804/224815700-7ee09a40-8dbb-408d-b165-c8183087faea.png)
+

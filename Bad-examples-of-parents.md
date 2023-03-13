@@ -46,7 +46,8 @@
   - Outsiders. Private education promotion regarding countryside savage people who promotes always to [extremism](https://en.wikipedia.org/wiki/Extremism)
     - [Illegal families](https://en.wikipedia.org/wiki/Prostitution) says: طلب التوظيف عناية إسم مدير بعينه بدون الخضوع لإختبارات وظيفية
       - [Corrupted Citizen = Unqualified Employee = معرص ابن فلاحة جاهل إرهابي](https://en.wikipedia.org/wiki/Uncontacted_peoples)
-        - ابن/بنت الناس -> ابن/بنت الزنا فى اللغة العربية ولا يصح تعليمها للأطفال   
+        - ابن/بنت الناس -> ابن/بنت الزنا فى اللغة العربية ولا يصح تعليمها للأطفال 
+          - تعنى شخص لا يعرف أباه وأمه و من المفترض أن يقال بإسم إبن/بنت الأب/الأم مباشرة  
       - [What the hell???](https://youtu.be/DtyF7-L_wIw)
     - [i 0](https://youtu.be/2itkFEXtMcE)
     - [i 1](https://youtu.be/Z9wtowvxN_4)

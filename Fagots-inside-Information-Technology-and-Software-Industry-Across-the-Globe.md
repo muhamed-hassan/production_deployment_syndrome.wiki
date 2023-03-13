@@ -13,7 +13,7 @@
 * Bullshit 🤡 🙀 💩 in Corporates [Private-Sector]
   - [Mo7n part 2 💌](https://youtu.be/D8sKs7PfSFA)
     - [Naughty teenagers](https://en.wikipedia.org/wiki/Immature_personality_disorder) 
-  - [Snake Cats](https://youtu.be/QL8KL9hvSMs)
+  - [Snake 🐍 Cats 🐱](https://youtu.be/QL8KL9hvSMs)
   - [Movie Makers 📽 🎬 🎞 🎥](https://youtu.be/yMu7VOaMuqU)
   - [Movie Makers part 2 📽 🎬 🎞 🎥](https://youtu.be/AnBKlNqrKVU)
   - [Authentic Oriental Belly Dancing 💃](https://youtu.be/SkKylSHfSPM)

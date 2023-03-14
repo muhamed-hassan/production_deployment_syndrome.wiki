@@ -62,7 +62,7 @@
     - [i 8](https://youtu.be/7_hTQd3ixeM)
     - [i 9](https://youtu.be/iAtKvOWBHPE)
     - [i 10](https://youtu.be/E7n0BHCXpZE)
-    - [Whore](https://youtu.be/VZkOGJahBps)
+    - [Whore 😻](https://youtu.be/VZkOGJahBps)
     - [Prostitution = Hackathons = Competitive Programming = IQ](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Prostitution-in-Software-Development-Industry)
     - [Mother fuckers parents who seizing their kids capabilities.](https://youtu.be/9K6pMrUXsUs)
     - [Result of illegal marriage in action](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Fagots-inside-Information-Technology-and-Software-Industry-Across-the-Globe)

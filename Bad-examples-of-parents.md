@@ -63,6 +63,7 @@
     - [i 9](https://youtu.be/iAtKvOWBHPE)
     - [i 10](https://youtu.be/E7n0BHCXpZE)
     - [Uneducated Family which violates it's privacy and bring that down to the kids](https://youtu.be/R1gaK1XoP2E)
+    - [What the fuck???](https://youtu.be/8AGKfwH477c)
     - [Whore 😻](https://youtu.be/VZkOGJahBps)
     - [Prostitution = Hackathons = Competitive Programming = IQ](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Prostitution-in-Software-Development-Industry)
     - [Mother fuckers parents who seizing their kids capabilities.](https://youtu.be/9K6pMrUXsUs)

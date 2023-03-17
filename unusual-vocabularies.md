@@ -4,5 +4,5 @@ It's will make [miscommunication](https://en.wikipedia.org/wiki/Miscommunication
 
 Examples:
 * Wordplay
-  - If you want to deliver a message to a person, then you have to deliver it directly using less words as much as you can with a proper voice tone.
+  - If you want to deliver a message to a person, then you have to deliver it directly using less words as much as you can with a proper voice tone unlike countryside savage dogs.
 * Dirty talks as gossips, bullying, spreading rumors, ..., etc

@@ -9,7 +9,7 @@
 
 ***
 
-## Samples of nasty pickled things:
+## Samples of nasty pickled things 💩:
  
 ![maxresdefault](https://user-images.githubusercontent.com/17825804/225891386-47006679-6076-4591-82e1-7845f67ae69c.jpg)
 

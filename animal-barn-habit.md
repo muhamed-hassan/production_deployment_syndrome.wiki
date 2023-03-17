@@ -4,7 +4,7 @@
 
 * [Pickling](https://en.wikipedia.org/wiki/Pickling) (It causes bad smell 💨 🤢 🤮 to both human body and home besides [poisoning](https://en.wikipedia.org/wiki/Poison) the [human body](https://github.com/muhamed-hassan/self-care/wiki/Human-body) at some point of time):
   - [Fish 🐟 🐠 🐡 🦈 🦐](https://en.wikipedia.org/wiki/Fish) (Fese5)
-  - [Cheese](https://en.wikipedia.org/wiki/Cheese) (mesh)
+  - [Cheese 🧀](https://en.wikipedia.org/wiki/Cheese) (mesh)
   - [Vegetables](https://en.wikipedia.org/wiki/Vegetable) (torshi)
 
 ***

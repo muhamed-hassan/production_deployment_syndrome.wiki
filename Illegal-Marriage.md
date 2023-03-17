@@ -45,7 +45,15 @@ Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and
 
 **No fucken 🤬 stranger than the people who belongs to home 🏢 shall enter it. Just wife and husband and their kids if any. To avoid polluting it with shit 🎭 💩 🤡 😈 👽 🙀 💃 🐷 🐍 🥂 🎠 🚬 🚭.**
 
-**Note for [males](https://en.wikipedia.org/wiki/Male) ♂️:** another addition to your [manhood](https://en.wikipedia.org/wiki/Masculinity) is covering the life expenses of the new home by having a money from [stable legal job](https://www.linkedin.com/pulse/how-professional-your-career-whether-youre-working-hassan-eg-/) to avoid being a `GAY 🤡`.
+***
+
+**Note to [males](https://en.wikipedia.org/wiki/Male) ♂️ who turned to MEN:** 
+
+Another addition to your [manhood](https://en.wikipedia.org/wiki/Masculinity) is covering the life expenses of the new home by having a money from [stable legal job](https://www.linkedin.com/pulse/how-professional-your-career-whether-youre-working-hassan-eg-/) to avoid being a `GAY 🤡`.
+
+There is a difference between a man 💪 🧠 and a fagot 🤡. 
+
+***
 
 Successful ✅ marriage is marked with self-independence to [males ♂️](https://en.wikipedia.org/wiki/Male) and [females ♀️](https://en.wikipedia.org/wiki/Female) unlike [`prostitution`](https://en.wikipedia.org/wiki/Prostitution) AKA [mama in everything 🤡](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 

@@ -49,6 +49,7 @@
           - تعنى شخص لا يعرف أباه وأمه و من المفترض أن يقال بإسم إبن/بنت الأب/الأم مباشرة  
       - علم فراسة الفلاحين غير مجدى فى الواقع ولابد دراسة علم النفس بدلا من الاعتماد على جهل اليهود
         - [Psychology:](https://en.wikipedia.org/wiki/Psychology) The science of personality analysis NOT fucken rumors from the uneducated stuff.
+        - [Dreams](https://en.wikipedia.org/wiki/Dream) are direct messages from [Allah (the god of universe)](https://en.wikipedia.org/wiki/Allah), so do not misinterpret them by sharing with wrong people.
       - [What the hell???](https://youtu.be/DtyF7-L_wIw)
     - [i 0](https://youtu.be/2itkFEXtMcE)
     - [i 1](https://youtu.be/Z9wtowvxN_4)

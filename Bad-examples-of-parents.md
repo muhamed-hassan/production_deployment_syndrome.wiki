@@ -61,6 +61,8 @@
     - [i 8](https://youtu.be/7_hTQd3ixeM)
     - [i 9](https://youtu.be/iAtKvOWBHPE)
     - [i 10](https://youtu.be/E7n0BHCXpZE)
+    - Teaching the kids unusual vocabularies of their native language which is unrecognized to other humans.
+      - It's will make miscommunication/misunderstanding with other humans whether they're speaking the same language or they're use an intermediate language as English during conversation/writing.
     - [Living in a fantasy world unlike the civilized life which have been taught to us along the history from the prophets and still 😇](https://youtu.be/0KSOMA3QBU0)
     - [Animal barn habit AKA zreba](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/animal-barn-habit)
     - [Uneducated Family ❌ which violates it's privacy 🛡 and bring that down to the kids](https://youtu.be/R1gaK1XoP2E)

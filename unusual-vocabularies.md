@@ -1,4 +1,4 @@
-It's will make miscommunication/misunderstanding with other humans whether they're speaking the same language or they're use an intermediate language as [English](https://github.com/muhamed-hassan/references-in-english) during conversation/writing.
+It's will make miscommunication/misunderstanding with other humans whether they're speaking the same [language](https://en.wikipedia.org/wiki/Language) or they're use an intermediate [language](https://en.wikipedia.org/wiki/Language) as [English](https://github.com/muhamed-hassan/references-in-english) during conversation/writing.
 
 ***
 

@@ -1,1 +1,6 @@
 It's will make miscommunication/misunderstanding with other humans whether they're speaking the same language or they're use an intermediate language as English during conversation/writing.
+
+Examples:
+* Wordplay
+  - If you want to deliver a message to person, then you have to deliver it directly using less words as much as you can with a proper voice tone.
+* Dirty talks as gossips, bullying, spreading rumors, ..., etc

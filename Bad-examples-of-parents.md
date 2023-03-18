@@ -69,6 +69,7 @@
     - [What the fuck???](https://youtu.be/8AGKfwH477c)
     - Crazy mothers who can not recognize their [body](https://github.com/muhamed-hassan/self-care/wiki/Human-body) yet due to their [ignorance](https://en.wikipedia.org/wiki/Ignorance), so they start attacking kids at home using various ways as [illegal marriage](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage) and working early to bring money to them before getting a suitable degree from a legal [education](https://en.wikipedia.org/wiki/Education) as [vocational](https://en.wikipedia.org/wiki/Vocational_education) or [university](https://en.wikipedia.org/wiki/University) one besides others ...
     - [Whore 😻](https://youtu.be/VZkOGJahBps)
+    - ONLY slaves get sold in exchange of [something](https://youtu.be/q9xpyb6k_OE).
     - [Prostitution = Hackathons = Competitive Programming = IQ](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Prostitution-in-Software-Development-Industry)
     - [Mother fuckers parents who seizing their kids capabilities.](https://youtu.be/9K6pMrUXsUs)
     - [Result of illegal marriage in action](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Fagots-inside-Information-Technology-and-Software-Industry-Across-the-Globe)

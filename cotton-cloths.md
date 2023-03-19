@@ -1,3 +1,7 @@
+### Just check this [tutorial for more details](https://github.com/muhamed-hassan/self-care/wiki/Cloths) regarding how to buy them.
+
+***
+
 ![330010301000_CF](https://user-images.githubusercontent.com/17825804/216810886-3a9465f2-da84-4eb4-8e6b-2beddf1327d4.jpg)
 
 ![615DRIg1LmL _AC_UF1000,1000_QL80_](https://user-images.githubusercontent.com/17825804/216810600-a9478167-acbe-4eb5-b9f5-7954a969c5d4.jpg)

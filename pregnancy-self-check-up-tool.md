@@ -10,6 +10,5 @@
 
 ***
 
-![download](https://user-images.githubusercontent.com/17825804/217445010-9dcf97bf-6835-4d22-8deb-283b3bc127bc.png)
+![maxresdefault](https://user-images.githubusercontent.com/17825804/226154741-eb1ea1e3-b8ad-49a5-90d1-b3c75558b93b.jpg)
 
-![WHPM-PREG_MID-4](https://user-images.githubusercontent.com/17825804/217445025-c58bece0-f2c1-4744-ad55-8c9cd70e3bf5.jpg)

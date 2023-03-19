@@ -18,7 +18,7 @@ First of all you need to know the raw materials you're about to combine ➕ to m
   - [Cooking Oil](https://en.wikipedia.org/wiki/Cooking_oil)
   - [Ghee](https://en.wikipedia.org/wiki/Ghee)
 
-[Rice](https://en.wikipedia.org/wiki/Rice) or [bread](https://en.wikipedia.org/wiki/Bread) can be eaten beside this meal upon desire.
+[Rice 🍚](https://en.wikipedia.org/wiki/Rice) or [bread 🍞 🥖](https://en.wikipedia.org/wiki/Bread) can be eaten beside this meal upon desire.
 ***
 
 The `next state` is preparing the meal via [kitchen](https://en.wikipedia.org/wiki/Kitchen) [tools](https://en.wikipedia.org/wiki/Kitchenware) as knives 🔪.

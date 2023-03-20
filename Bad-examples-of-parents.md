@@ -86,7 +86,7 @@
   - [Crazy kids 3](https://youtu.be/FTikSZVoNmo)
   - [Crazy kids 4](https://youtu.be/Blq7dSWLmb4)
   - [Crazy kids 5](https://youtu.be/i0_sudMpJWY)
-  - [Saklna wi estlwa7 🥚 🍳](https://youtu.be/6FlLp-lEwW8)
+  - [Saklna wi estlwa7 🥚 🍳 AKA sharamet](https://youtu.be/6FlLp-lEwW8)
 * [X 4](https://youtu.be/EpeN8VozPlo)
   - Mama and papa have no existence at all 💩.
   - [No brain at all.](https://youtu.be/VORcO3K8L2A)

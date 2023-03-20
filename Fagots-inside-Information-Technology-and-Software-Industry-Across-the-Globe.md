@@ -35,6 +35,7 @@
   - [Fine arts](https://youtu.be/xEH_5T9jMVU)
   - [sh2t el fala7een](https://youtu.be/7gt5XknQ0TU)
   - [hgs AKA fake talks](https://youtu.be/KUDUOJXOz6E)
+  - [Fun day](https://youtu.be/gfB1exz-Suk)
 
 ***
 

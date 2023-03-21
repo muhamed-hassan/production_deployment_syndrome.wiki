@@ -87,9 +87,7 @@
   - [Crazy kids 4](https://youtu.be/Blq7dSWLmb4)
   - [Crazy kids 5](https://youtu.be/i0_sudMpJWY)
   - [Saklna wi estlwa7 🥚 🍳 AKA sharamet](https://youtu.be/6FlLp-lEwW8)
-  - [Crazy parents who used to ask for some services from witchers 🧙‍♂️ 🤢 😈 🤡 💩 😻 👎 🤮 🐷 🐭 🎃 🥋 ⚠ 🛡 ⛔ 🚫 ❌](https://youtu.be/_qWc5wjp0rU)
-    - [Sample 0](https://www.youtube.com/watch?v=-75e758_bQ4)
-    - [Sad illegal reality across the globe 🗺 which get evaporated via `SPECIAL-FORCES` upon identification](https://www.youtube.com/playlist?list=PLHbd0AdnzwrhhwsLNmYGuT9aXo2d-xx8p)
+  - [Crazy parents who used to ask for some services from witchers 🧙‍♂️ 🤢 😈 🤡 💩 😻 👎 🤮 🐷 🐭 🎃 🥋 ⚠ 🛡 ⛔ 🚫 ❌](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Jiggling)
 * [X 4](https://youtu.be/EpeN8VozPlo)
   - Mama and papa have no existence at all 💩.
   - [No brain at all.](https://youtu.be/VORcO3K8L2A)

@@ -2,7 +2,7 @@
 
 because the marriage [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) is invalid due to both contract parties (groom and bride) are forced to do so and they're [not educated](https://en.wikipedia.org/wiki/Uncontacted_peoples) enough to resist such force.
 
-Fake love stories among entire family members without maintain privacy at all 🤔.
+Fake love 😻 stories among entire family members without maintain privacy 🛡 at all 🤔.
 
 Any [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) in the world shall be defined according this formula: **Justice = Causality + Damage Effect**
 

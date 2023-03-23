@@ -104,6 +104,7 @@
 * [FALLA7EEN CLOTHES 🛡](https://www.youtube.com/watch?v=uXLiXx5e_04)
 * [❌ نية جريمة مع سبق الإصرار والترصد](https://www.youtube.com/watch?v=r5GdkrC7kK8)
 * [What the fuck is this shit ???](https://www.youtube.com/watch?v=lpGO4TcLCpc)
+* [Motivational speeches ❌ will make you hit the wall, just re-use the science wisely and be aware of what get into your brain before taking any action based on it.](https://youtu.be/wnHW6o8WMas)
 
 ### [Video 5](https://youtu.be/pZZgFlUVRC0)
 

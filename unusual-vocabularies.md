@@ -8,6 +8,7 @@ Examples:
   - You have to follow [social distancing rules](https://en.wikipedia.org/wiki/Social_distancing) during face to face interactions to avoid [miscommunication](https://en.wikipedia.org/wiki/Miscommunication)/misunderstanding with other humans unlike countryside savage dogs.
   - تحوير الفلاحين المعرصين فى الكلام الغير قادرين على النطق بلغة بشرية مفهومة بسبب جهلهم لعدم دمجهم فى المنظومة التعليمية
     - [Making kids as animals](https://youtu.be/7BJ3ZXpserc)
+    - [sharsha7a fala7i in action ❌ => AR version](https://youtu.be/TUmJ76lq9xQ)
 * Dirty talks as gossips, bullying, spreading rumors, ..., etc
 
 ***

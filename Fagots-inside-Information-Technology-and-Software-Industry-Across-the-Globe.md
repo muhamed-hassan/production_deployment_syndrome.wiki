@@ -40,6 +40,7 @@
   - [Sahwaka](https://youtu.be/3fSxdJkTvJ8)
   - [Sahwaka part 2](https://youtu.be/rY80gJ3apZo)
   - [Oriental fine arts](https://youtu.be/OCq9sSrJ5EM)
+  - [7ewarat neswan - حوارات نسوان](https://www.youtube.com/playlist?list=PLgjpd06xlCc03yh0VG3EkyWKDpUOT-AGE)
 
 ***
 

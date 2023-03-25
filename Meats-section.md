@@ -1,21 +1,21 @@
-# Beef Meet [Whole]:
+# Beef 🐄 Meet [Whole]:
 ![90099088_XL1_20210902](https://user-images.githubusercontent.com/17825804/227719648-f6887c48-cdd1-4e3c-badc-286ceda909cb.png)
 ![Frozen-Beef-Cubes](https://user-images.githubusercontent.com/17825804/227719663-a3885b2f-c203-441b-91c5-053a84acaf51.png)
 
-# Beef Meet [Ground]:
+# Beef 🐄 Meet [Ground]:
 ![POG-Original_Front_Final-1](https://user-images.githubusercontent.com/17825804/227719666-cf80b8c6-e80d-40ae-8d7e-846ac460e185.jpg)
 ![ground-beef-defrost-horiz-0822-2000-e1096624c40343deb6901d31818b639f](https://user-images.githubusercontent.com/17825804/227719665-9217b06e-fefe-4659-9100-b58649e16ba3.jpg)
 
-# Sheep Meet:
+# Sheep 🐑 Meet:
 ![2560px-2017-04-15_Lamb_meat_for_sale_at_Australian_supermarket](https://user-images.githubusercontent.com/17825804/227719969-1b1d75ef-ef73-4c9e-bdff-31c5b25fa322.jpg)
 ![36_lamb_00](https://user-images.githubusercontent.com/17825804/227719995-0ac6500b-ac9f-4ab1-8b26-366a26ece38e.jpg)
 
 ***
 
-# Chicken:
+# Chicken 🐓:
 ![Drugs-seized-in-frozen-chicken](https://user-images.githubusercontent.com/17825804/227719651-070e40b3-8303-4954-b0eb-9d29573ffb71.jpg)
 ![whole-chicken-frozen](https://user-images.githubusercontent.com/17825804/227719668-40d4c358-4ccb-4c7f-91a3-55885fdd5683.png)
 
-# Duck:
+# Duck 🦆:
 ![DUCK-WH-FRZ-EA-2 5KG_530x@2x](https://user-images.githubusercontent.com/17825804/227719662-7ecc6c32-ec13-4b3b-be83-c12972d06f80.png)
 ![Wild_Meat_Company291_gressingham-whole_web](https://user-images.githubusercontent.com/17825804/227719645-e5887d04-eb6b-40c0-a64b-1339b53a0bc8.png)

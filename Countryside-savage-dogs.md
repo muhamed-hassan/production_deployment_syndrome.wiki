@@ -15,3 +15,7 @@
 ![amazon-s-women-in-innovation-bursary](https://user-images.githubusercontent.com/17825804/227704510-22c2d546-0e0c-4cc0-b0bb-12a3e3c91e46.jpg)
 ![amazon](https://user-images.githubusercontent.com/17825804/227704728-9367fa2a-5003-497f-9d59-53b43370baae.jpg)
 ![epamers-celebrating-pride-in-hungary](https://user-images.githubusercontent.com/17825804/227704731-38f794f1-5c6a-473f-b3c8-6fcba6a0d671.jpg)
+![facebookers-in-austin-get-into-formation-upon-learning-that-we-re-1-in](https://user-images.githubusercontent.com/17825804/227704950-f2bc92c7-b6e6-4266-bd5e-b9a09af80616.jpg)
+![facebook-singapore-apac](https://user-images.githubusercontent.com/17825804/227704951-449d3948-7e8d-4c06-80c2-833be704dac5.jpg)
+![facebook-singapore-wishes-everyone-a-happy-lunar-new-year-employees](https://user-images.githubusercontent.com/17825804/227704952-6daba389-701e-480b-b4ee-92250d9ba92b.jpg)
+![happy-halloween-from-the-facebook-team-halloween](https://user-images.githubusercontent.com/17825804/227704953-e87668e4-42a4-4ccd-a171-f185d9814111.jpg)

@@ -60,6 +60,8 @@
     - a whore who can not keep her self clean using [simple routine as this one](https://github.com/muhamed-hassan/self-care).
       - مره معووجة
       - [unusual vocabularies syndrome AKA mks7a mshlola - مكسحة مشلولة](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/unusual-vocabularies)
+* [Night Night 😉](https://youtu.be/5wMMh0X2sMM) 
+
 ***
 
 [Sample of basics of Martial-Arts to kids as cartoon](https://youtu.be/BUeL3EMPd6I), but not everyone can use it's real brute-force in reality unless it's under the umbrella of a governing system, little sluts 😇.

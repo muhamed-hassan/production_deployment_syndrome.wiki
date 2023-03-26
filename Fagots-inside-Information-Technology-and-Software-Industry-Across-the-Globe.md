@@ -1,4 +1,4 @@
-# Samples:
+# Samples of [bad-choices](https://youtu.be/FxFjgLAw1uk):
 * [X 0](https://youtu.be/ReZY-fokSXw)
 * [X 1](https://youtu.be/mSDk67Xgj1Q)
 * [X 2](https://youtu.be/5lBCLpIkHb0)

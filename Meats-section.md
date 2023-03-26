@@ -14,6 +14,8 @@
 
 ***
 
+**Cleaning is done via knife and water ONLY**
+
 # Chicken 🐓:
 ![Drugs-seized-in-frozen-chicken](https://user-images.githubusercontent.com/17825804/227719651-070e40b3-8303-4954-b0eb-9d29573ffb71.jpg)
 ![whole-chicken-frozen](https://user-images.githubusercontent.com/17825804/227719668-40d4c358-4ccb-4c7f-91a3-55885fdd5683.png)
@@ -21,6 +23,8 @@
 ![AdobeStock_192756032_1_ jpegCHICKEN_1024x1024@2x](https://user-images.githubusercontent.com/17825804/227758549-3d083c62-b963-4957-b713-5eb2f0707074.png)
 
 ***
+
+**Cleaning is done via knife and water ONLY**
 
 # Duck 🦆:
 ![DUCK-WH-FRZ-EA-2 5KG_530x@2x](https://user-images.githubusercontent.com/17825804/227719662-7ecc6c32-ec13-4b3b-be83-c12972d06f80.png)

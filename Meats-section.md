@@ -41,3 +41,10 @@ Minimum cooking time on fire is 2 hours with observation to disjoint the meat ti
 ![DuckBreast1200x800](https://user-images.githubusercontent.com/17825804/227759119-40fd1881-f805-4c8b-b42c-5a490840fde0.png)
 ![duck-leg-400g-free-range-frozen-536858](https://user-images.githubusercontent.com/17825804/227759122-1512f6a4-bd00-4822-97f1-32adb0ea146f.png)
 
+***
+***
+
+# Cutting Boards:
+![38499_can-small-cutting-boards-1631](https://user-images.githubusercontent.com/17825804/227759218-2948e0f0-e9f4-414c-a456-aa16ecf5f2c0.png)
+![Cutting+Board+Best+Pic](https://user-images.githubusercontent.com/17825804/227759219-19b20c88-db36-468b-ac78-28d5b4153f5d.jpg)
+

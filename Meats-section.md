@@ -14,9 +14,10 @@
 
 ***
 
+# Chicken 🐓:
+
 **Cleaning is done via knife and water ONLY**
 
-# Chicken 🐓:
 ![Drugs-seized-in-frozen-chicken](https://user-images.githubusercontent.com/17825804/227719651-070e40b3-8303-4954-b0eb-9d29573ffb71.jpg)
 ![whole-chicken-frozen](https://user-images.githubusercontent.com/17825804/227719668-40d4c358-4ccb-4c7f-91a3-55885fdd5683.png)
 ![frozen-chicken-leg-quarters-10kg-large](https://user-images.githubusercontent.com/17825804/227758539-357dcbb9-10dd-404e-8992-584a279ec0dc.jpeg)
@@ -24,9 +25,10 @@
 
 ***
 
+# Duck 🦆:
+
 **Cleaning is done via knife and water ONLY**
 
-# Duck 🦆:
 ![DUCK-WH-FRZ-EA-2 5KG_530x@2x](https://user-images.githubusercontent.com/17825804/227719662-7ecc6c32-ec13-4b3b-be83-c12972d06f80.png)
 ![Wild_Meat_Company291_gressingham-whole_web](https://user-images.githubusercontent.com/17825804/227719645-e5887d04-eb6b-40c0-a64b-1339b53a0bc8.png)
 ![KCD_BonelessBreast_PKG_CDN_FRESH-1](https://user-images.githubusercontent.com/17825804/227758559-e19574a5-01d2-48b9-aa0f-15512e2a6c3d.jpg)

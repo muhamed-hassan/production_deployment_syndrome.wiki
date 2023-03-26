@@ -38,5 +38,6 @@ Minimum cooking time on fire is 2 hours with observation to disjoint the meat ti
 
 ![DUCK-WH-FRZ-EA-2 5KG_530x@2x](https://user-images.githubusercontent.com/17825804/227719662-7ecc6c32-ec13-4b3b-be83-c12972d06f80.png)
 ![Wild_Meat_Company291_gressingham-whole_web](https://user-images.githubusercontent.com/17825804/227719645-e5887d04-eb6b-40c0-a64b-1339b53a0bc8.png)
-![KCD_BonelessBreast_PKG_CDN_FRESH-1](https://user-images.githubusercontent.com/17825804/227758559-e19574a5-01d2-48b9-aa0f-15512e2a6c3d.jpg)
-![Boneless-Duck-Leg-PACKAGE-1](https://user-images.githubusercontent.com/17825804/227758564-a0c5dccd-f390-4101-b815-6eac27e32a55.jpg)
+![DuckBreast1200x800](https://user-images.githubusercontent.com/17825804/227759119-40fd1881-f805-4c8b-b42c-5a490840fde0.png)
+![duck-leg-400g-free-range-frozen-536858](https://user-images.githubusercontent.com/17825804/227759122-1512f6a4-bd00-4822-97f1-32adb0ea146f.png)
+

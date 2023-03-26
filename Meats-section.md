@@ -1,3 +1,10 @@
+Good taste came from well cleaning beside using fresh vegetables and salt + black pepper ONLY and well cooking time. Do not be in rush while cooking. No need for fucken [inventions](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
+
+Minimum cooking time on fire is 2 hours with observation to disjoint the meat tissues well on low heat.
+
+***
+*** 
+
 # Beef 🐄 Meet [Whole]:
 ![90099088_XL1_20210902](https://user-images.githubusercontent.com/17825804/227719648-f6887c48-cdd1-4e3c-badc-286ceda909cb.png)
 ![Frozen-Beef-Cubes](https://user-images.githubusercontent.com/17825804/227719663-a3885b2f-c203-441b-91c5-053a84acaf51.png)

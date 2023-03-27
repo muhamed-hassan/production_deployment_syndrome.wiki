@@ -30,6 +30,7 @@
   - [Dating 😻 👨‍❤️‍👨 👩‍❤️‍👩](https://youtu.be/uHBaHQau8b4)
   - [Xena](https://youtu.be/RxG_aCttWgA)
   - [Self-Confidence Issues](https://youtu.be/XOP07bw6Qjg)
+  - [Anime addicts](https://youtu.be/1myIM_RW2D8)
   - [Overfit Cats](https://youtu.be/LHhHu3RJG-Y)
   - [Stuck with shitty memories](https://youtu.be/YqeW9_5kURI)
   - [Result of periodical picnics](https://youtu.be/e2txz9fEVNg)

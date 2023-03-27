@@ -27,7 +27,7 @@
   - [Xtreme Martial Arts 😣](https://youtu.be/NR1o534DPLQ)
   - [hypocrites](https://youtu.be/yrR2GgnDUqQ)
   - [Uneducated Stuff](https://youtu.be/gO_8W7hmmd8)
-  - [High Class Dancers](https://youtu.be/nouBXeqVbzc)
+  - [High Class Dancers 🤓](https://youtu.be/nouBXeqVbzc)
   - [Dating 😻 👨‍❤️‍👨 👩‍❤️‍👩](https://youtu.be/uHBaHQau8b4)
   - [Xena](https://youtu.be/RxG_aCttWgA)
   - [Self-Confidence Issues](https://youtu.be/XOP07bw6Qjg)

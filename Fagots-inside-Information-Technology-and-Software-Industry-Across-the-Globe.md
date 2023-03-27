@@ -66,7 +66,7 @@
       - مره معووجة
       - [unusual vocabularies syndrome AKA mks7a mshlola - مكسحة مشلولة](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/unusual-vocabularies)
 * [Night Night 😉](https://youtu.be/5wMMh0X2sMM) 
-  - [Till you drop 🧠 💪](https://youtu.be/0vOpWqBGD8w)
+  - [Till you drop 🧠 💪 AKA life is fucken tough 😇](https://youtu.be/0vOpWqBGD8w)
 
 ***
 

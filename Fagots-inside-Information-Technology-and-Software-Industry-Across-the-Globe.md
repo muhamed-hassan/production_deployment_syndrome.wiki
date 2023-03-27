@@ -31,6 +31,7 @@
   - [Overfit Cats](https://youtu.be/LHhHu3RJG-Y)
   - [Stuck with shitty memories](https://youtu.be/YqeW9_5kURI)
   - [Result of periodical picnics](https://youtu.be/e2txz9fEVNg)
+  - [we do not stick to a bunch of fucken stones and leave work do itself 😇](https://youtu.be/IJBnK2wNQSo)
   - [Have fun with classics 🤡](https://youtu.be/ylqvJIvngFM)
   - [Have fun with classics 🤡 part 2](https://youtu.be/H-zUX3aKPds)
   - [Sa3baniat section 😂](https://www.youtube.com/watch?v=EZPqt6viji4)

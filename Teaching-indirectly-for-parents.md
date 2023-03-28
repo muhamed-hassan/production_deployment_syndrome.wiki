@@ -4,7 +4,7 @@ Strangers are not allowed to raise the kids or teach them the life skills to be 
 
 [Legal education](https://en.wikipedia.org/wiki/Education) is a complementary thing besides the teachings from the parents to avoid poisoning their brains with bad thoughts which the criminals and terrorists have due to their illegal childhood.
 
-**FYI:** Human bodies get raised due to their perception about the surrounding, so give it good till it become conscious about their doings, then it'll start good deeds. Unlike country savage dogs who raised within illegal families.
+**FYI:** Human bodies get raised due to their perception about the surrounding, so give it good till it become conscious about their doings, then it'll start good deeds. Unlike [country savage dogs who raised within illegal families.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
 
 ***
 

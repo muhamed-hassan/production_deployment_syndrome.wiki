@@ -48,3 +48,6 @@ Minimum cooking time on fire is 2 hours with observation to disjoint the meat ti
 ![38499_can-small-cutting-boards-1631](https://user-images.githubusercontent.com/17825804/227759218-2948e0f0-e9f4-414c-a456-aa16ecf5f2c0.png)
 ![Cutting+Board+Best+Pic](https://user-images.githubusercontent.com/17825804/227759219-19b20c88-db36-468b-ac78-28d5b4153f5d.jpg)
 
+# Cooking Pots:
+![09c0633b-ac68-4f65-8d56-611bbcabbbcb](https://user-images.githubusercontent.com/17825804/228444405-969d046b-620b-4e03-88f8-f350f732c2f0.jpg)
+![81jZNuVLr7L _AC_SX679_](https://user-images.githubusercontent.com/17825804/228444412-3ed4a240-c401-40ab-919c-f25caaed5231.jpg)

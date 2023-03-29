@@ -25,8 +25,8 @@ Minimum cooking time on fire is 2 hours with observation to disjoint the meat ti
 
 **Cleaning is done via [knife](https://en.wikipedia.org/wiki/Kitchen_knife) and water ONLY**
 
-![Drugs-seized-in-frozen-chicken](https://user-images.githubusercontent.com/17825804/227719651-070e40b3-8303-4954-b0eb-9d29573ffb71.jpg)
 ![whole-chicken-frozen](https://user-images.githubusercontent.com/17825804/227719668-40d4c358-4ccb-4c7f-91a3-55885fdd5683.png)
+![Drugs-seized-in-frozen-chicken](https://user-images.githubusercontent.com/17825804/227719651-070e40b3-8303-4954-b0eb-9d29573ffb71.jpg)
 ![frozen-chicken-leg-quarters-10kg-large](https://user-images.githubusercontent.com/17825804/227758539-357dcbb9-10dd-404e-8992-584a279ec0dc.jpeg)
 ![AdobeStock_192756032_1_ jpegCHICKEN_1024x1024@2x](https://user-images.githubusercontent.com/17825804/227758549-3d083c62-b963-4957-b713-5eb2f0707074.png)
 

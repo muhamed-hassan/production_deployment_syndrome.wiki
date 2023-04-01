@@ -18,14 +18,6 @@
   - [Movie Makers 📽 🎬 🎞 🎥](https://youtu.be/yMu7VOaMuqU)
   - [Movie Makers part 2 📽 🎬 🎞 🎥](https://youtu.be/AnBKlNqrKVU)
   - [Sha2t fala7i show - فقرة شقط فلاحى](https://youtu.be/h5D74Np9euc)
-  - [Authentic Oriental Belly Dancing 💃](https://youtu.be/SkKylSHfSPM)
-  - [Brazilian Jiu-Jitsu 🤼‍♀️](https://youtu.be/PfQXzqE2tHw)
-  - [Japanese Aikido 🎨](https://youtu.be/jw_O6N8eLe8)
-  - [Korean Taekwondo 🎽](https://youtu.be/gnO-1I4oes0)
-  - [Japanese Karate 🥋](https://youtu.be/R_ivManmNFg)
-  - [Ninja Warriors](https://youtu.be/eFcykChnve0)
-  - [Chinese Kung-Fu 🥊](https://youtu.be/D2W605JFCTU)
-  - [Xtreme Martial Arts 😣](https://youtu.be/NR1o534DPLQ)
   - [hypocrites](https://youtu.be/yrR2GgnDUqQ)
   - [Uneducated Stuff](https://youtu.be/gO_8W7hmmd8)
   - [High Class Dancers 🤓](https://youtu.be/nouBXeqVbzc)
@@ -53,7 +45,6 @@
   - [Sahwaka part 3](https://youtu.be/Kax_tVLW7TU)
   - [Sahwaka part 4](https://youtu.be/98gCJostAcI)
   - [Sahwaka part 5](https://youtu.be/gbIOC4_Mg9Q)
-  - [Oriental fine arts](https://youtu.be/OCq9sSrJ5EM)
   - [7ewarat neswan - حوارات نسوان](https://www.youtube.com/playlist?list=PLgjpd06xlCc03yh0VG3EkyWKDpUOT-AGE)
   - [Night Clubs life](https://youtu.be/WQShxpc3KLA)
   - [Witchers](https://youtu.be/3cLgYSIGaJ8)
@@ -72,6 +63,19 @@
       - [unusual vocabularies syndrome AKA mks7a mshlola - مكسحة مشلولة](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/unusual-vocabularies)
 * [Night Night 😉](https://youtu.be/5wMMh0X2sMM) 
   - [Till you drop 🧠 💪 AKA life is fucken tough 😇](https://youtu.be/0vOpWqBGD8w)
+
+***
+
+### Martials Arts Section:
+* [Authentic Oriental Belly Dancing 💃](https://youtu.be/SkKylSHfSPM)  
+* [Oriental fine arts](https://youtu.be/OCq9sSrJ5EM)
+* [Brazilian Jiu-Jitsu 🤼‍♀️](https://youtu.be/PfQXzqE2tHw)
+* [Japanese Aikido 🎨](https://youtu.be/jw_O6N8eLe8)
+* [Korean Taekwondo 🎽](https://youtu.be/gnO-1I4oes0)
+* [Japanese Karate 🥋](https://youtu.be/R_ivManmNFg)
+* [Ninja Warriors](https://youtu.be/eFcykChnve0)
+* [Chinese Kung-Fu 🥊](https://youtu.be/D2W605JFCTU)
+* [Xtreme Martial Arts 😣](https://youtu.be/NR1o534DPLQ)
 
 ***
 

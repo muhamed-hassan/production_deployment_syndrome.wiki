@@ -116,7 +116,7 @@
 
 ***
 
-Always teach 📚 yourself keeping your [personal boundaries](https://en.wikipedia.org/wiki/Personal_boundaries). Each person in the world 🗺 shall see a limit according to its closeness as wife, child, parents, relatives, friends, coworkers, ... etc AKA don't be a [mother fucker crazy criminal as harley and joker](https://en.wikipedia.org/wiki/Prostitution).
+Always teach 📚 yourself keeping your [personal boundaries](https://en.wikipedia.org/wiki/Personal_boundaries). Each person in the world 🗺 shall see a limit according to its closeness as wife, child, parents, relatives, friends, coworkers, ... etc AKA don't be a [mother fucker crazy criminal as harley and joker](https://en.wikipedia.org/wiki/Prostitution). And follow [social distancing rules](https://en.wikipedia.org/wiki/Social_distancing) during making conversation with other to avoid negative impression which might kill you or put you in prison 😇.
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 36 ) Worship Allah and associate nothing with Him, and to parents do good, and to relatives, orphans, the needy, the near neighbor, the neighbor farther away, the companion at your side, the traveler, and those whom your right hands possess. Indeed, Allah does not like those who are self-deluding and boastful.` [Sura An-Nisaa - Aya 36]
 

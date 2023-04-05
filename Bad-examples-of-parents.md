@@ -43,7 +43,7 @@
 * [X 1](https://www.youtube.com/watch?v=9A4_GnALZd4)
 * [X 2](https://youtu.be/bHwfzrpkRQs)
 * [X 3](https://youtu.be/FuaMg5o9sWQ)
-  - Outsiders. Private education promotion regarding countryside savage people who promotes always to [extremism](https://en.wikipedia.org/wiki/Extremism)
+  - Outsiders. [Private education](https://en.wikipedia.org/wiki/Uncontacted_peoples) promotion regarding countryside savage people who promotes always to [extremism](https://en.wikipedia.org/wiki/Extremism)
     - [Illegal families](https://en.wikipedia.org/wiki/Prostitution) says: طلب التوظيف عناية إسم مدير بعينه بدون الخضوع لإختبارات وظيفية
       - [Corrupted Citizen = Unqualified Employee = معرص ابن فلاحة جاهل إرهابي](https://en.wikipedia.org/wiki/Uncontacted_peoples)
         - ابن/بنت الناس -> ابن/بنت الزنا فى اللغة العربية ولا يصح تعليمها للأطفال 

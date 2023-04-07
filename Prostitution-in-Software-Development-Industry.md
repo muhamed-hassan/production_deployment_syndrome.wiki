@@ -1,14 +1,13 @@
-### [Channel 0](https://www.youtube.com/channel/UC8OxKsmAyrGAfBiluhpLkbA)
+### Channels:
+* [Channel 0](https://www.youtube.com/channel/UC8OxKsmAyrGAfBiluhpLkbA)
+* [Channel 1](https://www.youtube.com/@tmwilliamlin168)
+* [Channel 2](https://www.youtube.com/@Errichto)
+* [Channel 3](https://www.youtube.com/@Hackathoncom)
+* [Channel 5](https://www.youtube.com/@ivaniveciqtests6085)
 
-### [Channel 1](https://www.youtube.com/@tmwilliamlin168)
-
-### [Channel 2](https://www.youtube.com/@Errichto)
-
-### [Channel 3](https://www.youtube.com/@Hackathoncom)
-
-### [Channel 4](https://www.youtube.com/playlist?list=PLbJF4g421wqnghrrFErie3mGPTkfkBTTc)
-
-### [Channel 5](https://www.youtube.com/@ivaniveciqtests6085)
+### Playlists:
+* [Playlist 0](https://www.youtube.com/playlist?list=PLbJF4g421wqnghrrFErie3mGPTkfkBTTc)
+* [Playlist 1](https://www.youtube.com/playlist?list=PLCInYL3l2AagpjRJQp0q8D1D3Uuh1hsVH)
 
 ***
 

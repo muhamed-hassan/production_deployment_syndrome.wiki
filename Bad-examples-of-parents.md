@@ -73,7 +73,7 @@
       - Forcing kids on [illegal marriage](https://youtu.be/_BQUQtkOtMI)
     - [Whore 😻](https://youtu.be/VZkOGJahBps)
     - ONLY slaves get sold in exchange of [something](https://youtu.be/q9xpyb6k_OE).
-    - [Prostitution = Hackathons = Competitive Programming = IQ](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Prostitution-in-Software-Development-Industry)
+    - [Prostitution = Hackathons ❌ = Competitive Programming ❌ = IQ ❌ = Money Laundering](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Prostitution-in-Software-Development-Industry)
     - [Mother fuckers parents who seizing their kids capabilities.](https://youtu.be/9K6pMrUXsUs)
     - [Result of illegal marriage in action](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Fagots-inside-Information-Technology-and-Software-Industry-Across-the-Globe)
     - [Crazy countryside savage parents.](https://www.youtube.com/playlist?list=PLaCGDH6_Ev57WkFvfLJuxEPH0CcG-Hlwu)

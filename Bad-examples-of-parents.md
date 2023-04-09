@@ -16,6 +16,7 @@
 * [Conquering the governing system via ignorance 🤣 without using the democracy of election in everything](https://youtu.be/yza1qZ2NEBY)
 * [Manipulating people's emotions to control them later in destructive actions](https://youtu.be/RDenL-vctUk)
 * [Due to their ignorance, they refer to a part of the governing system wrongly](https://youtu.be/wf-9CmIouM4)
+  - [WTF, seeking civilization while it exists via a governing system 🤣](https://youtu.be/omX2HhjUUYs)
 
 ### [Video 0](https://www.youtube.com/watch?v=L04StAP1VzU)
 * Unrecognized words in [Arabic](https://en.wikipedia.org/wiki/Arabic) which its their [native language](https://en.wikipedia.org/wiki/First_language).

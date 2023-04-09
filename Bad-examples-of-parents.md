@@ -11,6 +11,7 @@
 ## [Just like animals](https://www.youtube.com/watch?v=qpgTC9MDx1o)
 
 ## [Bad example ❌](https://www.youtube.com/watch?v=OZqGXbWlpbQ) of people who do not know their [human rights](https://en.wikipedia.org/wiki/Human_rights) yet besides [countryside savage people](https://en.wikipedia.org/wiki/Uncontacted_peoples) who inject 💉 [poisoned thoughts 💩](https://en.wikipedia.org/wiki/Terrorism) inside their [brain 🧠](https://en.wikipedia.org/wiki/Human_brain) to do such thing. So take care 🛡 ⛔ 🚫. If you want to take your right or express yourself, then there is a legal channels to do that through a [governing system](https://en.wikipedia.org/wiki/Government) that manages a [country](https://en.wikipedia.org/wiki/Country) not as [savage people](https://en.wikipedia.org/wiki/Uncontacted_peoples).
+* [Gangs fights part 1](https://youtu.be/FD4Wc8Wx5mQ)
 
 ### [Video 0](https://www.youtube.com/watch?v=L04StAP1VzU)
 * Unrecognized words in [Arabic](https://en.wikipedia.org/wiki/Arabic) which its their [native language](https://en.wikipedia.org/wiki/First_language).

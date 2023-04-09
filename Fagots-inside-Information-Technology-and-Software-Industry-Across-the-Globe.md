@@ -79,6 +79,7 @@
 * [psychopaths part 1](https://youtu.be/P6VSVitHhpY)
 * [psychopaths part 2](https://youtu.be/P66GgswsvCc)
 * [psychopaths part 3](https://youtu.be/ACGovXCAcaM)
+* [psychopaths part 4](https://youtu.be/dtsz8mAk0jQ)
 * [Jumping a lot and leaving the school will make you sick 🤢 🤮 and homeless in the future](https://youtu.be/4DfQ67E74fU)
 
 ***

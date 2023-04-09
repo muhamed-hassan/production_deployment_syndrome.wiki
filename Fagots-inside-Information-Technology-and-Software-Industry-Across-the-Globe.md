@@ -73,7 +73,7 @@
 * [Japanese Aikido 🎨](https://youtu.be/jw_O6N8eLe8)
 * [Korean Taekwondo 🎽](https://youtu.be/gnO-1I4oes0)
 * [Japanese Karate 🥋](https://youtu.be/R_ivManmNFg)
-* [Ninja Warriors](https://youtu.be/eFcykChnve0)
+* [Ninja Warriors](https://youtu.be/OMVHFduY_Eo)
 * [Chinese Kung-Fu 🥊](https://youtu.be/D2W605JFCTU)
 * [Xtreme Martial Arts 😣](https://youtu.be/NR1o534DPLQ)
 

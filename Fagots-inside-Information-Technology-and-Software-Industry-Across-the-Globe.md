@@ -81,6 +81,8 @@
 
 [Sample of basics of Martial-Arts to kids as cartoon](https://youtu.be/BUeL3EMPd6I), but not everyone can use it's real brute-force in reality unless it's under the umbrella of a governing system, little sluts 😇.
 
+* [Item 0](https://youtu.be/fOteuyPSBmU)
+
 ***
 ***
 ***

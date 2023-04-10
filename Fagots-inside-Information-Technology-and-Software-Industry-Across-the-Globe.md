@@ -85,6 +85,7 @@
 * [psychopaths part 5](https://youtu.be/fSp_oemHRqw)
 * [psychopaths part 6](https://youtu.be/yvwZf_xjiUE)
 * [Jumping 🙈 🙉 🙊 🐵 a lot 💩 and leaving the school will make you sick 🤢 🤮 and homeless in the future](https://youtu.be/4DfQ67E74fU)
+* [Japanese Judo 🙄](https://youtu.be/Ovk5ewEzZvw)
 
 ***
 

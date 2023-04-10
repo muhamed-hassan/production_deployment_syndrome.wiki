@@ -75,6 +75,7 @@
 * [Japanese Karate 🥋](https://youtu.be/R_ivManmNFg)
 * [Ninja Warriors part 1](https://youtu.be/OMVHFduY_Eo)
 * [Ninja Warriors part 2](https://youtu.be/7A9hFQzlK4U)
+* [Ninja Warriors part 3](https://youtu.be/sehCPeKNGNk)
 * [Chinese Kung-Fu 🥊](https://youtu.be/D2W605JFCTU)
 * [Xtreme Martial Arts 😣](https://youtu.be/NR1o534DPLQ)
 * [psychopaths part 1](https://youtu.be/P6VSVitHhpY)

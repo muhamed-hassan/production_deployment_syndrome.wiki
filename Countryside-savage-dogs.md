@@ -12,6 +12,7 @@
 ![222958782-918dd308-de42-43a9-9fa1-869c4ae03322](https://user-images.githubusercontent.com/17825804/224652035-3c91b0a8-774d-4c29-94cb-aa8840e4b6cd.jpg)
 ![1679596511426](https://user-images.githubusercontent.com/17825804/227704224-200c6536-49e2-47ef-8481-8255538f76c4.jpg)
 ![asset-technology-group-office](https://user-images.githubusercontent.com/17825804/227704337-1da996db-e720-444f-8347-b8526c612fc2.jpg)
+![image_65aace4f-d6ec-49e1-aa48-36d0a6e0737220230410_083510](https://user-images.githubusercontent.com/17825804/230845607-b0a0fa6c-82a6-472b-a8fa-883442ca6689.jpg)
 ![amazon-s-women-in-innovation-bursary](https://user-images.githubusercontent.com/17825804/227704510-22c2d546-0e0c-4cc0-b0bb-12a3e3c91e46.jpg)
 ![amazon](https://user-images.githubusercontent.com/17825804/227704728-9367fa2a-5003-497f-9d59-53b43370baae.jpg)
 ![epamers-celebrating-pride-in-hungary](https://user-images.githubusercontent.com/17825804/227704731-38f794f1-5c6a-473f-b3c8-6fcba6a0d671.jpg)

@@ -1,5 +1,7 @@
 # lesbians 🏳️‍🌈 👩‍❤️‍👩 ⚧ 💩
 
+![224651986-e94f4bc9-aefc-4008-81ba-d20e5b3cb1a4](https://user-images.githubusercontent.com/17825804/231088605-45f47fb9-3e49-4e12-a46b-d288c8bb7b39.jpg)
+
 ![wonder-woman-makeup-halloween-costume-cosplay-scaled](https://user-images.githubusercontent.com/17825804/221348346-1b223bad-7dc5-4459-9e93-d54f72b28662.jpg)
 
 ![D145_30_683_1200](https://user-images.githubusercontent.com/17825804/221348354-43626ab9-9ddc-4479-ae28-5dc516c3dc31.jpg)
@@ -12,6 +14,8 @@
 ***
 
 # gays 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧ 💩
+
+![224651995-857f183b-6c0f-496c-ad88-67d76d148f1a](https://user-images.githubusercontent.com/17825804/231088722-1c44cd26-f1fb-42b5-8401-c68bce24d12c.jpg)
 
 ![gq-mens-beauty-november-2019-16x9-lede](https://user-images.githubusercontent.com/17825804/221348379-bb432c1d-f1bf-4b84-a8cd-90514ce1215e.png)
 

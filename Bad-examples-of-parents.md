@@ -6,7 +6,6 @@
 **Life wisdom: 😉** `Hand to Hand Combat 🧠 💪` is a mixture ➕ of [mechanics](https://en.wikipedia.org/wiki/Mechanics) and [physics](https://en.wikipedia.org/wiki/Physics) to get the maximum of each hit 🤜 🕳 to vanish the targets effectively ✅ 💯 not as [gays 🥋 🎠 🤡](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Fagots-inside-Information-Technology-and-Software-Industry-Across-the-Globe#martials-arts-section). 
 
 # [Kahkahat Al Entahakat 🤣](https://www.youtube.com/watch?v=oRrCRTgg8eM)
-* bloody hell jokes over fucken violations as cartoon 🤣
 
 ## [Just like animals](https://www.youtube.com/watch?v=qpgTC9MDx1o)
 
@@ -70,6 +69,7 @@
     - [i 8](https://youtu.be/7_hTQd3ixeM)
     - [i 9](https://youtu.be/iAtKvOWBHPE)
     - [i 10](https://youtu.be/E7n0BHCXpZE)
+    - [Childhood issues as being fucked by dad](https://youtu.be/H6ihqXw3iqg)
     - [fake stories to steal money AKA hgs](https://youtu.be/Ib0XU3XPXl4)
     - [Teaching the kids unusual vocabularies of their native language which is unrecognized to other humans.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/unusual-vocabularies)
     - [Living in a fantasy world unlike the civilized life which have been taught to us along the history from the prophets and still 😇](https://youtu.be/0KSOMA3QBU0)

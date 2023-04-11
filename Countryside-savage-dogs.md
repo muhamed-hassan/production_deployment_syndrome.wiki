@@ -1,3 +1,7 @@
+# [How mother fuckers get started their shit in the public](https://youtu.be/7YVydzZHU6U)
+
+***
+
 ![220838259-2887dfba-95e2-4f3a-9512-324ee121b8c4](https://user-images.githubusercontent.com/17825804/224652004-73e73b4d-258d-4e06-9b9c-70ceade07253.png)
 ![220838274-0b6057cf-a8fa-45c8-b128-eeff27a6819a](https://user-images.githubusercontent.com/17825804/224652007-3dcf528b-adcb-4198-89eb-f65fec0376e0.jpg)
 ![220840455-292bd5a6-6472-4aad-8e16-2fa7590e6c86](https://user-images.githubusercontent.com/17825804/224652014-129e903c-6d98-45cd-9c9e-e1faefeb50c2.png)

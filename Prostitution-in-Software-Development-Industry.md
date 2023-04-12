@@ -9,6 +9,9 @@
 * [Playlist 0](https://www.youtube.com/playlist?list=PLbJF4g421wqnghrrFErie3mGPTkfkBTTc)
 * [Playlist 1](https://www.youtube.com/playlist?list=PLCInYL3l2AagpjRJQp0q8D1D3Uuh1hsVH)
 
+### Videos:
+* [Video 0](https://youtu.be/qZJxwwhx29A)
+
 ***
 
 ![wp11076841](https://user-images.githubusercontent.com/17825804/224815664-cc72efb0-6856-4e86-899b-0b39b0cad8a5.jpg)

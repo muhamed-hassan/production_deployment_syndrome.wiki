@@ -94,6 +94,7 @@
   - [Crazy kids 3](https://youtu.be/FTikSZVoNmo)
   - [Crazy kids 4](https://youtu.be/Blq7dSWLmb4)
   - [Crazy kids 5](https://youtu.be/i0_sudMpJWY)
+  - [Crazy kids 6](https://www.youtube.com/watch?v=lpBuXCpwxSw)
   - [Saklna wi estlwa7 🥚 🍳 AKA sharamet](https://youtu.be/6FlLp-lEwW8)
   - [Crazy parents who used to ask for some services from witchers 🧙‍♂️ 🤢 😈 🤡 💩 😻 👎 🤮 🐷 🐭 🎃 🥋 ⚠ 🛡 ⛔ 🚫 ❌](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Jiggling)
 * [X 4](https://youtu.be/EpeN8VozPlo)

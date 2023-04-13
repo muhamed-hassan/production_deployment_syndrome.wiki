@@ -1,6 +1,7 @@
 # [How mother fuckers get started their shit in the public](https://youtu.be/7YVydzZHU6U)
 * [Item 0](https://youtu.be/ylBly0NfCLU)
 * [Item 1](https://youtu.be/sV9-4BI5Gss)
+* [Item 2](https://youtu.be/jJ6bwd55WTU)
 
 ***
 

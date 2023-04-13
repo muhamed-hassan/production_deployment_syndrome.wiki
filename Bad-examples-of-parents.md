@@ -16,6 +16,7 @@
 * [Manipulating people's emotions to control them later in destructive actions](https://youtu.be/RDenL-vctUk)
 * [Due to their ignorance, they refer to a part of the governing system wrongly](https://youtu.be/wf-9CmIouM4)
   - [WTF, seeking civilization while it exists via a governing system 🤣](https://youtu.be/omX2HhjUUYs)
+  - [drunk talks at night clubs 🛡 ✋](https://www.youtube.com/watch?v=nVG4TGHLzGo)
 * [Intervention in internal affairs of other countries while they're unemployed and playing a lot as kids 🙄](https://youtu.be/k1ULYylnVvg)
 
 ### [Video 0](https://www.youtube.com/watch?v=L04StAP1VzU)

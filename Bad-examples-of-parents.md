@@ -76,6 +76,8 @@
     - [i 13](https://youtu.be/Dot_rKeRKlE)
     - [i 14](https://www.youtube.com/watch?v=Gw1zFQ-DkLM)
     - [i 15](https://youtu.be/nbbJ2zmV6P0)
+    - [Working without a university degree in information technology industry ❌](https://youtu.be/t5163nmV_2Y)
+      - FYI/FYA => Kids shall take their time in legal education to get a university degree to know their rights well, so they can add a positive value to the society without turning into terrorists and criminals as the case now.
     - [Vague demands in illegal marriage](https://youtu.be/76V1oOQ7QTk)
     - [Childhood issues as being fucked by dad](https://youtu.be/H6ihqXw3iqg)
     - [fake stories to steal money AKA hgs](https://youtu.be/Ib0XU3XPXl4)

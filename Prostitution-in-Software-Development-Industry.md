@@ -18,6 +18,8 @@
 
 ![wp11076841](https://user-images.githubusercontent.com/17825804/224815664-cc72efb0-6856-4e86-899b-0b39b0cad8a5.jpg)
 
+![1943699009_o](https://user-images.githubusercontent.com/17825804/232772432-ef363ca1-7635-4747-8507-5cff38b45697.png)
+
 ![sexualharassment](https://user-images.githubusercontent.com/17825804/230155817-ca72a63e-1f05-4fda-a0d4-aab3978f6e86.jpg)
 
 ![programmerhumor-io-backend-memes-programming-memes-913a84f083dbd4f](https://user-images.githubusercontent.com/17825804/224642216-e2a14dd5-2780-4132-91c7-33c076be0e9c.png)

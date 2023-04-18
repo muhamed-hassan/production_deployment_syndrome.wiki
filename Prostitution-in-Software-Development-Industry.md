@@ -11,6 +11,7 @@
 
 ### Videos:
 * [Video 0](https://youtu.be/qZJxwwhx29A)
+* [Video 1](https://youtu.be/tJl36vQtA5k?list=PLDoPjvoNmBAw_Tn1OL_rELDAmY0Kk4ok1)
 
 ***
 

@@ -20,6 +20,7 @@
 * [Intervention in internal affairs of other countries while they're unemployed and playing a lot as kids 🙄](https://youtu.be/k1ULYylnVvg)
 * [Thieves who stole a country's land](https://www.youtube.com/watch?v=VBIQHiyZmt4)
 * [Prostitution](https://www.youtube.com/watch?v=xOo8BiSLVSE)
+* [Materialized weapons as their fake money](https://youtu.be/lrYZv8qq6fk)
 
 ### [Video 0](https://www.youtube.com/watch?v=L04StAP1VzU)
 * Unrecognized words in [Arabic](https://en.wikipedia.org/wiki/Arabic) which its their [native language](https://en.wikipedia.org/wiki/First_language).

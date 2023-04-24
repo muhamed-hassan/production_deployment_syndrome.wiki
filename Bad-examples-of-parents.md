@@ -20,6 +20,7 @@
 * [Intervention in internal affairs of other countries while they're unemployed and playing a lot as kids 🙄](https://youtu.be/k1ULYylnVvg)
 * [Thieves who stole a country's land](https://www.youtube.com/watch?v=VBIQHiyZmt4)
 * [Prostitution](https://www.youtube.com/watch?v=xOo8BiSLVSE)
+  - [WTF 0](https://youtu.be/aIAkzSkePyc)
 * [Materialized weapons as their fake money](https://youtu.be/lrYZv8qq6fk)
   - [The origin of their business](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#money-laundering)
 

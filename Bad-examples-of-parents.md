@@ -21,6 +21,7 @@
 * [Thieves who stole a country's land](https://www.youtube.com/watch?v=VBIQHiyZmt4)
 * [Prostitution](https://www.youtube.com/watch?v=xOo8BiSLVSE)
   - [WTF 0](https://youtu.be/aIAkzSkePyc)
+  - [WTF 1](https://youtu.be/FjBd_rvZr4U)
 * [Materialized weapons as their fake money](https://youtu.be/lrYZv8qq6fk)
   - [The origin of their business](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#money-laundering)
 

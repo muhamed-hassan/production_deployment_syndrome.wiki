@@ -32,6 +32,10 @@
 
 ![sexualharassment](https://user-images.githubusercontent.com/17825804/230155817-ca72a63e-1f05-4fda-a0d4-aab3978f6e86.jpg)
 
+![money-laudering-6cb10f0b844d460a99ab04b349da29ae](https://user-images.githubusercontent.com/17825804/234468221-87ec24a7-969d-444c-9fa1-7fd541176811.png)
+
+![money_laundering_via_cryptocurrencies_training_ppt_slide01](https://user-images.githubusercontent.com/17825804/234468224-2e69c8e7-244a-46a0-a43a-577630ebe5b9.jpg)
+
 ![programmerhumor-io-backend-memes-programming-memes-913a84f083dbd4f](https://user-images.githubusercontent.com/17825804/224642216-e2a14dd5-2780-4132-91c7-33c076be0e9c.png)
 
 ![sz0cb1xt5u161](https://user-images.githubusercontent.com/17825804/224642223-5368dfe7-bdba-40aa-a6ff-58ad4830a617.png)

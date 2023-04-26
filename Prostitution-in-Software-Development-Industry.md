@@ -1,4 +1,8 @@
-# [Intro - Arabic version](https://youtu.be/P66GgswsvCc)
+# [Intro]
+
+* [Arabic version](https://youtu.be/P66GgswsvCc)
+
+* [English version](https://youtu.be/7tgZWzG4548)
 
 ***
 

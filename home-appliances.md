@@ -49,4 +49,5 @@ Just follow the instructions of the store. No need to memorize anything.
 ***
 
 You can buy [carpets](https://en.wikipedia.org/wiki/Carpet), [fans](https://en.wikipedia.org/wiki/Fan_(machine)) and [air conditioners](https://en.wikipedia.org/wiki/Air_conditioning) based on your need according to your imaginary image about your future home.
-* wife and husband ONLY without the intervention of any mother fucker intruder
+
+Wife and husband ONLY without the intervention of any [mother fucker intruder](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)

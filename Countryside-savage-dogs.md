@@ -1,3 +1,7 @@
+![national-geographic-hero](https://user-images.githubusercontent.com/17825804/235191917-cc4c5fa1-f5ae-468b-a736-d9c155fabaaa.jpg)
+
+***
+
 # [How mother fuckers get started their shit in the public](https://youtu.be/7YVydzZHU6U)
 * [Item 0](https://youtu.be/ylBly0NfCLU)
 * [Item 1](https://youtu.be/sV9-4BI5Gss)

@@ -35,6 +35,7 @@
 * [Video 7](https://www.youtube.com/watch?v=HWOy7TwBRhw)
 * [Video 8](https://youtu.be/deLf6eynC40)
 * [Video 9](https://youtu.be/HiAVWe6v7lE)
+* [Video 10](https://youtu.be/8yEH8Khv6SA)
 
 ***
 

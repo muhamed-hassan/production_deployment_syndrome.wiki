@@ -10,11 +10,7 @@ Which means no harm for all involved parties in the [contract 📄 🖊](https:/
 
 [Vocational education](https://en.wikipedia.org/wiki/Vocational_education) is the `minimum level` of education for both parties to consider the marriage is valid ✅ **after mutual 🤝 acceptance**.
 
-More [education](https://en.wikipedia.org/wiki/Education) will not affect that much, it's just an education-type for certain purpose in life:
-* [Bachelor degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree)
-* Higher studies degree
-* Master degree
-* [PHD degree](https://en.wikipedia.org/wiki/Doctor_of_Philosophy)
+More [education](https://en.wikipedia.org/wiki/Education) will not affect that much, it's just an education-type for certain purpose in life.
 
 **[`Exceptional cases`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Exceptional-cases-in-marriage-worldwide) in marriage worldwide which represents humanity and doesn't represent usual cases in marriage.**
 ***

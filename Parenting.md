@@ -48,4 +48,8 @@
 
 ***
 
-Note to both wives and husbands that being unemployed and having no good purpose in life causes [depression](https://en.wikipedia.org/wiki/Major_depressive_disorder) and can lead to [suicide](https://en.wikipedia.org/wiki/Suicide). So both husband and wife shall be attached to a [legal job](https://en.wikipedia.org/wiki/Work_(human_activity)) according to their responsibility level in life.
+### Note to both wives and husbands:
+
+`That being unemployed and having no good purpose in life causes `[`depression`](https://en.wikipedia.org/wiki/Major_depressive_disorder)` and can lead to `[`suicide`](https://en.wikipedia.org/wiki/Suicide)`. So both husband and wife shall be attached to a `[`legal job`](https://en.wikipedia.org/wiki/Work_(human_activity))` according to their responsibility level in life.`
+
+![cq5dam web 1280 1280](https://user-images.githubusercontent.com/17825804/235470448-d268cb7e-6a51-4bb3-b387-4a00bdb6560a.png)

@@ -83,6 +83,7 @@
     - [i 14](https://www.youtube.com/watch?v=Gw1zFQ-DkLM)
     - [i 15](https://youtu.be/nbbJ2zmV6P0)
     - [Fake inapplicable DESIGN-PATTERNS ❌ that get stolen wrongly from **Object Oriented Programming Concepts ✅ 💯**](https://www.youtube.com/watch?v=rI4kdGLaUiQ)
+    - [How comes ???](https://youtu.be/itAMazOukPY)
     - [Working without a university degree in information technology industry ❌](https://youtu.be/t5163nmV_2Y)
       - FYI/FYA => Kids shall take their time in [legal education](https://en.wikipedia.org/wiki/Education) to get a [university degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree) to know their [rights](https://en.wikipedia.org/wiki/Human_rights) well, so they can add a positive value to the society without turning into terrorists and criminals as the case now.
     - [Vague demands in illegal marriage](https://youtu.be/76V1oOQ7QTk)

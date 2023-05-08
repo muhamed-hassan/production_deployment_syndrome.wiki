@@ -31,7 +31,7 @@ More [education](https://en.wikipedia.org/wiki/Education) will not affect that m
 
 is built on a [mature](https://en.wikipedia.org/wiki/Maturity_(psychological)) 🧠 ❤ mutual acceptance ✅ 💯 **from both parties** (groom and bride) for a long term healthy stable relationship to have a [**kids 👶**](https://en.wikipedia.org/wiki/Infant) upon an agreement AKA a family 👨‍👩‍👧‍👦 without crossing the boundaries of each other as [privacy](https://en.wikipedia.org/wiki/Privacy) 🛡 via the approval ✅ 📝 of a counselor, usually a bride's father 🧔 or something similar like an uncle 👨 if he is dead ⚰ to test a [man's qualities](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/man's-qualities) then a visit to the entire family 👨‍👩‍👧‍👦 of the bride AKA father and mother. 
 
-Bride's counselor shall buy a marriage document from governmental authorities to fill it to continue the marriage procedures to legalize it.
+Bride's counselor shall buy a [**`marriage document`**](https://en.wikipedia.org/wiki/Marriage_certificate) from governmental authorities to fill it to continue the marriage procedures to legalize it.
 
 Think in the future as [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ about [parenting](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Parenting) as well. So you can **educate yourself** well later according to a proper self-plan 📄 🖊 to prevent producing more [criminals with countryside savage attitude](https://en.wikipedia.org/wiki/Immature_personality_disorder) [🤡 🙀](https://en.wikipedia.org/wiki/Joker_(character)) to the [society](https://en.wikipedia.org/wiki/Earth).
 

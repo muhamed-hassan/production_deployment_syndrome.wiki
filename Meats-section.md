@@ -1,6 +1,6 @@
 Good taste came from well cleaning beside using fresh vegetables and [salt](https://en.wikipedia.org/wiki/Salt) + [black pepper](https://en.wikipedia.org/wiki/Black_pepper) ONLY and well cooking time. Do not be in rush while cooking. No need for fucken [inventions](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
-Minimum cooking time on fire is 2 hours with observation to disjoint the meat tissues well on low heat.
+Minimum cooking time on fire is **2 hours** with observation to disjoint the meat tissues well on low heat.
 
 ***
 *** 
@@ -47,6 +47,11 @@ Minimum cooking time on fire is 2 hours with observation to disjoint the meat ti
 # Cutting Boards:
 ![38499_can-small-cutting-boards-1631](https://user-images.githubusercontent.com/17825804/227759218-2948e0f0-e9f4-414c-a456-aa16ecf5f2c0.png)
 ![Cutting+Board+Best+Pic](https://user-images.githubusercontent.com/17825804/227759219-19b20c88-db36-468b-ac78-28d5b4153f5d.jpg)
+
+# Kitchen Gloves:
+![6af5de827362a32e55ea42acee0116e203b51555_original](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/958d77c5-169a-4fce-9150-4a5325e964a1)
+![71OpeSQiUuL _AC_UY1000_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/8961ac0e-508a-4099-8931-167e482d3e09)
+![performancefoodservice-GetInspired-GloveGuide-LGmobile](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/7bdc6267-69f3-4a76-b64b-f9873e3f47a2)
 
 # Cooking Pots:
 ![09c0633b-ac68-4f65-8d56-611bbcabbbcb](https://user-images.githubusercontent.com/17825804/228444405-969d046b-620b-4e03-88f8-f350f732c2f0.jpg)

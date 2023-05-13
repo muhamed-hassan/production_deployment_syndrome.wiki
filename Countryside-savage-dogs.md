@@ -16,6 +16,10 @@
 
 ***
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 44 ) Or do you think that most of them hear or reason? They are not except like livestock. Rather, they are [even] more astray in [their] way.` [Sura Al-Furqaan - Aya 44]
+
+***
+
 ![6aaa939504fe6cb3653284240ec8f896](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/79158781-7377-429f-bb7b-83abf6b8c0f2)
 ![burro-1295788_1280](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/a7dbd02f-5b3e-44b7-a72f-bad539fbb676)
 ![220838259-2887dfba-95e2-4f3a-9512-324ee121b8c4](https://user-images.githubusercontent.com/17825804/224652004-73e73b4d-258d-4e06-9b9c-70ceade07253.png)

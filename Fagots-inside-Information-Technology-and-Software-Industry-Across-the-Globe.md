@@ -97,6 +97,8 @@
   - [Why bad smell while sweating heavily in non-sense part 2](https://youtu.be/c7tNeHGd3s0)
   - [why running after a piece of plastic to sweat heavily in non-sense](https://youtu.be/KxllkdTTs1M)
 
+![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/6e0ea42c-9006-4ae3-9e2a-8185109f613d)
+
 ***
 
 [Sample of basics of Martial-Arts to kids as cartoon](https://youtu.be/BUeL3EMPd6I), but not everyone can use it's real brute-force in reality unless it's under the umbrella of a governing system, little sluts 😇.

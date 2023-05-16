@@ -28,3 +28,5 @@ Always keep yourself clean before and after for happy life to avoid fighting on 
 ***
 
 People, We are humans not fucken [demonic animals](https://youtu.be/2gwXDIiRmU8). Do not be like them 🛡 🚫 ⛔.
+
+**FYI:** Countryside savage dogs = [demonic animals](https://youtu.be/2gwXDIiRmU8)

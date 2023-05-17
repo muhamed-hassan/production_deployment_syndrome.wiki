@@ -96,6 +96,7 @@
   - [Why bad smell while sweating heavily in non-sense part 1](https://youtu.be/FEGY09iZQuQ)
   - [Why bad smell while sweating heavily in non-sense part 2](https://youtu.be/c7tNeHGd3s0)
   - [why running after a piece of plastic to sweat heavily in non-sense](https://youtu.be/KxllkdTTs1M)
+  - [fagots](https://youtu.be/kpl439Tg_Ng)
 
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/6e0ea42c-9006-4ae3-9e2a-8185109f613d)
 

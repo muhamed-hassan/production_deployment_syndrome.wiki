@@ -23,6 +23,7 @@
 * [Playlist 0](https://www.youtube.com/playlist?list=PLbJF4g421wqnghrrFErie3mGPTkfkBTTc)
 * [Playlist 1](https://www.youtube.com/playlist?list=PLCInYL3l2AagpjRJQp0q8D1D3Uuh1hsVH)
 * [Playlist 2](https://www.youtube.com/playlist?list=PLDoPjvoNmBAz0dbUTpK6KMc1YPfyYSFuO)
+* [Playlist 3](https://www.youtube.com/playlist?list=PLBZBJbE_rGRVnpitdvpdY9952IsKMDuev)
 
 ### Videos:
 * [Video 0](https://youtu.be/qZJxwwhx29A)

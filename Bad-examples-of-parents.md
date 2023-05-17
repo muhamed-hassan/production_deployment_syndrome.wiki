@@ -100,7 +100,9 @@
     - [Whore 😻](https://youtu.be/VZkOGJahBps)
     - ONLY slaves get sold in exchange of [something](https://youtu.be/q9xpyb6k_OE).
     - [Prostitution = Hackathons ❌ = Competitive Programming ❌ = IQ ❌ = Money Laundering](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Prostitution-in-Software-Development-Industry)
-    - [Mother fuckers parents who seizing their kids capabilities.](https://youtu.be/9K6pMrUXsUs)
+    - **Mother fuckers parents**
+      -  [who seizing their kids capabilities.](https://youtu.be/9K6pMrUXsUs)
+      - [who forcing kids on working within illegal jobs](https://youtu.be/Wh3KS1cR7is)
     - [Result of illegal marriage in action](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Fagots-inside-Information-Technology-and-Software-Industry-Across-the-Globe)
     - [Crazy countryside savage parents.](https://www.youtube.com/playlist?list=PLaCGDH6_Ev57WkFvfLJuxEPH0CcG-Hlwu)
     - [Sample crazy mothers of countryside savage people.](https://youtu.be/rQXPqhQWnJk)

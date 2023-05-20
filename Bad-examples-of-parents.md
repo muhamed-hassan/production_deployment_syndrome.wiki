@@ -94,6 +94,7 @@
     - [Teaching the kids unusual vocabularies of their native language which is unrecognized to other humans.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/unusual-vocabularies)
     - [Living in a fantasy world unlike the civilized life which have been taught to us along the history from the prophets and still 😇](https://youtu.be/0KSOMA3QBU0)
     - [Animal barn habit AKA zreba](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/animal-barn-habit)
+    - [WTF ???](https://youtu.be/DrGK6oAH4xk)
     - [Uneducated Family ❌ which violates it's privacy 🛡 and bring that down to the kids](https://youtu.be/R1gaK1XoP2E)
     - [What the fuck???](https://youtu.be/8AGKfwH477c)
     - Crazy mothers who can not recognize their [body](https://github.com/muhamed-hassan/self-care/wiki/Human-body) yet due to their [ignorance](https://en.wikipedia.org/wiki/Ignorance), so they start attacking kids considering them their [toys](https://youtu.be/QQSL2oQtNAQ) at home using various ways as [illegal marriage](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage) and working early to bring money to them before getting a suitable degree from a legal [education](https://en.wikipedia.org/wiki/Education) as [vocational](https://en.wikipedia.org/wiki/Vocational_education) or [university](https://en.wikipedia.org/wiki/University) one besides others ...

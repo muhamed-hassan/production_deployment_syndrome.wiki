@@ -98,6 +98,8 @@
   - [why running after a piece of plastic to sweat heavily in non-sense](https://youtu.be/KxllkdTTs1M)
   - [fagots](https://youtu.be/kpl439Tg_Ng)
 
+**Their tournaments are interfaces of** [`GAMBLING`](https://youtu.be/W6FO1fIP6eE)
+
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/6e0ea42c-9006-4ae3-9e2a-8185109f613d)
 
 ***

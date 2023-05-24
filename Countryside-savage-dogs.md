@@ -21,6 +21,8 @@
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 44 ) Or do you think that most of them hear or reason? They are not except like livestock. Rather, they are [even] more astray in [their] way.` [Sura Al-Furqaan - Aya 44]
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 103 ) Say, [O Muhammad], "Shall we [believers] inform you of the greatest losers as to [their] deeds? ( 104 ) [They are] those whose effort is lost in worldly life, while they think that they are doing well in work." ( 105 ) Those are the ones who disbelieve in the verses of their Lord and in [their] meeting Him, so their deeds have become worthless; and We will not assign to them on the Day of Resurrection any importance. ( 106 ) That is their recompense - Hell - for what they denied and [because] they took My signs and My messengers in ridicule.` [Sura Al-Kahf - Aya 103 to Aya 106]
+
 ***
 
 ![6aaa939504fe6cb3653284240ec8f896](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/79158781-7377-429f-bb7b-83abf6b8c0f2)

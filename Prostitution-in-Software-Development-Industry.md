@@ -50,6 +50,7 @@
 * [Video 21](https://youtu.be/hHn-4j2IHMg)
 * [Video 22](https://youtu.be/LuBBP1xhypg)
 * [Video 23](https://www.youtube.com/watch?v=qUgPb6LWdIw)
+* [Video 24](https://youtu.be/AWylyjS9BTE)
 
 ***
 

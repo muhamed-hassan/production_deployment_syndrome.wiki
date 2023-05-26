@@ -7,6 +7,9 @@ What we should do now brain 🐭 (the little mouse)?
 
 I don't know benky 🐭 (the slim mouse)? 
 
-We do as we do every day benky AKA bull shit 🤣 💩 👾 🤖, ruling the world 😂 👙 🎃 🩲 🎊 🌐 hahahaha !!!
+We do as we do every day Pinky AKA bull shit 🤣 💩 👾 🤖, ruling the world 😂 👙 🎃 🩲 🎊 🌐 hahahaha !!!
 
-![super_imgpinky-brain_0](https://user-images.githubusercontent.com/17825804/216288898-47a1fb93-9f02-4c04-aa9a-47bba9db1646.jpg)
+![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/7abe9541-894c-4f3c-8e50-1a7f7de993db)
+![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/a1a2b7be-24b2-4529-b55b-0b5edd0d6a5e)
+
+

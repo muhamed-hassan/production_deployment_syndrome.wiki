@@ -15,6 +15,7 @@
 * [Gangs fights part 2](https://youtu.be/bjj61p3IO3Y)
 * [Conquering the governing system via ignorance 🤣 without using the democracy of election in everything](https://youtu.be/yza1qZ2NEBY)
 * [Manipulating people's emotions to control them later in destructive actions](https://youtu.be/RDenL-vctUk)
+  - [How the fuck this old-pitch had gathered this large number of sheeps to corrupt the public roads and other landmarks](https://youtu.be/rEVvC0v2ewE)
 * [Due to their ignorance, they refer to a part of the governing system wrongly](https://youtu.be/wf-9CmIouM4)
   - [WTF, seeking civilization while it exists via a governing system 🤣](https://youtu.be/omX2HhjUUYs)
   - [drunk talks at night clubs 🛡 ✋](https://www.youtube.com/watch?v=nVG4TGHLzGo)

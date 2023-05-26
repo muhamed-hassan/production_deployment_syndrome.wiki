@@ -1,6 +1,10 @@
 😣 😭 🤨
 
-![16595450116774](https://user-images.githubusercontent.com/17825804/213917503-7222b21d-294b-4b8d-947b-eba00d29ba25.jpg)
+When they ask for documentation, plans, ... ?
+
+Do I look like someone with plans !!!
+
+![giphy (2)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/410d8b92-6c2b-4881-96a1-f58c757d4437)
 
 ***
 What we should do now brain 🐭 (the little mouse)? 

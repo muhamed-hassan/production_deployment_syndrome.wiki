@@ -1,3 +1,8 @@
+# To stay away from going to the nearest hospitals as much as you can which will get you inside a large crowd of people that is too harmful and should be made carefully to avoid infecting yourself with uncurbable diseases from ignornats patients who do not keep their health well and do not follow [social distancing](https://en.wikipedia.org/wiki/Social_distancing) rules.
+
+***
+***
+
 You have to buy a [pregnancy self-check up tool](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/pregnancy-self-check-up-tool) from the pharmacy.
 
 Upon confirmation you have to go to the nearest [governmental hospital 🏥](https://en.wikipedia.org/wiki/Hospital) to ask for medical advice from a [female ♀️](https://en.wikipedia.org/wiki/Female) doctor 👩‍⚕️ to avoid 😳 embarrassing yourself with [a corrupted _gay ⚧ 🤓 🐷 🤡 🎭 🎠 male doctors_](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) as they shouldn't get specialized in that discipline because it belongs to [females ♀️](https://en.wikipedia.org/wiki/Female) **ONLY**.

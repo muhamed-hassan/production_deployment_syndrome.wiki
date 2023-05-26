@@ -1,3 +1,5 @@
+![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/7bc51a6e-d73e-4ccf-bd14-be366b7479fb)
+
 Due to uneducated stuff AKA terrorists (thieves) 🤐, the project will last till `judgement day` (status: ongoing 🤪), because of inventing fucken things not based on any scientific background when start developing enterprise-information-systems based on the main specialization java-backend as mentioned before.
 
 There is no manual-verified-information-system in the [**_private_**](https://en.wikipedia.org/wiki/Uncontacted_peoples) to start with for full automation using technology later and a lot of misinformation and mix of unnecessary roles (titles) 🤣 😂 😁 🤔. 
@@ -6,4 +8,10 @@ Just milk bottles 🍼 🤭 can be found there which is known as Product Model �
 
 ***
 
-They do not build a well designed stable trusted verified `production environment` which is the **real environment** that results from the **simulation environment** occurred in the `testing environment` before receiving live traffic from real end users but with higher resources and more components following the information technology theories which are taught at universities worldwide 🌐
+They do not build a well designed stable trusted verified `production environment` which is the **real environment** that results from the **simulation environment** occurred in the `testing environment` before receiving live traffic from real end users but with higher resources and more components following the information technology theories which are taught at universities worldwide 🌐.
+
+![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/b2f9a76d-da9d-4767-b0dc-0a687da283b0)
+
+![giphy (2)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/3b1cb6f4-190a-4973-9893-ebb921ee0050)
+
+

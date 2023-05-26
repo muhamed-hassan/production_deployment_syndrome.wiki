@@ -17,7 +17,7 @@
 
 ***
 
-Start an open discussion as a counselor that exposes [life skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills) implicitly which determines if he is a **MAN 🧠 💪** can start a healthy stable family 👨‍👩‍👧‍👦 or an [asshole 🤡](https://en.wikipedia.org/wiki/Joker_(character)) came from an [illegal family](https://en.wikipedia.org/wiki/Prostitution).
+Start an open discussion as a counselor that exposes [life skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills) implicitly which determines if he is a **MAN 🧠 💪** can start a healthy stable family 👨‍👩‍👧‍👦 or an [asshole 🤡](https://en.wikipedia.org/wiki/Joker_(character)) came from an [illegal family](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 ***
 

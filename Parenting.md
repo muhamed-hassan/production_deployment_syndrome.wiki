@@ -14,7 +14,6 @@
 
 * [Custom made milk 🍼 ✅ 💯](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Custom-made-milk) NOT [breast feeding 🛡 ⛔ 🚫](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/breast-feeding)
 * [Protective wear for outputs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Protective-wear-for-outputs) of [digestive system](https://en.wikipedia.org/wiki/Human_digestive_system)
-  - It shall be worn till 2 years before teaching the kid how to go to bathroom with observation till becoming self independent at 4 years
 * Moderate room temperature 🌡
 * Noise isolation 🔇 🔕
 * Minimum of **10 minutes** in fresh air daily in balcony for example.

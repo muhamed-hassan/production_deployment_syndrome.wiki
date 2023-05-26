@@ -6,7 +6,7 @@ After the **acceptance** of the 1st wife.
 * There is a relativity connection with the male `AND`
 * Other females are orphans `AND`
 * Other females have no ability to do a legal job as disability cases `AND`
-* Each `female` shall have her own flat for privacy purposes `AND`
+* Each female shall have her own flat for privacy purposes `AND`
 * The financial capability of a male via having a legal job `AND`
 * Maximum number of other females is `3` 
 

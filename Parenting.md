@@ -12,8 +12,7 @@
 
 ### [Baby](https://en.wikipedia.org/wiki/Infant) caring 👶 🍼 from its mother and father ONLY without any **external interference 🛡 ⛔ 🚫**:
 
-* [Custom made milk 🍼 ✅ 💯](https://en.wikipedia.org/wiki/Infant_formula) NOT [breast feeding 🛡 ⛔ 🚫](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/breast-feeding)
-  - [Infant feeding](https://en.wikipedia.org/wiki/Infant_feeding)
+* [Custom made milk 🍼 ✅ 💯](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Custom-made-milk) NOT [breast feeding 🛡 ⛔ 🚫](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/breast-feeding)
 * [Protective wear for outputs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Protective-wear-for-outputs) of [digestive system](https://en.wikipedia.org/wiki/Human_digestive_system)
   - It shall be worn till 2 years before teaching the kid how to go to bathroom with observation till becoming self independent at 4 years
 * Moderate room temperature 🌡

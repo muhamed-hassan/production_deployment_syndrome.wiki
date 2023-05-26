@@ -6,10 +6,10 @@
   - If he is an orphan, you can direct him to the proper public channel to start the buying procedures.
   - Flat model: [3 rooms, 1 living, 1 kitchen, 1 bathroom, 1 balcony].   
   - Plan for flat utilities as:
-    - Gas subscription 
-    - Water 💧 subscription 
-    - Electricity 🔌 💡 ⚡ subscription 
-    - Landline ☎ 📞 subscription 
+    - [Gas](https://en.wikipedia.org/wiki/Gas) subscription 
+    - [Water 💧](https://en.wikipedia.org/wiki/Water) subscription 
+    - [Electricity 🔌 💡 ⚡](https://en.wikipedia.org/wiki/Electricity) subscription 
+    - [Landline ☎ 📞](https://en.wikipedia.org/wiki/Landline) subscription 
     - [Internet](https://en.wikipedia.org/wiki/Internet) subscription via [ISP](https://en.wikipedia.org/wiki/Internet_service_provider)
   - Note that, this flat that you're going to buy have a payment method called installments over a long run.
   - Know how to write postal [address](https://en.wikipedia.org/wiki/Address) to receive mails ✉ 📦 📮 📪 later

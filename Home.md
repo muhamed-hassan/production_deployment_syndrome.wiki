@@ -2,7 +2,7 @@ Due to uneducated stuff AKA terrorists (thieves) 🤐, the project will last til
 
 There is no manual-verified-information-system in the [**_private_**](https://en.wikipedia.org/wiki/Uncontacted_peoples) to start with for full automation using technology later and a lot of misinformation and mix of unnecessary roles (titles) 🤣 😂 😁 🤔. 
 
-Just milk bottles 🍼 🤭 can be found there which is known as Product Model 👻 🙈 🙉 🙊 that applies [SAAS Theory](https://en.wikipedia.org/wiki/Software_as_a_service). Only manual-verified-information-system AKA accredited paper document system 📚 🖊 🗂 via proven science taught inside a [LEGAL university](https://en.wikipedia.org/wiki/University) can be found within legal entities who follow [governing system](https://en.wikipedia.org/wiki/Government) rules and laws like banks who are controlled via the central bank, governmental services, ...
+Just milk bottles 🍼 🤭 can be found there which is known as Product Model 👻 🙈 🙉 🙊 that applies [SAAS Theory](https://en.wikipedia.org/wiki/Software_as_a_service). Only manual-verified-information-system AKA accredited-paper-document-system 📚 🖊 🗂 via proven science taught inside a [LEGAL university](https://en.wikipedia.org/wiki/University) can be found within legal entities who follow [governing system](https://en.wikipedia.org/wiki/Government) rules and laws like banks who are controlled via the central bank, governmental services, ...
 
 ***
 

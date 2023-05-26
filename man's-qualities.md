@@ -23,7 +23,9 @@ Start an open discussion as a counselor that exposes [life skills](https://githu
 
 Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ in the below text before deciding to build a legal family.
 
-Also teach yourselves to be a good husband and wife beside father and mother in the future upon mutual acceptance. The shortest path between 2 points is a straight line NOT the fucken STATAN 😈 way.
+Also teach yourselves to be a good husband and wife beside father and mother in the future upon mutual acceptance. 
+
+**The shortest path between 2 points is a straight line NOT the fucken DEVIL 😈 way.**
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 32 ) And do not approach unlawful sexual intercourse. Indeed, it is ever an immorality and is evil as a way.` [Sura Al-Israa - Aya 32]
 

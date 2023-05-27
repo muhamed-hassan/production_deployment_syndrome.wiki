@@ -10,7 +10,7 @@
 * [X 8](https://youtu.be/3dt1jBzSxwU)
 * [X 9](https://youtu.be/8200wO3kyRw)
 * [X 10](https://youtu.be/Xrwy4bNg9Ho)
-* Bullshit 🤡 🙀 💩 in Corporates [Private-Sector]
+* Bullshit 🤡 🙀 💩 in Corporates [Private-Sector](https://www.youtube.com/playlist?list=PLhmav1BMyHnFhlwyAyB2iW3RX9wK3HGGh)
   - [Mo7n part 2 💌](https://youtu.be/D8sKs7PfSFA)
     - [Naughty teenagers](https://en.wikipedia.org/wiki/Immature_personality_disorder) 
   - [Oooh, It's hot 🤓](https://youtu.be/FiIpE221dFY)

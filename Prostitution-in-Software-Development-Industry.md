@@ -25,6 +25,7 @@
 * [Playlist 2](https://www.youtube.com/playlist?list=PLDoPjvoNmBAz0dbUTpK6KMc1YPfyYSFuO)
 * [Playlist 3](https://www.youtube.com/playlist?list=PLBZBJbE_rGRVnpitdvpdY9952IsKMDuev)
 * [Playlist 4](https://www.youtube.com/playlist?list=PLuVT2Ug8ISOXYhtc-mSeAnJYMbI3WKY5o)
+* [Playlist 5](https://www.youtube.com/playlist?list=PLz4C07Cc_cunpeCSSGibS6Nyceuv7-l89)
 
 ### Videos:
 * [Video 0](https://youtu.be/qZJxwwhx29A)

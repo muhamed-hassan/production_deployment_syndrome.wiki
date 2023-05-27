@@ -18,6 +18,7 @@ First of all you need to know the raw materials you're about to combine ➕ to m
 * Alkaline substances
   - [Cooking Oil](https://en.wikipedia.org/wiki/Cooking_oil)
   - [Ghee](https://en.wikipedia.org/wiki/Ghee)
+* [Lentil](https://en.wikipedia.org/wiki/Lentil) and [beans](https://en.wikipedia.org/wiki/Navy_bean)
 
 [Rice 🍚](https://en.wikipedia.org/wiki/Rice) or [bread 🍞 🥖](https://en.wikipedia.org/wiki/Bread) can be eaten beside this meal upon desire.
 ***

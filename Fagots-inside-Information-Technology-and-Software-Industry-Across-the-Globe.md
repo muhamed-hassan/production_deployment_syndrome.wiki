@@ -88,6 +88,8 @@
 * [psychopaths part 4](https://youtu.be/dtsz8mAk0jQ)
 * [psychopaths part 5](https://youtu.be/fSp_oemHRqw)
 * [psychopaths part 6](https://youtu.be/yvwZf_xjiUE)
+* [psychopaths part 7](https://youtu.be/jgSkyggtTmo)
+* [psychopaths part 8](https://www.youtube.com/watch?v=6cBrKlVvCnM)
 * [Jumping 🙈 🙉 🙊 a lot 💩 and leaving the school will make you sick 🤢 🤮 and homeless in the future](https://youtu.be/4DfQ67E74fU)
   - [Future of crazy naked monkeys 🐵](https://youtu.be/4ic7RNS4Dfo)
   - [Why they jump using cheap underwear ???](https://youtu.be/OC0Vzf3ZPuM)

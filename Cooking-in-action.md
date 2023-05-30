@@ -29,3 +29,10 @@ The `next state` is preparing the meal via [kitchen](https://en.wikipedia.org/wi
 ***
 
 The `next state` is using fire 🔥 through [gas-stove](https://en.wikipedia.org/wiki/Gas_stove) to cook the meal properly.
+
+***
+***
+***
+***
+
+**`DO NOT`** eat something your instincts rejects it, because your body will fail to [digest](https://en.wikipedia.org/wiki/Digestion) them properly due to unnecessary bad-chemicals-reactions as bad-smell of food.

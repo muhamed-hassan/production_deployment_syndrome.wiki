@@ -19,6 +19,7 @@
 * [Channel 3](https://www.youtube.com/@Hackathoncom)
 * [Channel 5](https://www.youtube.com/@ivaniveciqtests6085)
 * [Channel 6](https://www.youtube.com/@NeetCode)
+* [Channel 7](https://www.youtube.com/@jomaoppa)
 
 ### Playlists:
 * [Playlist 0](https://www.youtube.com/playlist?list=PLbJF4g421wqnghrrFErie3mGPTkfkBTTc)

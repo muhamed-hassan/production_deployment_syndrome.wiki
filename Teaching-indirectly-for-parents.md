@@ -39,3 +39,5 @@ Strangers are not allowed to raise the kids or teach them the life skills to be 
 ![en-inglesina-aptica-system-quattro-with-baby-car-seat-cab-vancouver-blue-2022-Vancouver-Blue](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/35fab4c2-df4e-449f-9ddc-382f7d4ad677)
 
 You shouldn't carry the baby for too long time because the tissues of their muscles is still in growth.
+
+**`FYI:`** baby knows how to walk when its ready, just provide the proper environment for it's muscles growth.

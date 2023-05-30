@@ -31,3 +31,11 @@ Strangers are not allowed to raise the kids or teach them the life skills to be 
 ![The-Benefits-of-Teaching-Your-Kids-Good-Cleaning-Habits](https://user-images.githubusercontent.com/17825804/221117339-224b1b90-a28f-4509-adda-3fe4944e054b.jpg)
 ![Toolkit_Teachers](https://user-images.githubusercontent.com/17825804/221117351-146d5a5f-eca3-45e8-a401-80c61d12c40d.png)
 ![What-role-should-teachers-take-in-childrens-visual-arts-experiences-scaled](https://user-images.githubusercontent.com/17825804/221117369-594c2e31-7f5f-4d4c-9400-19424cd080d7.jpg)
+
+***
+
+# You SHOULD use baby-car-seat while walking outside if you want to take-out the baby with you:
+
+![en-inglesina-aptica-system-quattro-with-baby-car-seat-cab-vancouver-blue-2022-Vancouver-Blue](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/35fab4c2-df4e-449f-9ddc-382f7d4ad677)
+
+You shouldn't carry the baby for too long time because the tissues of their muscles is still in growth.

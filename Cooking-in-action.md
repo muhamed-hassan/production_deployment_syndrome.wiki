@@ -35,4 +35,4 @@ The `next state` is using fire 🔥 through [gas-stove](https://en.wikipedia.org
 ***
 ***
 
-**`DO NOT`** eat something your instincts rejects it, because your body will fail to [digest](https://en.wikipedia.org/wiki/Digestion) them properly due to unnecessary bad-chemicals-reactions as bad-smell of food.
+**`DO NOT`** eat something your instincts rejects it, because your body will fail to [digest](https://en.wikipedia.org/wiki/Digestion) them properly due to unnecessary BAD-[CHEMICAL-REACTION](https://en.wikipedia.org/wiki/Chemical_reaction)S 💥 ☠ as bad-smell of food.

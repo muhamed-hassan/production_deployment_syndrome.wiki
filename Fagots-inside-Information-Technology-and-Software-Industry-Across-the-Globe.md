@@ -101,7 +101,7 @@
   - [Why bad smell while sweating heavily in non-sense part 2](https://youtu.be/c7tNeHGd3s0)
   - [why running after a piece of plastic to sweat heavily in non-sense](https://youtu.be/KxllkdTTs1M)
   - [fagots](https://youtu.be/kpl439Tg_Ng)
-  - [Dating TYPE](https://youtu.be/hqAMO9tB1Ds)
+  - [Dating TYPE](https://youtu.be/UcGqWaQSvZo)
 
 **Their tournaments are interfaces of** [`GAMBLING`](https://youtu.be/W6FO1fIP6eE)
 

@@ -60,5 +60,7 @@
 
 ***
 
+# Sexual diseases ([Gonorrhea](https://en.wikipedia.org/wiki/Gonorrhea), [Scabies](https://en.wikipedia.org/wiki/Scabies), [Syphilis](https://en.wikipedia.org/wiki/Syphilis), [AIDS](https://en.wikipedia.org/wiki/HIV/AIDS) ... etc)
+
 ![F200820YS23](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/1b197e0d-1514-4475-85b6-d04e77f3833b)
 

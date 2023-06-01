@@ -11,6 +11,10 @@
 
 ***
 
+![81nLFq6SijL _AC_UF894,1000_QL80_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/4108ff61-325c-48a8-8f6c-314f257f6d5c)
+
+***
+
 # [How mother fuckers get started their shit in the public](https://youtu.be/7YVydzZHU6U)
 * [Item 0](https://youtu.be/ylBly0NfCLU)
 * [Item 1](https://youtu.be/sV9-4BI5Gss)

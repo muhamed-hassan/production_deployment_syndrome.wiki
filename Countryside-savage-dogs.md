@@ -13,6 +13,8 @@
 
 ![81nLFq6SijL _AC_UF894,1000_QL80_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/4108ff61-325c-48a8-8f6c-314f257f6d5c)
 
+![DETTOLDISINFECTINGSPRAY](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/75027048-610b-41d5-8b87-e66592d382c6)
+
 ***
 
 # [How mother fuckers get started their shit in the public](https://youtu.be/7YVydzZHU6U)

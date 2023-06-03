@@ -1,3 +1,6 @@
+![image_013f8438-646c-484e-a901-120c3b16fe1020230603_134140](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/ecbae9ac-8af4-47b5-9cd9-c8a226d7584b)
+
+
 # `FYI:` The below are some of my researches over the savage animals in action.
 
 # `FYA:` It has been found UNKNOWN [SPECIES](https://en.wikipedia.org/wiki/Species) as below. [Take care 🛡](https://en.wikipedia.org/wiki/Social_distancing).

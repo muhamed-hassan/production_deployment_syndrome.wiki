@@ -5,9 +5,15 @@ When they ask for documentation, plans, ... ?
 Do I look like someone with plans !!!
 
 ![giphy (2)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/410d8b92-6c2b-4881-96a1-f58c757d4437)
+
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/03374fbb-46fa-4249-9c56-1f3886ba891e)
 
+![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/292bbd0c-cda3-4e26-8e48-20936a806f70)
+
+![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/37116bce-5021-47d2-835e-91b0652a242d)
+
 ***
+
 What we should do now **Brain 🐭** (the little mouse)? 
 
 I don't know **Pinky 🐭** (the slim mouse)? 

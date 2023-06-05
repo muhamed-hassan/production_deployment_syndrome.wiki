@@ -20,3 +20,4 @@ They do not build a well designed stable trusted verified `production environmen
 
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/1899ad97-2417-4916-8343-5ae6caa4c541)
 
+[جيل العواجيز عالميا هيطلع دين امه](https://youtu.be/EJstgkl2u4M)

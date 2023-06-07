@@ -15,6 +15,8 @@ It's will make [miscommunication](https://en.wikipedia.org/wiki/Miscommunication
 
 Nice to have a look at this lovely [example](https://github.com/muhamed-hassan/self-care/wiki/Human-Communication-Via-Messaging).
 
+Besides being-to-the-point ✅ is what should be done UNLIKE the disabled-people of countryside-savage-dogs ❌.
+
 ***
 
 ![thinktwice](https://user-images.githubusercontent.com/17825804/225908027-ba0b6464-9d29-46bd-b523-6152876ee7bf.png)

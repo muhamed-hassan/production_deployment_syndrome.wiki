@@ -1,6 +1,5 @@
 ![image_013f8438-646c-484e-a901-120c3b16fe1020230603_134140](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/ecbae9ac-8af4-47b5-9cd9-c8a226d7584b)
 
-
 # `FYI:` The below are some of my researches over the savage animals in action.
 
 # `FYA:` It has been found UNKNOWN [SPECIES](https://en.wikipedia.org/wiki/Species) as below. [Take care 🛡](https://en.wikipedia.org/wiki/Social_distancing).
@@ -57,7 +56,22 @@
 ![222958782-918dd308-de42-43a9-9fa1-869c4ae03322](https://user-images.githubusercontent.com/17825804/224652035-3c91b0a8-774d-4c29-94cb-aa8840e4b6cd.jpg)
 ![1679596511426](https://user-images.githubusercontent.com/17825804/227704224-200c6536-49e2-47ef-8481-8255538f76c4.jpg)
 ![asset-technology-group-office](https://user-images.githubusercontent.com/17825804/227704337-1da996db-e720-444f-8347-b8526c612fc2.jpg)
+
+***
+
 ![514326-1653600226](https://user-images.githubusercontent.com/17825804/230912802-b47f5f69-6ec4-4cb5-b9a1-694ec625c05d.jpg)
+![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/fbbecff2-27ba-4509-b648-3667ca2ad67f)
+![giphy (2)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/abea3d4a-66b3-4a6e-a41f-8ea415176c45)
+![giphy (3)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/ef1176d6-378b-4a73-9b8a-9133f4e739c5)
+![giphy (4)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/a0e49080-babd-4f29-882d-38083946863a)
+![giphy (5)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/fecee971-08a8-43bb-b57b-1dd535f4a658)
+![giphy (6)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/288463c2-0470-4390-873a-00477c907d5a)
+![giphy (7)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/9ed1db7d-2e59-4c13-924d-cf6323ee6651)
+![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/14fa6433-2fcb-4256-a446-a512237c6f13)
+![giphy (8)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/069eab35-4009-4619-afad-438057f683f4)
+
+***
+
 ![1598176871696](https://user-images.githubusercontent.com/17825804/230913237-1fabeb52-1b49-41c3-af82-26f25dd7c484.jpg)
 ![amazon-s-women-in-innovation-bursary](https://user-images.githubusercontent.com/17825804/227704510-22c2d546-0e0c-4cc0-b0bb-12a3e3c91e46.jpg)
 ![amazon](https://user-images.githubusercontent.com/17825804/227704728-9367fa2a-5003-497f-9d59-53b43370baae.jpg)

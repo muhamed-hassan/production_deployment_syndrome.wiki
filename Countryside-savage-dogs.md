@@ -1,3 +1,5 @@
+![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/3a30c6d4-bbab-4f37-ab36-59b5a259ed9b)
+
 ![image_013f8438-646c-484e-a901-120c3b16fe1020230603_134140](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/ecbae9ac-8af4-47b5-9cd9-c8a226d7584b)
 
 # `FYI:` The below are some of my researches over the savage animals in action.
@@ -16,6 +18,8 @@
 ![81nLFq6SijL _AC_UF894,1000_QL80_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/4108ff61-325c-48a8-8f6c-314f257f6d5c)
 
 ![DETTOLDISINFECTINGSPRAY](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/75027048-610b-41d5-8b87-e66592d382c6)
+
+![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/00abb563-5750-4ed8-aefc-b1ce25a8fc27)
 
 ***
 

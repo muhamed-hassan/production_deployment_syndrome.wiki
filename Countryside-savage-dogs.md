@@ -57,7 +57,7 @@
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 111 ) And even if We had sent down to them the angels [with the message] and the dead spoke to them [of it] and We gathered together every [created] thing in front of them, they would not believe unless Allah should will. But most of them, [of that], are ignorant.( 112 ) And thus We have made for `[**`every prophet`**](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam)` an enemy - devils from mankind and jinn, inspiring to one another decorative speech in delusion. But if your Lord had willed, they would not have done it, so leave them and that which they invent.( 113 ) And [it is] so the hearts of those who disbelieve in the Hereafter will incline toward it and that they will be satisfied with it and that they will commit that which they are committing.` [Sura Al-An'aam - Aya 111 to Aya 113]
 
-> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 4 ) Or do those who do evil deeds think they can outrun Us? Evil is what they judge.` [Sura Al-Ankaboot - Aya 4]
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 41 ) The example of those who take allies other than Allah is like that of the spider who takes a home. And indeed, the weakest of homes is the home of the spider, if they only knew.` [Sura Al-Ankaboot - Aya 41]
 
 ***
 

@@ -89,6 +89,7 @@
     - [i 16](https://youtu.be/EWGnXo0oEC0)
     - [i 17](https://youtu.be/BxnjYpj8SIo)
     - [i 18](https://youtu.be/1f0enCseRtg)
+    - [i 19](https://youtu.be/-CTWcODu82Q)
     - [Fake inapplicable DESIGN-PATTERNS ❌ that get stolen wrongly from **Object Oriented Programming Concepts ✅ 💯**](https://www.youtube.com/watch?v=rI4kdGLaUiQ)
     - [How comes ???](https://youtu.be/itAMazOukPY)
     - [Working without a university degree in information technology industry ❌](https://youtu.be/t5163nmV_2Y)

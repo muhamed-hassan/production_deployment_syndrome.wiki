@@ -53,6 +53,8 @@
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 16 ) Say to those who remained behind of the bedouins, "You will be called to [face] a people of great military might; you may fight them, or they will submit. So if you obey, Allah will give you a good reward; but if you turn away as you turned away before, He will punish you with a painful punishment."` [Sura Al-Fath - Aya 16]
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 14 ) The bedouins say, "We have believed." Say, "You have not [yet] believed; but say [instead], 'We have submitted,' for faith has not yet entered your hearts. And if you obey Allah and His Messenger, He will not deprive you from your deeds of anything. Indeed, Allah is Forgiving and Merciful."` [Sura Al-Hujuraat - Aya 14]
+
 ***
 
 ![giphy (3)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/4188f86c-8788-4778-87e7-7dc2e0a61153)

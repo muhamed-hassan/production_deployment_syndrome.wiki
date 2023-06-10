@@ -39,6 +39,8 @@
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 103 ) Say, [O Muhammad], "Shall we [believers] inform you of the greatest losers as to [their] deeds? ( 104 ) [They are] those whose effort is lost in worldly life, while they think that they are doing well in work." ( 105 ) Those are the ones who disbelieve in the verses of their Lord and in [their] meeting Him, so their deeds have become worthless; and We will not assign to them on the Day of Resurrection any importance. ( 106 ) That is their recompense - Hell - for what they denied and [because] they took My signs and My messengers in ridicule.` [Sura Al-Kahf - Aya 103 to Aya 106]
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 90 ) And those with excuses among the bedouins came to be permitted [to remain], and they who had lied to Allah and His Messenger sat [at home]. There will strike those who disbelieved among them a painful punishment.` [Sura At-Tawba - Aya 90]
+
 ***
 
 ![giphy (3)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/4188f86c-8788-4778-87e7-7dc2e0a61153)

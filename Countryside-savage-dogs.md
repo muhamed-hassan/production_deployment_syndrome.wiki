@@ -35,7 +35,7 @@
 
 ***
 
-# Nomadic-barbarian-tribes universally since creation till their evaporation:
+# [Nomadic-barbarian-tribes universally since creation till their evaporation:](https://github.com/muhamed-hassan/safe_planet/wiki#wikileaks-of-belly-dancers---which-are-known-today-by-business-owners---due-to-their-catastrophic-impact-on-the-economy-per-country-and-the-global-ones-they-are-barbarian-nomadic-tribes-and-theyll-be-like-this-forever-because-theyre-not-re-using-the-science-widely-due-to-their-ignorance-and-not-abiding-by-the-system-per-each-country-nepotism-runs-in-their-bloods--%EF%B8%8F-because-they-are-raised-in-barns-to-be-slaves)
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 44 ) Or do you think that most of them hear or reason? They are not except like livestock. Rather, they are [even] more astray in [their] way.` [Sura Al-Furqaan - Aya 44]
 

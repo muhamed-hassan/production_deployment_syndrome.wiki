@@ -49,6 +49,8 @@
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 120 ) It was not [proper] for the people of Madinah and those surrounding them of the bedouins that they remain behind after [the departure of] the Messenger of Allah or that they prefer themselves over his self. That is because they are not afflicted by thirst or fatigue or hunger in the cause of Allah, nor do they tread on any ground that enrages the disbelievers, nor do they inflict upon an enemy any infliction but that is registered for them as a righteous deed. Indeed, Allah does not allow to be lost the reward of the doers of good.` [Sura At-Tawba - Aya 120]
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 11 ) Those who remained behind of the bedouins will say to you, "Our properties and our families occupied us, so ask forgiveness for us." They say with their tongues what is not within their hearts. Say, "Then who could prevent Allah at all if He intended for you harm or intended for you benefit? Rather, ever is Allah, with what you do, Acquainted.` [Sura Al-Fath - Aya 11]
+
 ***
 
 ![giphy (3)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/4188f86c-8788-4778-87e7-7dc2e0a61153)

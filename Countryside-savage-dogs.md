@@ -43,7 +43,7 @@
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 90 ) And those with excuses among the bedouins came to be permitted [to remain], and they who had lied to Allah and His Messenger sat [at home]. There will strike those who disbelieved among them a painful punishment.` [Sura At-Tawba - Aya 90]
 
-> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 97 ) The bedouins are stronger in disbelief and hypocrisy and more likely not to know the limits of what [laws] Allah has revealed to His Messenger. And Allah is Knowing and Wise. ( 98 ) And among the bedouins are some who consider what they spend as a loss and await for you turns of misfortune. Upon them will be a misfortune of evil. And Allah is Hearing and Knowing.` [Sura At-Tawba - Aya 97 to Aya 98]
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 97 ) The bedouins are stronger in disbelief and hypocrisy and more likely not to know the limits of what [laws] Allah has revealed to His Messenger. And Allah is Knowing and Wise. ( 98 ) And among the bedouins are some who consider what they spend as a loss and await for you turns of misfortune. Upon them will be a misfortune of evil. And Allah is Hearing and Knowing. ( 99 ) But among the bedouins are some who believe in Allah and the Last Day and consider what they spend as means of nearness to Allah and of [obtaining] invocations of the Messenger. Unquestionably, it is a means of nearness for them. Allah will admit them to His mercy. Indeed, Allah is Forgiving and Merciful.` [Sura At-Tawba - Aya 97 to Aya 99]
 
 ***
 

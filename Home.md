@@ -21,3 +21,7 @@ They do not build a well designed stable trusted verified `production environmen
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/1899ad97-2417-4916-8343-5ae6caa4c541)
 
 [جيل العواجيز المشبوهين الارهابيين المجرمين عالميا هيطلع دين امه](https://youtu.be/EJstgkl2u4M)
+
+متلازمة-أصحاب-البلد الحرامية اللى قاعدين بلطجة فى أراضى الدولة وضع-يد بدون الشكل القانونى عالميا وهو حق الانتفاع عن طريق تملك وحدة سكنية كاملة بالمرافق من الدولة بالحجز منها وليس الاستيلاء بالبلطجة كقبائل رجال الأعمال البدوية
+
+Country-owners-syndrome AKA the business-owners-nomadic-tribes-thugs who stole the country's lands without using their right in getting a flat with utilities via buying from the government not stealing.

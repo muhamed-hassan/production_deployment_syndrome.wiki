@@ -16,12 +16,18 @@ They do not build a well designed stable trusted verified `production environmen
 
 ***
 
+### [متلازمة انفصام الشخصية](https://en.wikipedia.org/wiki/Schizophrenia)
+
 **`Corporations`** without verified projects yet from the [information technology ministries](https://github.com/muhamed-hassan/safe_planet/wiki/Information-Technology-Ministry) [globally](https://en.wikipedia.org/wiki/Earth) to reach a stable deterministic destination. Just hope the best and fight legally. Its a matter of time before judgment day. They're called the interface of fake money AKA [money-laundry](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#money-laundering).
 
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/1899ad97-2417-4916-8343-5ae6caa4c541)
 
 [جيل العواجيز المشبوهين الارهابيين المجرمين عالميا هيطلع دين امه](https://youtu.be/EJstgkl2u4M)
 
-متلازمة-أصحاب-البلد الحرامية اللى قاعدين بلطجة فى أراضى الدولة وضع-يد بدون الشكل القانونى عالميا وهو حق الانتفاع عن طريق تملك وحدة سكنية كاملة بالمرافق من الدولة بالحجز منها وليس الاستيلاء بالبلطجة كقبائل رجال الأعمال البدوية
+**متلازمة-أصحاب-البلد** الحرامية اللى قاعدين بلطجة فى أراضى الدولة وضع-يد بدون الشكل القانونى عالميا وهو حق الانتفاع عن طريق تملك وحدة سكنية كاملة بالمرافق من الدولة بالحجز منها وليس الاستيلاء بالبلطجة كقبائل رجال الأعمال البدوية
 
-Country-owners-syndrome AKA the business-owners-nomadic-tribes-thugs who stole the country's lands without using their right in getting a flat with utilities via buying from the government not stealing.
+**Country-owners-syndrome** AKA the business-owners-nomadic-tribes-thugs who stole the country's lands without using their right in getting a flat with utilities via buying from the government not stealing.
+
+قول الصواب والخطأ فى وقت واحد تعبر عن عدم أهلية الشخص فى الاندماج فى الحياة ولابد من عزله فى مصحة عقلية للعلاج فورا وعدم اخذ كلامه فى الحسبان
+
+Saying right and wrong at the same time represents a critical mental disorder which shall put the patient under a psychiatry-care immediately.

@@ -31,3 +31,5 @@ They do not build a well designed stable trusted verified `production environmen
 قول الصواب والخطأ فى وقت واحد تعبر عن عدم أهلية الشخص فى الاندماج فى الحياة ولابد من عزله فى مصحة عقلية للعلاج فورا وعدم اخذ كلامه فى الحسبان
 
 Saying right and wrong at the same time represents a critical mental disorder which shall put the patient under a psychiatry-care immediately.
+
+![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/88e9c493-fa73-42d7-be6d-314910f6bc48)

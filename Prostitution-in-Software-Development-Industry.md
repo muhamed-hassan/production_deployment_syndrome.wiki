@@ -32,6 +32,7 @@
 * [Playlist 7](https://www.youtube.com/playlist?list=PLf3F6FcQwgqGyAHSPaL5wyqc3GJnWDXDZ)
 * [Playlist 8](https://www.youtube.com/watch?v=ef0ts1cVWYc&list=PLU_sdQYzUj2nKXYskiYlKQIKknqu4H5ti)
 * [Playlist 9](https://www.youtube.com/watch?v=U6-X_QOwPcs&list=PLU_sdQYzUj2keVENTP0a5rdykRSgg9Wp-&pp=iAQB)
+* [Playlist 10](https://www.youtube.com/playlist?list=PLWKjhJtqVAblv09G3sFgRMSeR0jnKQmJ9)
 
 ### Videos:
 * [Video 0](https://youtu.be/qZJxwwhx29A)
@@ -70,6 +71,7 @@
 * [Video 33](https://www.youtube.com/watch?v=7GDhei2slqs)
 * [Video 34](https://youtu.be/gfq_u6Gim50)
 * [Video 35](https://youtu.be/no_IgK4rgNA)
+* [Video 36](https://www.youtube.com/watch?v=QhybHEs87mk)
 
 ***
 

@@ -2,7 +2,7 @@
 
 * What do you do for living AKA what is your job?
 
-* Did you plan to buy a flat from the government or not yet via it's public channels for long term stay?
+* Did you plan to [buy a flat from the government](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) or not yet via it's public channels for long term stay?
   - If he is an orphan, you can direct him to the proper public channel to start the buying procedures.
   - Flat model: [3 rooms, 1 living, 1 kitchen, 1 bathroom, 1 balcony].   
   - Plan for flat utilities as:

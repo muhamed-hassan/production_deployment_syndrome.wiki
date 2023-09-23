@@ -46,6 +46,8 @@ Just follow the instructions of the store. No need to memorize anything.
     - [Gas water heater](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Gas-water-heater)
     - [Towels](https://en.wikipedia.org/wiki/Towel) 
 
+[`Cleaning tools`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Cleaning-tools)
+
 ***
 
 You can buy [carpets](https://en.wikipedia.org/wiki/Carpet), [fans](https://en.wikipedia.org/wiki/Fan_(machine)) and [air conditioners](https://en.wikipedia.org/wiki/Air_conditioning) based on your need according to your imaginary image about your future home.

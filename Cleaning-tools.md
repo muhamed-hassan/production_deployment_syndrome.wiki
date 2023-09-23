@@ -21,7 +21,7 @@
 
 ***
 
-## Automated Version:
+## Automated Version using [`electric washer`](https://en.wikipedia.org/wiki/Dishwasher):
 
 ![81Jy-Y0WxIL _AC_SL1500_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/c7daaa42-7da1-481a-aa19-640680e733f1)
 

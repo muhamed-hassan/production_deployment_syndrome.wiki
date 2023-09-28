@@ -48,7 +48,7 @@ Just follow the instructions of the store. No need to memorize anything.
 
 [`Cleaning tools`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Cleaning-tools)
 
-**balcony**
+[**balcony**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/equipping-balcony)
 
 ***
 

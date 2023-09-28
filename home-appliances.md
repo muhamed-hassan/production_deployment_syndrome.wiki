@@ -33,8 +33,7 @@ Just follow the instructions of the store. No need to memorize anything.
   - is empty and get equipped upon need AKA having kids 👶
 * [Living](https://en.wikipedia.org/wiki/Living_room) 
   - is equipped with:
-    - [sofa](https://en.wikipedia.org/wiki/Couch) beside [TV 📺](https://en.wikipedia.org/wiki/Television) and [Computer 🖥 ⌨ 🖱]
-(https://en.wikipedia.org/wiki/Desktop_computer) and [small printer 🖨](https://en.wikipedia.org/wiki/Printer_(computing))
+    - [sofa](https://en.wikipedia.org/wiki/Couch) beside [TV 📺](https://en.wikipedia.org/wiki/Television) and [Computer 🖥 ⌨ 🖱](https://en.wikipedia.org/wiki/Desktop_computer) and [small printer 🖨](https://en.wikipedia.org/wiki/Printer_(computing))
     - [iron table and iron](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/iron-table-and-iron)
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:

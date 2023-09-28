@@ -35,7 +35,7 @@ Just follow the instructions of the store. No need to memorize anything.
   - is equipped with:
     - [sofa](https://en.wikipedia.org/wiki/Couch) beside [TV 📺](https://en.wikipedia.org/wiki/Television) and [Computer 🖥 ⌨ 🖱]
 (https://en.wikipedia.org/wiki/Desktop_computer) and [small printer 🖨](https://en.wikipedia.org/wiki/Printer_(computing))
-    - iron table and iron
+    - [iron table and iron](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/iron-table-and-iron)
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator)

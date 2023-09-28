@@ -32,7 +32,10 @@ Just follow the instructions of the store. No need to memorize anything.
 * Room 3
   - is empty and get equipped upon need AKA having kids 👶
 * [Living](https://en.wikipedia.org/wiki/Living_room) 
-  - is equipped with [sofa](https://en.wikipedia.org/wiki/Couch) beside [TV 📺](https://en.wikipedia.org/wiki/Television) and [Computer 🖥 ⌨ 🖱](https://en.wikipedia.org/wiki/Desktop_computer) and [small printer 🖨](https://en.wikipedia.org/wiki/Printer_(computing))
+  - is equipped with:
+    - [sofa](https://en.wikipedia.org/wiki/Couch) beside [TV 📺](https://en.wikipedia.org/wiki/Television) and [Computer 🖥 ⌨ 🖱]
+(https://en.wikipedia.org/wiki/Desktop_computer) and [small printer 🖨](https://en.wikipedia.org/wiki/Printer_(computing))
+    - iron table and iron
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator)

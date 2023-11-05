@@ -20,7 +20,9 @@ They do not build a well designed stable trusted verified `production environmen
 
 **`Corporations`** without verified projects yet from the [information technology ministries](https://github.com/muhamed-hassan/safe_planet/wiki/Information-Technology-Ministry) [globally](https://en.wikipedia.org/wiki/Earth) to reach a stable deterministic destination. Just hope the best and fight legally. Its a matter of time before judgment day. They're called the interface of fake money AKA [money-laundry](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#money-laundering).
 
-There is no capacity planning per department. Because there is an **over-capacity per each** and no-respect regarding meetings attendance where you can conclude that a lot of fake employees are out of service !!!.
+There is no capacity planning per department. Because there is an **over-capacity per each** and no-respect regarding meetings attendance where you can conclude that a lot of fake employees are out of service !!!. Just check [this example](https://github.com/muhamed-hassan/safe_planet/wiki/Human-Resources-Planning-to-the-(Software-Development-Unit)) which is by logic makes you conclude that planning and knowledge comes in advance not vice versa ????. Beside that check this [clean corporations samples](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) to conclude the gaps.
+
+**`FYI/FYA:`** They do fake job fairs to bring the job market fucken down and do intentional unemployment which affects the currency's stability per country that has direct negative effect connected to the local economy as well.
 
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/1899ad97-2417-4916-8343-5ae6caa4c541)
 

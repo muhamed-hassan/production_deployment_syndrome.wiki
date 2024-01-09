@@ -35,6 +35,7 @@ Just follow the instructions of the store. No need to memorize anything.
   - is equipped with:
     - [sofa](https://en.wikipedia.org/wiki/Couch) beside [TV 📺](https://en.wikipedia.org/wiki/Television) and [Computer and small printer](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Computer-desk-sample)
     - [iron table and iron](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/iron-table-and-iron)
+    - [shoe cabinet](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/shoe-cabinet)
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator)

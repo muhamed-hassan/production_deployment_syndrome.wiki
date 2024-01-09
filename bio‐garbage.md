@@ -5,3 +5,5 @@
 ![istockphoto-1208241405-2048x2048](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/c3f62c60-7464-459f-8c69-6086c2e61a78)
 
 ![istockphoto-1057790090-2048x2048](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/073788aa-ebef-4df3-8d7e-cab2977b01cc)
+
+![istockphoto-890830300-2048x2048](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/7a7c7abc-6bec-4604-8906-aca46d3e3573)

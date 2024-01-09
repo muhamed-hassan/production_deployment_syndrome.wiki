@@ -7,7 +7,7 @@
   - [Cheese 🧀](https://en.wikipedia.org/wiki/Cheese) (mesh)
   - [Vegetables 🍋 🍅 🍆 🥔 🥕 🌶 🥒 🥦](https://en.wikipedia.org/wiki/Vegetable) (torshi)
 
-* Raising plants into home whether you bought it yourself or did it at home based on the nasty bio-garbage of unwanted food. 
+* Raising plants into home whether you bought it yourself or did it at home based on the nasty [bio-garbage 🤢 💩 🤮](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/bio%E2%80%90garbage) of unwanted food. 
 
 ***
 

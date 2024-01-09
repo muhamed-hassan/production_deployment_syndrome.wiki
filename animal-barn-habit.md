@@ -7,6 +7,8 @@
   - [Cheese 🧀](https://en.wikipedia.org/wiki/Cheese) (mesh)
   - [Vegetables 🍋 🍅 🍆 🥔 🥕 🌶 🥒 🥦](https://en.wikipedia.org/wiki/Vegetable) (torshi)
 
+* Raising plants into home whether you bought it yourself or did it at home based on the nasty bio-garbage of unwanted food. 
+
 ***
 
 ## Samples of nasty pickled things 💩:

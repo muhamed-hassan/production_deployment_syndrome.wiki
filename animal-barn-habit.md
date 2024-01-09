@@ -9,6 +9,8 @@
 
 * Raising plants into home whether you bought it yourself or did it at home based on the nasty [bio-garbage 🤢 💩 🤮](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/bio%E2%80%90garbage) of unwanted food. 
 
+* Collecting waste of plastics and cans inside home to be used later as an alternative of custom-specialized-stuff.
+
 ***
 
 ## Samples of nasty pickled things 💩:

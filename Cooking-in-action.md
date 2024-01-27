@@ -36,3 +36,10 @@ The `next state` is using fire 🔥 through [gas-stove](https://en.wikipedia.org
 ***
 
 **`DO NOT`** 🛡 eat something your instincts rejects it, because your body will fail to [digest](https://en.wikipedia.org/wiki/Digestion) them properly due to unnecessary BAD-[CHEMICAL-REACTION](https://en.wikipedia.org/wiki/Chemical_reaction)S 💥 ☠ as bad-smell of food.
+
+***
+***
+
+### Caution 🛡:
+
+You have to wash vegetables, fruits, meats and similar things before eating or cooking using `running clean water` to avoid diseases as [typhoid](https://en.wikipedia.org/wiki/Typhoid_fever) besides quick-body-bad-smell and periodical issues in stomach as undesirable locked-in gases.

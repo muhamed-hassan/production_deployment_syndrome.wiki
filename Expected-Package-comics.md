@@ -2,7 +2,7 @@
 
 When they ask for documentation, plans, ... ?
 
-Do I look like someone with plans !!!
+[Do I look like someone with plans !!!](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)
 
 ![giphy (2)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/410d8b92-6c2b-4881-96a1-f58c757d4437)
 

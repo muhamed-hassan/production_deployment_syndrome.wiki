@@ -13,7 +13,7 @@
 ### [Baby](https://en.wikipedia.org/wiki/Infant) caring 👶 🍼 from its mother and father ONLY without any **external interference 🛡 ⛔ 🚫**:
 
 * [Custom made milk 🍼 ✅ 💯](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Custom-made-milk) NOT [breast feeding 🛡 ⛔ 🚫](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/breast-feeding)
-* [Protective wear for outputs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Protective-wear-for-outputs) of [digestive system](https://en.wikipedia.org/wiki/Human_digestive_system)
+* [Protective wear for outputs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Protective-wear-for-outputs) of [digestive system](https://en.wikipedia.org/wiki/Human_digestive_system) where this output 💩 is considered the accumulation of cleaning process to human-body-internal-organs
 * Moderate room temperature 🌡
 * Noise isolation 🔇 🔕
 * Minimum of **10 minutes** in fresh air daily in balcony for example.

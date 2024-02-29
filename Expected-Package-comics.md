@@ -12,6 +12,8 @@ When they ask for documentation, plans, ... ?
 
 ![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/37116bce-5021-47d2-835e-91b0652a242d)
 
+![FB_IMG_1497974313638](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/63bfcf36-1bca-4aed-b437-a239407ccc22)
+
 ***
 
 What we should do now **Brain 🐭** (the little mouse)? 

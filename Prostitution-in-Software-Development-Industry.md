@@ -21,6 +21,7 @@
 * [Channel 6](https://www.youtube.com/@NeetCode)
 * [Channel 7](https://www.youtube.com/@jomaoppa)
 * [Channel 8](https://www.youtube.com/@NealWuProgramming)
+* [Channel 9](https://www.youtube.com/@interviewingio)
 
 ### Playlists:
 * [Playlist 0](https://www.youtube.com/playlist?list=PLbJF4g421wqnghrrFErie3mGPTkfkBTTc)

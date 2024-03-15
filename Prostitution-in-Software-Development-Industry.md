@@ -38,6 +38,7 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 * [Playlist 9](https://www.youtube.com/watch?v=U6-X_QOwPcs&list=PLU_sdQYzUj2keVENTP0a5rdykRSgg9Wp-&pp=iAQB)
 * [Playlist 10](https://www.youtube.com/playlist?list=PLWKjhJtqVAblv09G3sFgRMSeR0jnKQmJ9)
 * [Playlist 11](https://www.youtube.com/playlist?list=PLWKjhJtqVAbm5-JxLHvTxSdp8gsTayxPi)
+* [Playlist 12](https://www.youtube.com/playlist?list=PLhzMa4IMmEUsNQBhUz_C20Y_jbUXR0jT1)
 
 ### Videos:
 * [Video 0](https://youtu.be/qZJxwwhx29A)

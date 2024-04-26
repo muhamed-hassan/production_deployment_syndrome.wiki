@@ -45,6 +45,8 @@ Later a legal [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) is ma
 
 It's **recommended** to know how to [`manage the home's money for both of you`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/money%E2%80%90management-of-married-people).
 
+If you got kids, you have to teach them how to socialize effectively starting with their relatives. Always do gatherings outside the home to maintain your life's privacy as gathering in public gardens with relatives just for small-clean-talks ✅ to let the kids know each others without showing an aggressive attitude 🚫 ❌ of uneducated tribes.
+
 Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ in the below text before deciding to build a legal family.
 
 **No fucken 🤬 stranger than the people who belongs to home 🏢 shall enter it. Just wife and husband and their kids if any. To avoid polluting it with shit 🎭 💩 🤡 😈 👽 🙀 💃 🐷 🐍 🥂 🎠 🚬 🚭.**

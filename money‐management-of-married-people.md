@@ -1,4 +1,4 @@
-Assuming that **before marriage you both are working in a [`legal job`](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)**. The below rules will be applied in money-management of your new home, no fucken stranger is allowed 🚫 ❌ to give you a penny:
+Assuming that **before marriage you BOTH are working in a [`legal job`](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)**. The below rules will be applied in money-management of your new home, no fucken stranger is allowed 🚫 ❌ to give you a penny:
 
 1. A male shall cut out his periodical mandatory expenses from the monthly salary as transportation, clothes, ... - then the remaining amount shall be given to home expenses and will be in female's possession.
 

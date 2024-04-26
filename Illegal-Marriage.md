@@ -43,6 +43,8 @@ Beside that you need to teach yourselves how to [cook 🔪 🥄 🥘 🍱 🍖 �
 
 Later a legal [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) is made to grant both parties (groom and bride) rights.
 
+It's **recommended** to know how to [`manage the home's money for both of you`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/money%E2%80%90management-of-married-people).
+
 Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ in the below text before deciding to build a legal family.
 
 **No fucken 🤬 stranger than the people who belongs to home 🏢 shall enter it. Just wife and husband and their kids if any. To avoid polluting it with shit 🎭 💩 🤡 😈 👽 🙀 💃 🐷 🐍 🥂 🎠 🚬 🚭.**

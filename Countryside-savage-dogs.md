@@ -108,6 +108,11 @@
 ![1680700387553](https://user-images.githubusercontent.com/17825804/230094019-337c75d6-e1d2-4531-9655-de8c0a020a43.jpg)
 ![image_8124c2a9-afda-4111-97d2-e4ebffdbcd2920230412_075107](https://user-images.githubusercontent.com/17825804/231376176-b4de1280-3984-402b-8f90-8539532e59a5.jpg)
 
+![gipfhy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/dfc34a19-00a3-4426-9506-d9c75677d5e9)
+![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/106aab45-cce1-4b40-b8d5-e90ee2e52b14)
+![giphy (2)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/ba39f521-bc08-4a7e-89f1-ae0ceeb66ed3)
+![giphy (3)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/c75dd076-c5a5-4c58-acf9-0496925e729e)
+
 ***
 
 # Sexual diseases ([Gonorrhea](https://en.wikipedia.org/wiki/Gonorrhea), [Scabies](https://en.wikipedia.org/wiki/Scabies), [Syphilis](https://en.wikipedia.org/wiki/Syphilis), [AIDS](https://en.wikipedia.org/wiki/HIV/AIDS) ... etc)

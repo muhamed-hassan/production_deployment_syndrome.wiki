@@ -50,3 +50,7 @@ Examples of those patients can be found in colleges where some topics of mathema
 
 * Commerce and a subject from it as faculty of economy 🤭 🤥
 * Engineering and alikes as computer science, science, ...
+
+![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/bda2670c-1c6d-40f7-b315-48f4580bf312)
+![giphy (2)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/8b624266-6c9a-456d-86fd-ab67e6d997d1)
+![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/1e22cd2b-0c75-444c-af99-50464aa164ad)

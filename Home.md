@@ -39,3 +39,14 @@ Saying right and wrong at the same time represents a critical mental disorder wh
 Uncontacted uneducated isolated nomadic people considered terrorists without citizenship if they couldn't integrate into a country under the umbrella of a government AKA abiding by its law and order.
 
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/88e9c493-fa73-42d7-be6d-314910f6bc48)
+
+***
+
+متلازمة-المعادلات-لدكاترة-الجامعة  ||  **formulas-syndrome-of-university-professors**
+
+An illusion that infects the patient who can not simply explain the educational contents 🤣. Sometimes it claims that they're a fucken-misery-formulas and no one from the government is interested in its huge fucken formulas that will do a lot lot lot of non-sense bullshit to the fucken society 🤑 😒.
+
+Examples of those patients can be found in colleges where some topics of mathematics are taught as:
+
+* Commerce and a subject from it as faculty of economy 🤭 🤥
+* Engineering and alikes as computer science, science, ...

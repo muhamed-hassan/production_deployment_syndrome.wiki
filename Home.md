@@ -57,6 +57,10 @@ Examples of those patients can be found in colleges where some topics of mathema
 
 ***
 
-متلازمة-فرح-العيال-الصغيرة-لمرحلة-ما-بعد-القاصر
-🤪 🥳 😲 😱 🤡 
-crazy-happy-kids-syndrome-of-adult-people
+### متلازمة-فرح-العيال-الصغيرة-لمرحلة-ما-بعد-القاصر 🤪 🥳 😲 😱 🤡 crazy-happy-kids-syndrome-of-adult-people
+
+![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/15bf79fb-7418-4199-973e-92e2fcce93bb)
+![giphy (2)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/c5551166-18df-462d-a90f-f541b4e3a1b4)
+![giphy (3)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/2f393714-f4fc-4f42-aa56-4bcf1aaea2e2)
+![giphy (4)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/54e0364d-3e8f-4a2a-860f-3a841762eb18)
+![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/37be547e-26c7-4339-942f-e6b3493c2cdd)

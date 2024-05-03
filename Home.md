@@ -58,5 +58,5 @@ Examples of those patients can be found in colleges where some topics of mathema
 ***
 
 متلازمة-فرح-العيال-الصغيرة-لمرحلة-بعد-القاصر
-
+🤪 🥳 😲 😱 🤡 
 crazy-happy-kids-syndrome-of-adult-people

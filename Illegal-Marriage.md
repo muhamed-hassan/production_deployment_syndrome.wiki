@@ -35,6 +35,8 @@ After getting the **APPROVAL** ✅ of the bride's counselor, then you have to br
 
 Bride's counselor shall buy a [**`marriage document`**](https://en.wikipedia.org/wiki/Marriage_certificate) from governmental authorities to fill it to continue the marriage procedures to legalize it.
 
+Male age **`SHOULD BE`** equal or greater than female's age by 5 years at the most. To avoid kids and weaklings marriage.
+
 Think in the future as [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ about [parenting](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Parenting) as well. So you can **educate yourself** well later according to a proper self-plan 📄 🖊 to prevent producing more [criminals with countryside savage attitude](https://en.wikipedia.org/wiki/Immature_personality_disorder) [🤡 🙀](https://en.wikipedia.org/wiki/Joker_(character)) to the [society](https://en.wikipedia.org/wiki/Earth).
 
 Also reading a bit in [**human rights**](https://en.wikipedia.org/wiki/Human_rights) to educate yourself well about your self-rights and its boundaries and avoiding crossing it subconsciously.

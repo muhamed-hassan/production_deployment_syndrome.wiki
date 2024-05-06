@@ -67,6 +67,6 @@ Examples of those patients can be found in colleges where some topics of mathema
 
 ***
 
-### `load-voice-syndrome`: 
+### `loud-voice-syndrome`: 
 
 It occurs to patients (uneducated tribes) who are porn in countryside uncivilized villages which can be called people from prostitution-families as well.

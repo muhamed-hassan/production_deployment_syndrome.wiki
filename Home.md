@@ -42,7 +42,7 @@ Uncontacted uneducated isolated nomadic people considered terrorists without cit
 
 ***
 
-متلازمة-المعادلات-لدكاترة-الجامعة  ||  **formulas-syndrome-of-university-professors**
+### متلازمة-المعادلات-لدكاترة-الجامعة  ||  **formulas-syndrome-of-university-professors**
 
 An illusion that infects the patient who can not simply explain the educational contents 🤣. Sometimes it claims that they're a fucken-misery-formulas and no one from the government is interested in its huge fucken formulas that will do a lot lot lot of non-sense bullshit to the fucken society 🤑 😒.
 

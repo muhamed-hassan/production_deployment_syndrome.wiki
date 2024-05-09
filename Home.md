@@ -75,3 +75,8 @@ You can identify rabbles with this syndrome.
 
 ![giphy (2)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/cd8000cb-3af9-4474-9d4e-13f08f5a060a) ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/30f566b5-428f-465f-91ff-f95a8d91e591) ![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/09adf702-1ddf-4978-8d16-a71c603b236a)
 
+***
+
+**`Scientist term`** is a definition of an uneducated-sorcerer-whore.
+
+In reality, it is called an [employee](https://simple.wikipedia.org/wiki/Employee) with a [PHD degree](https://en.wikipedia.org/wiki/Doctor_of_Philosophy) whether it works for a local [R&D](https://en.wikipedia.org/wiki/Research_and_development) centers OR for a [UN](https://en.wikipedia.org/wiki/United_Nations) [R&D](https://en.wikipedia.org/wiki/Research_and_development) centers. This employee is re-use the science which is specialized in it, NOT doing inventions 🤪 🤡 as savage-barbarians do.

@@ -5,9 +5,7 @@
 
 # lesbians 🏳️‍🌈 👩‍❤️‍👩 ⚧ 💩
 
-![224651986-e94f4bc9-aefc-4008-81ba-d20e5b3cb1a4](https://user-images.githubusercontent.com/17825804/231088605-45f47fb9-3e49-4e12-a46b-d288c8bb7b39.jpg)
-
-![wonder-woman-makeup-halloween-costume-cosplay-scaled](https://user-images.githubusercontent.com/17825804/221348346-1b223bad-7dc5-4459-9e93-d54f72b28662.jpg)
+![harley_quinn_by_dandonfuga_deq5n3o](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/f6162f29-425b-4fb0-82c8-c5117bdefb81)
 
 ![D145_30_683_1200](https://user-images.githubusercontent.com/17825804/221348354-43626ab9-9ddc-4479-ae28-5dc516c3dc31.jpg)
 

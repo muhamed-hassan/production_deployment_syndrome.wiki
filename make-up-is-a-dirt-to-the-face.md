@@ -22,7 +22,7 @@
 
 # gays 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧ 💩
 
-![224651995-857f183b-6c0f-496c-ad88-67d76d148f1a](https://user-images.githubusercontent.com/17825804/231088722-1c44cd26-f1fb-42b5-8401-c68bce24d12c.jpg)
+![joker_by_jakubjagoda_deirlqr](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/ef1b8e91-1bc4-45da-9e53-defad69c8a4c)
 
 ![gq-mens-beauty-november-2019-16x9-lede](https://user-images.githubusercontent.com/17825804/221348379-bb432c1d-f1bf-4b84-a8cd-90514ce1215e.png)
 

@@ -7,6 +7,8 @@
 
 ![harley_quinn_by_dandonfuga_deq5n3o](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/f6162f29-425b-4fb0-82c8-c5117bdefb81)
 
+![harley_quinn__1_25th](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/fc42f88e-0ae2-46f0-a48a-195bde2ad683)
+
 ![D145_30_683_1200](https://user-images.githubusercontent.com/17825804/221348354-43626ab9-9ddc-4479-ae28-5dc516c3dc31.jpg)
 
 ![nose%20makeup](https://user-images.githubusercontent.com/17825804/221348360-fd93fed4-3b76-426d-90b0-1c7ecd2e1123.png)

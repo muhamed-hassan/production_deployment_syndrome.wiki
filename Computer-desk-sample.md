@@ -1,5 +1,7 @@
 ### [Computer 🖥 ⌨ 🖱](https://en.wikipedia.org/wiki/Desktop_computer) and [small printer 🖨](https://en.wikipedia.org/wiki/Printer_(computing))
 
+**`Recommended specifications`** for [home-computers](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Specifications-of-computer-that-will-be-used-for-demonstration-purposes).
+
 ***
 
 ![91i8-7Thm9L _AC_SL1500_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/cdbf8be7-d0f8-464f-9728-bcd5f23b0469)

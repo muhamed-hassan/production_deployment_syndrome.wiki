@@ -67,7 +67,7 @@ Examples of those patients can be found in colleges where some topics of mathema
 
 ***
 
-### `loud-voice-syndrome` || `متلازمة-هوس-السيطرة-الوهمية-بالأخرين` || `fake-control-syndrome-of-others`: 
+### `loud-voice-syndrome` || `متلازمة-هوس-السيطرة-الوهمية-بالأخرين` || `fake-control-obsession-syndrome-of-others`: 
 
 It occurs to patients (uneducated-tribes) who are porn in countryside-uncivilized-villages which can be called people from prostitution-families as well.
 

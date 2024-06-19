@@ -67,11 +67,11 @@ Examples of those patients can be found in colleges where some topics of mathema
 
 ***
 
-### `loud-voice-syndrome`: 
+### `loud-voice-syndrome` || `متلازمة-هوس-السيطرة-الوهمية-بالأخرين` || `fake-control-syndrome-of-others`: 
 
 It occurs to patients (uneducated-tribes) who are porn in countryside-uncivilized-villages which can be called people from prostitution-families as well.
 
-You can identify rabbles with this syndrome.
+You can identify rabbles with this syndrome. Sometimes they claim the can control the minds of others as slaves (their countryside inhuman culture) while they're a mere mother fuckers who can not do their shit properly. So watch out when [handling them](https://github.com/muhamed-hassan/self-care/wiki/Life-Advice#warning--).
 
 ![giphy (2)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/cd8000cb-3af9-4474-9d4e-13f08f5a060a) ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/30f566b5-428f-465f-91ff-f95a8d91e591) ![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/09adf702-1ddf-4978-8d16-a71c603b236a)
 

@@ -80,6 +80,7 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 * [Video 35](https://youtu.be/no_IgK4rgNA)
 * [Video 36](https://www.youtube.com/watch?v=QhybHEs87mk)
 * [Video 37](https://youtu.be/yG0RhKFTonw)
+* [Video 38](https://www.youtube.com/watch?v=oBt53YbR9Kk)
 
 ***
 

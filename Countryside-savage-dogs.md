@@ -69,6 +69,8 @@
 
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/df327baa-e817-4da4-adf2-58d5b4d83734)
 
+![333875972-11b6f3f5-8ca9-46ca-9416-2155b585f6e2](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/cc4b12a2-5fc7-4d0e-bf54-fa0c3beff233)
+
 ![1684334416649](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/7ad46faa-b69a-4821-9f04-a02c284e6d93)
 ![220840455-292bd5a6-6472-4aad-8e16-2fa7590e6c86](https://user-images.githubusercontent.com/17825804/224652014-129e903c-6d98-45cd-9c9e-e1faefeb50c2.png)
 ![220840462-47c1d5f3-7633-410a-8d8e-8097ad310ba9](https://user-images.githubusercontent.com/17825804/224652016-269eb3c3-f791-40fa-9d0b-72ef1572ddb9.png)

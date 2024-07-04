@@ -18,7 +18,7 @@
   - [How the fuck this old-pitch had gathered this large number of sheeps to corrupt the public roads and other landmarks](https://youtu.be/rEVvC0v2ewE)
 * [Due to their ignorance, they refer to a part of the governing system wrongly](https://youtu.be/wf-9CmIouM4)
   - [WTF, seeking civilization while it exists via a governing system 🤣](https://youtu.be/omX2HhjUUYs)
-  - [drunk talks at night clubs 🛡 ✋ -> A.C.A.B 🎉](https://www.youtube.com/watch?v=nVG4TGHLzGo)
+  - [Talks at night clubs 🛡 ✋ -> A.C.A.B 🎉](https://www.youtube.com/watch?v=nVG4TGHLzGo)
 * [Intervention in internal affairs of other countries while they're unemployed and playing a lot as kids 🙄](https://youtu.be/k1ULYylnVvg)
 * [Thieves who stole a country's land](https://www.youtube.com/watch?v=VBIQHiyZmt4)
 * [Result of private-education in action ???](https://youtu.be/XmpaSADK1mY)

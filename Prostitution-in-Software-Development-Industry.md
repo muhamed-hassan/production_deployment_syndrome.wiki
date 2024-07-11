@@ -26,6 +26,7 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 * [Channel 9](https://www.youtube.com/@interviewingio)
 * [Channel 10](https://www.youtube.com/@HackSussex)
 * [Channel 11](https://www.youtube.com/@ByteByByte)
+* [Channel 12](https://www.youtube.com/@ZeroOneCS)
 
 ### Playlists:
 * [Playlist 0](https://www.youtube.com/playlist?list=PLbJF4g421wqnghrrFErie3mGPTkfkBTTc)

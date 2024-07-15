@@ -8,6 +8,10 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 ***
 
+**`Optimal balanced meal consists of:`** (rice, OR bread, OR pasta) + (vegetables OR processed dried plants as lentil) + (meats if any)
+
+***
+
 First of all you need to know the raw materials you're about to combine ➕ to make an eatable meal 🍽 💯 ✅.
 
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) 🍋 🍅 🍆 🥔 🥕 🌶

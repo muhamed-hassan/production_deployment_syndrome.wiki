@@ -84,6 +84,7 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 * [Video 36](https://www.youtube.com/watch?v=QhybHEs87mk)
 * [Video 37](https://youtu.be/yG0RhKFTonw)
 * [Video 38](https://www.youtube.com/watch?v=oBt53YbR9Kk)
+* [Video 39](https://www.youtube.com/watch?v=hzmBanKCpF8)
 
 ***
 

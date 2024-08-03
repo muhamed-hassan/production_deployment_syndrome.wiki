@@ -1,1 +1,0 @@
-1. [Marriage](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage)

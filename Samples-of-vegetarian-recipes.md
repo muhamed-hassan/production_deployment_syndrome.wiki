@@ -118,3 +118,26 @@
 * Can be eaten with bread
 
 ![McK-YellowSplitLentils-375g-FOP](https://github.com/user-attachments/assets/36ce6ca9-3dec-498c-b6f4-8e758048a604)
+
+***
+***
+
+# Recipe 7 - [Ingredients (quantity is based on your preference)]:
+
+* [Brown lentil](https://en.wikipedia.org/wiki/Lentil): **`it takes around 1 hour on fire`**
+  - washed brown lentil
+  - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
+  - tomato sauce
+  - [ghee](https://en.wikipedia.org/wiki/Ghee)
+  - [salt](https://en.wikipedia.org/wiki/Salt)
+  - water
+
+* Finalization:
+  - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
+  - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
+
+* Can be eaten with bread
+
+![223215-Brown-Lentils-HC__16164](https://github.com/user-attachments/assets/fc22d746-8fd8-4741-8d09-25c1351e612e)
+

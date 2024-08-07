@@ -15,6 +15,7 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 First of all you need to know the raw materials you're about to combine ➕ to make an eatable meal 🍽 💯 ✅.
 
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) 🍋 🍅 🍆 🥔 🥕 🌶
+  - [Samples of vegetarian recipes](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Samples-of-vegetarian-recipes)
 * [Meats 🍖 🍗 🥩](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆)
   - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [processed meats](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Uneatable-meats)
 * [Spices](https://en.wikipedia.org/wiki/Spice)

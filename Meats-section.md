@@ -2,6 +2,8 @@ Good taste came from well cleaning beside using fresh vegetables and [salt](http
 
 Minimum cooking time on fire is **2 hours** with observation to disjoint the meat tissues well on low heat.
 
+[**`Example`** on cooking any kind of the below meats.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-meat's-recipe)
+
 ***
 *** 
 

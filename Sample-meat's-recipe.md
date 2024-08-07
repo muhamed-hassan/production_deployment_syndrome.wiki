@@ -13,6 +13,8 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - a little bit of water till it fills the half of the tray
 
+* Mix the ingredients well
+
 * Leave it for **2 hours at minimum** with observation on each hour
 
 * Finalization:
@@ -23,3 +25,11 @@
 ### FYI/FYA: 
 
 Low heat in the oven can be translated as indirect source of heat because you're not putting the tray directly on the fire. So medium-heat is enough as 250 celsius-degree (482 fahrenheit-degrees).
+
+***
+***
+
+![61vROa5f3UL _AC_SL1500_](https://github.com/user-attachments/assets/d7746cfc-794e-436e-9a40-b4dde249a708)
+
+![81YUOXsS-uL _AC_SL1500_](https://github.com/user-attachments/assets/5eb539ae-5064-4bc2-841e-d8e7c5af26a5)
+

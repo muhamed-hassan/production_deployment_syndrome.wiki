@@ -1,0 +1,1 @@
+# What is [rice](https://en.wikipedia.org/wiki/Rice)?

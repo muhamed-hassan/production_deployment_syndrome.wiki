@@ -4,8 +4,8 @@
 
 * Ingredients (quantity is based on your preference):
   - pieces of meats 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on top of the tray after mixing them well with the ingredients 
-  - slices of [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
-  - slices of [onions](https://en.wikipedia.org/wiki/Onion)
+  - slices of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
+  - slices of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - slices of [tomatoes](https://en.wikipedia.org/wiki/Tomato) 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee) in a liquid state
@@ -47,8 +47,8 @@ Low heat in the oven can be translated as indirect source of heat because you're
 
 * Ingredients (quantity is based on your preference):
   - ground-meat
-  - cubes of [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
-  - cubes of [onions](https://en.wikipedia.org/wiki/Onion)
+  - cubes of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
+  - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - cubes of [tomatoes](https://en.wikipedia.org/wiki/Tomato) 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)

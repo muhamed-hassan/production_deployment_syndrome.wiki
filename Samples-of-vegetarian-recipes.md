@@ -8,6 +8,7 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+  - water
 
 * Can be eaten with rice
 
@@ -26,6 +27,7 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+  - water
 
 * Finalization:
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
@@ -50,6 +52,7 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+  - water
 
 * Can be eaten with rice
 
@@ -70,6 +73,7 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+  - water
 
 * Can be eaten with rice
 
@@ -88,7 +92,29 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+  - water
 
 * Can be eaten with rice
 
 ![cono-health-seeds-alubia-bean-alce-nero-200803-phk2051](https://github.com/user-attachments/assets/19eddadb-14cc-48ef-bf0f-a890af62adf3)
+
+***
+***
+
+# Recipe 6 - [Ingredients (quantity is based on your preference)]:
+
+* [Yellow lentil](https://en.wikipedia.org/wiki/Lentil): **`it takes around 1 hour on fire`**
+  - washed yellow lentil
+  - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
+  - [ghee](https://en.wikipedia.org/wiki/Ghee)
+  - [salt](https://en.wikipedia.org/wiki/Salt)
+  - water
+
+* Finalization:
+  - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
+  - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
+
+* Can be eaten with bread
+
+![McK-YellowSplitLentils-375g-FOP](https://github.com/user-attachments/assets/36ce6ca9-3dec-498c-b6f4-8e758048a604)

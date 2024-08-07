@@ -1,6 +1,6 @@
 # Recipe 1 - [Ingredients (quantity is based on your preference)]:
 
-* [Zucchini](https://en.wikipedia.org/wiki/Zucchini): **it takes around 1 hour on fire**
+* [Zucchini](https://en.wikipedia.org/wiki/Zucchini): **`it takes around 1 hour on fire`**
   - slices of zucchini
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
@@ -18,7 +18,7 @@
 
 # Recipe 2 - [Ingredients (quantity is based on your preference)]:
 
-* [Okra](https://en.wikipedia.org/wiki/Okra): **it takes around 1 hour on fire**
+* [Okra](https://en.wikipedia.org/wiki/Okra): **`it takes around 1 hour on fire`**
   - slices of okra
   - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
@@ -35,3 +35,24 @@
 ![fried-okra-32](https://github.com/user-attachments/assets/f2eb1eb6-d13b-4b7a-809d-30d8ae690e57)
 
 ![teeba okra_1597057952](https://github.com/user-attachments/assets/9f95ebd8-51b6-47a2-a18e-01eb4caefa23)
+
+***
+***
+
+# Recipe 3 - [Ingredients (quantity is based on your preference)]:
+
+* [Peas](https://en.wikipedia.org/wiki/Pea) + [Carrot](https://en.wikipedia.org/wiki/Carrot): **`it takes around 1 hour on fire`**
+  - peeled peas
+  - peeled cubes of carrots
+  - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
+  - tomato sauce
+  - [ghee](https://en.wikipedia.org/wiki/Ghee)
+  - [salt](https://en.wikipedia.org/wiki/Salt)
+  - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+
+* Can be eaten with rice
+
+![download](https://github.com/user-attachments/assets/aa3d0393-15a2-4fbb-a164-925db528188c)
+
+![20230905SEA-HowtocutCarrots-AmandaSuarez-13-daceee52f21f4647ac2c018b07d11491](https://github.com/user-attachments/assets/d1ffaadc-5d66-4d94-a27c-4c9ac8ecb654)

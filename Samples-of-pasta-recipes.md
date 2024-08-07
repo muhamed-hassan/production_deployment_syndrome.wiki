@@ -39,3 +39,7 @@
 
 ![GustoraPenneRigatePasta500g 1](https://github.com/user-attachments/assets/4e45f4c8-f631-4727-9a2a-21e8deb54ca0)
 
+***
+
+![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/d6e94b12-56a1-446c-963d-2dba7aa4239f)
+

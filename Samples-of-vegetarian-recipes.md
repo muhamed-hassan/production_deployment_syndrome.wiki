@@ -56,3 +56,21 @@
 ![download](https://github.com/user-attachments/assets/aa3d0393-15a2-4fbb-a164-925db528188c)
 
 ![20230905SEA-HowtocutCarrots-AmandaSuarez-13-daceee52f21f4647ac2c018b07d11491](https://github.com/user-attachments/assets/d1ffaadc-5d66-4d94-a27c-4c9ac8ecb654)
+
+***
+***
+
+# Recipe 4 - [Ingredients (quantity is based on your preference)]:
+
+* [Green beans](https://en.wikipedia.org/wiki/Green_bean): **`it takes around 1 hour on fire`**
+  - slices of green beans
+  - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
+  - tomato sauce
+  - [ghee](https://en.wikipedia.org/wiki/Ghee)
+  - [salt](https://en.wikipedia.org/wiki/Salt)
+  - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+
+* Can be eaten with rice
+
+![green-beans-isolated-on-white-260nw-1891962994](https://github.com/user-attachments/assets/85a2d2a8-5c20-4e31-9770-e710957ab9bd)

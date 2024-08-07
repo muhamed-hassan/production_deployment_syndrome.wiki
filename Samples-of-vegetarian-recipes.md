@@ -27,6 +27,9 @@
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
+* Finalization:
+  - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
+
 * Can be eaten with rice or bread
 
 ![fried-okra-32](https://github.com/user-attachments/assets/f2eb1eb6-d13b-4b7a-809d-30d8ae690e57)

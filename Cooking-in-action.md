@@ -8,7 +8,7 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 ***
 
-**`Optimal balanced meal consists of:`** (rice, OR bread, OR pasta) + (vegetables OR processed dried plants as lentil) + (meats if any)
+**`Optimal balanced meal consists of:`** (rice, OR bread, OR [pasta](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Samples-of-pasta-recipes)) + (vegetables OR processed dried plants as lentil) + (meats if any)
 
 ***
 

@@ -11,7 +11,7 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee) in a liquid state
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
-  - a little bit of water till it fills the half of the tray
+  - fill the tray with water
 
 * Mix the ingredients well
 

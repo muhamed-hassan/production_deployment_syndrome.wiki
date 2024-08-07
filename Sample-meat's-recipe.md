@@ -3,12 +3,12 @@
 * Heat 🔥 the oven for **10 mins** before putting the tray
 
 * Ingredients (quantity is based on your preference):
-  - pieces of meats 🍖 🍗 🥩 🐄 🐑 🐓 🦆
-  - [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
-  - [onions](https://en.wikipedia.org/wiki/Onion)
-  - [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - [tomatoes](https://en.wikipedia.org/wiki/Tomato) 🍅
-  - [ghee](https://en.wikipedia.org/wiki/Ghee)
+  - pieces of meats 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on top of the tray after mixing them well with the ingredients 
+  - slices of [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
+  - slices of [onions](https://en.wikipedia.org/wiki/Onion)
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
+  - slices of [tomatoes](https://en.wikipedia.org/wiki/Tomato) 🍅
+  - [ghee](https://en.wikipedia.org/wiki/Ghee) in a liquid state
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - a little bit of water till it fills the half of the tray
@@ -47,10 +47,10 @@ Low heat in the oven can be translated as indirect source of heat because you're
 
 * Ingredients (quantity is based on your preference):
   - ground-meat
-  - [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
-  - [onions](https://en.wikipedia.org/wiki/Onion)
-  - [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - [tomatoes](https://en.wikipedia.org/wiki/Tomato) 🍅
+  - cubes of [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
+  - cubes of [onions](https://en.wikipedia.org/wiki/Onion)
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
+  - cubes of [tomatoes](https://en.wikipedia.org/wiki/Tomato) 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)

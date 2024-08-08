@@ -50,3 +50,7 @@ The `next state` is using fire 🔥 through [gas-stove](https://en.wikipedia.org
 You have to wash vegetables, fruits, meats and similar things **before eating or cooking** using `running clean water` to avoid diseases as [typhoid](https://en.wikipedia.org/wiki/Typhoid_fever) or [ascaris](https://en.wikipedia.org/wiki/Ascaris_lumbricoides) besides quick-body-bad-smell and periodical issues in stomach as undesirable [locked-in gases](https://en.wikipedia.org/wiki/Flatulence) 💨 🤢 🤮, because these raw vegetables and fruits will be rotten if you washed them then saved them for long time whether in fridge or in kitchen without using them directly in cooking. Despite that meats shall be cleaned first then prepared in eatable pieces then they shall be stored in freezer using small plastic bags.
 
 [Don't follow the rumors of countryside savage dogs regarding farting 💨 in public.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Rumors-about-farting-in-public)
+
+**`Each person`** should has it's own [plate 🍽](https://en.wikipedia.org/wiki/Plate_(dishware)) to eat from it, to avoid being a [countryside savage dog](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
+
+You should have the eating-tools during having your meal, like spoon, fork, and knife. Wash your hands well before and after having your meal to avoid being a countryside savage dog using running clean water and soap.

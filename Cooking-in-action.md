@@ -54,3 +54,8 @@ You have to wash vegetables, fruits, meats and similar things **before eating or
 **`Each person`** should has it's own [plate 🍽](https://en.wikipedia.org/wiki/Plate_(dishware)) to eat from it, to avoid being a [countryside savage dog](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 You should have the eating-tools during having your meal, like spoon, fork, and knife. Wash your hands well before and after having your meal to avoid being a countryside savage dog using running clean water and soap.
+
+***
+***
+
+[Suggested list of eatable fruits](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Suggested-fruites) during breakfast or dinner.

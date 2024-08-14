@@ -24,6 +24,7 @@ First of all you need to know the raw materials you're about to combine ➕ to m
 * Alkaline substances
   - [Cooking Oil](https://en.wikipedia.org/wiki/Cooking_oil)
     - [various methods in using oil during frying](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Various-methods-in-using-oil-during-frying)
+    - [Corn shall not be eaten as a raw food, it's made for making oil](https://en.wikipedia.org/wiki/Maize)
   - [Ghee](https://en.wikipedia.org/wiki/Ghee)
 * [Lentil](https://en.wikipedia.org/wiki/Lentil) and [beans](https://en.wikipedia.org/wiki/Navy_bean)
 

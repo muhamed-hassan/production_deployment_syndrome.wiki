@@ -84,7 +84,7 @@
 
 # Recipe 5 - [Ingredients (quantity is based on your preference)]:
 
-* [White beans](https://en.wikipedia.org/wiki/Navy_bean), also works with [red beans](https://en.wikipedia.org/wiki/Kidney_bean): **`it takes around 1 hour on fire`**
+* [White beans](https://en.wikipedia.org/wiki/Navy_bean), also works with [red beans](https://en.wikipedia.org/wiki/Kidney_bean): **`it takes around 2 hours on fire`**
   - washed white beans
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **

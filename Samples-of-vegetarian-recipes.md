@@ -98,6 +98,8 @@
 
 ![cono-health-seeds-alubia-bean-alce-nero-200803-phk2051](https://github.com/user-attachments/assets/19eddadb-14cc-48ef-bf0f-a890af62adf3)
 
+![phaseolus-vulgaris-kidney-beans](https://github.com/user-attachments/assets/6aeb98fc-27d1-46c8-8f09-994ab451f285)
+
 ***
 ***
 

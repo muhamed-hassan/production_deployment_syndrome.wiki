@@ -46,6 +46,8 @@ The `next state` is using fire 🔥 through [gas-stove](https://en.wikipedia.org
 
 **`DO NOT`** 🛡 eat something your instincts rejects it, because your body will fail to [digest](https://en.wikipedia.org/wiki/Digestion) them properly due to unnecessary BAD-[CHEMICAL-REACTION](https://en.wikipedia.org/wiki/Chemical_reaction)S 💥 ☠ as bad-smell of food.
 
+**`FYI / FYA:`** you have to wait around **1 hour**, when you turn-off the fire 🔥, so you can be able to eat your meal properly in an acceptable 🍽 💯 ✅ temperature.
+
 ***
 ***
 

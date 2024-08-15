@@ -34,4 +34,9 @@
 
 ![Spinach](https://github.com/user-attachments/assets/a6f3836c-f4eb-4dfc-bcb8-7538799cf6e1)
 
+![persimmon-fruit-on-old-wooden-background-top-view-royalty-free-image-1651607677](https://github.com/user-attachments/assets/15f15b6d-14b4-40c4-98e8-75a420c03a75)
+
+![81TOcf5o51L _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/a055fd13-4a0a-4f17-b198-dacc42dae404)
+
+![Butternut-squash](https://github.com/user-attachments/assets/afe5a0dc-d09b-41f5-a9d7-5064d92abad9)
 

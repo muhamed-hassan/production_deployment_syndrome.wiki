@@ -40,3 +40,4 @@
 
 ![Butternut-squash](https://github.com/user-attachments/assets/afe5a0dc-d09b-41f5-a9d7-5064d92abad9)
 
+![sweet-potato](https://github.com/user-attachments/assets/8f17d298-e8ca-4ede-b167-bd097ad31a84)

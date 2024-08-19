@@ -66,6 +66,9 @@ Minimum cooking time on fire is **2 hours** with observation to disjoint the mea
 ***
 ***
 
+# Knives:
+![il_1140xN 3514682655_1zuz](https://github.com/user-attachments/assets/492f95ba-ec4e-43a9-b942-58335ca1d1a5)
+
 # Cutting Boards:
 ![38499_can-small-cutting-boards-1631](https://user-images.githubusercontent.com/17825804/227759218-2948e0f0-e9f4-414c-a456-aa16ecf5f2c0.png)
 ![Cutting+Board+Best+Pic](https://user-images.githubusercontent.com/17825804/227759219-19b20c88-db36-468b-ac78-28d5b4153f5d.jpg)

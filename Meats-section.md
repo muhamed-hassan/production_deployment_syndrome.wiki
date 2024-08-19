@@ -7,18 +7,28 @@ Minimum cooking time on fire is **2 hours** with observation to disjoint the mea
 ***
 *** 
 
-# Beef 🐄 Meet [Whole]:
+# Beef 🐄 meat:
+
+![Cow_female_black_white](https://github.com/user-attachments/assets/7d393c45-5dfd-4336-8a23-f4f9da6449a3)
+
+## Cubes:
 ![90099088_XL1_20210902](https://user-images.githubusercontent.com/17825804/227719648-f6887c48-cdd1-4e3c-badc-286ceda909cb.png)
+
 ![Frozen-Beef-Cubes](https://user-images.githubusercontent.com/17825804/227719663-a3885b2f-c203-441b-91c5-053a84acaf51.png)
 
-# Beef 🐄 Meet [Ground]:
+## Ground:
 ![POG-Original_Front_Final-1](https://user-images.githubusercontent.com/17825804/227719666-cf80b8c6-e80d-40ae-8d7e-846ac460e185.jpg)
+
 ![ground-beef-defrost-horiz-0822-2000-e1096624c40343deb6901d31818b639f](https://user-images.githubusercontent.com/17825804/227719665-9217b06e-fefe-4659-9100-b58649e16ba3.jpg)
 
 ***
 
-# Sheep 🐑 Meet:
+# Sheep 🐑 meat:
+
+![VP0082009-1930x1336-1920x1329](https://github.com/user-attachments/assets/845f64eb-3e74-456a-aa80-fdf34617797d)
+
 ![2560px-2017-04-15_Lamb_meat_for_sale_at_Australian_supermarket](https://user-images.githubusercontent.com/17825804/227719969-1b1d75ef-ef73-4c9e-bdff-31c5b25fa322.jpg)
+
 ![36_lamb_00](https://user-images.githubusercontent.com/17825804/227719995-0ac6500b-ac9f-4ab1-8b26-366a26ece38e.jpg)
 
 ***
@@ -27,9 +37,14 @@ Minimum cooking time on fire is **2 hours** with observation to disjoint the mea
 
 **Cleaning is done via [knife](https://en.wikipedia.org/wiki/Kitchen_knife) and water ONLY and skin shall be removed as well**
 
+![chicken_249474721](https://github.com/user-attachments/assets/19ed87a0-7bf9-4736-91f6-e29fc354485a)
+
 ![whole-chicken-frozen](https://user-images.githubusercontent.com/17825804/227719668-40d4c358-4ccb-4c7f-91a3-55885fdd5683.png)
+
 ![Drugs-seized-in-frozen-chicken](https://user-images.githubusercontent.com/17825804/227719651-070e40b3-8303-4954-b0eb-9d29573ffb71.jpg)
+
 ![frozen-chicken-leg-quarters-10kg-large](https://user-images.githubusercontent.com/17825804/227758539-357dcbb9-10dd-404e-8992-584a279ec0dc.jpeg)
+
 ![AdobeStock_192756032_1_ jpegCHICKEN_1024x1024@2x](https://user-images.githubusercontent.com/17825804/227758549-3d083c62-b963-4957-b713-5eb2f0707074.png)
 
 ***
@@ -38,9 +53,14 @@ Minimum cooking time on fire is **2 hours** with observation to disjoint the mea
 
 **Cleaning is done via [knife](https://en.wikipedia.org/wiki/Kitchen_knife) and water ONLY and skin shall be removed as well**
 
+![484171235](https://github.com/user-attachments/assets/81738602-6670-4419-a4c8-a3a63243797e)
+
 ![DUCK-WH-FRZ-EA-2 5KG_530x@2x](https://user-images.githubusercontent.com/17825804/227719662-7ecc6c32-ec13-4b3b-be83-c12972d06f80.png)
+
 ![Wild_Meat_Company291_gressingham-whole_web](https://user-images.githubusercontent.com/17825804/227719645-e5887d04-eb6b-40c0-a64b-1339b53a0bc8.png)
+
 ![DuckBreast1200x800](https://user-images.githubusercontent.com/17825804/227759119-40fd1881-f805-4c8b-b42c-5a490840fde0.png)
+
 ![duck-leg-400g-free-range-frozen-536858](https://user-images.githubusercontent.com/17825804/227759122-1512f6a4-bd00-4822-97f1-32adb0ea146f.png)
 
 ***

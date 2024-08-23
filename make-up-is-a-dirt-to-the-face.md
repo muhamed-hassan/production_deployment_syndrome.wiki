@@ -1,5 +1,7 @@
 # It causes undesirable [chemical reactions](https://en.wikipedia.org/wiki/Chemical_reaction) over the [skin](https://en.wikipedia.org/wiki/Skin) besides `abnormality in the identity` as below examples which is rejected via science globally. Besides it represents low [self-esteem](https://en.wikipedia.org/wiki/Self-esteem).
 
+To know yourself well, it's not a shame to read. Check this guide about [puberty](https://en.wikipedia.org/wiki/Puberty) for both males and females unlike below UNKONWN-DANGER-TYPES that shall be evaporated.
+
 ***
 ***
 
@@ -13,7 +15,7 @@
 
 ![nose%20makeup](https://user-images.githubusercontent.com/17825804/221348360-fd93fed4-3b76-426d-90b0-1c7ecd2e1123.png)
 
-![5d023894250000ae13e3fd06](https://github.com/user-attachments/assets/997e78f5-8a3f-449a-ac83-fc67336d21d2)
+![5d023894250000ae13e3fd06](https://github.com/user-attachments/assets/8ceef852-8e3d-46b2-91cf-a1c55278df8c)
 
 ![0491454cb24f18742b75d35f26c6d2c5](https://user-images.githubusercontent.com/17825804/221348367-1ad469b2-6918-44d3-b6e1-85e7f94bec39.jpg)
 

@@ -21,11 +21,13 @@ First of all you need to know the raw materials you're about to combine ➕ to m
 * [Meats 🍖 🍗 🥩](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆)
   - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [processed meats](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Uneatable-meats)
 * [Spices](https://en.wikipedia.org/wiki/Spice)
-* [Salt](https://en.wikipedia.org/wiki/List_of_edible_salts)
+* Salt
 * [Water](https://en.wikipedia.org/wiki/Water) 💧
-* Alkaline substances
-  - [Cooking Oil](https://en.wikipedia.org/wiki/Cooking_oil)
-    - [various methods in using oil during frying](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Various-methods-in-using-oil-during-frying)
+* Cooking Oil
+  - Suggested common types
+    - [Sunflower oil](https://en.wikipedia.org/wiki/Sunflower_oil)
+    - [Corn oil](https://en.wikipedia.org/wiki/Corn_oil)
+  - [various methods in using oil during frying](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Various-methods-in-using-oil-during-frying)
     - [Corn shall not be eaten as a raw food, it's made for making oil](https://en.wikipedia.org/wiki/Maize)
   - [Ghee](https://en.wikipedia.org/wiki/Ghee)
 * [Lentil](https://en.wikipedia.org/wiki/Lentil) and [beans](https://en.wikipedia.org/wiki/Navy_bean)

@@ -10,8 +10,12 @@
 
 ***
 ***
+***
+***
 
 # Exotic parts that should not be eaten:
+
+### Those apply to both cow 🐄 and sheep 🐑:
 
 ![5d018ca703e2c58814a73d2178cd53b2](https://github.com/user-attachments/assets/4bacebc9-bee4-468e-b308-90dd0c21f816)
 
@@ -35,3 +39,13 @@
 
 ![testicles-e1707143255372](https://github.com/user-attachments/assets/a2c01968-d955-4ca2-b41c-4cadfe131594)
 
+***
+***
+
+### Those apply to both chicken 🐓 and duck 🦆:
+
+![chick+neck2](https://github.com/user-attachments/assets/1994b2e4-0b79-40b5-b983-7a73bb342cb0)
+
+![Chicken-Feet](https://github.com/user-attachments/assets/f515a560-0b91-4650-b3a3-bbd64c82e012)
+
+![getty_b671e33bc476413b9f765a9931904188](https://github.com/user-attachments/assets/3d626753-4932-409a-8aa8-fcc957ebe758)

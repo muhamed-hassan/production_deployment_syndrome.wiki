@@ -4,6 +4,8 @@ Minimum cooking time on fire is **2 hours** with observation to disjoint the mea
 
 [**`Example`** on cooking any kind of the below meats.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-meat's-recipe)
 
+**`FYA / FYI:`** There is a spread misconception about buying meats. Meat is called **MEAT** not by strange non-sense names of cuts. Also keep away from uneatable parts in animal. Just check the below eatable parts after well cleaning by running water before cooking it.
+
 ***
 *** 
 

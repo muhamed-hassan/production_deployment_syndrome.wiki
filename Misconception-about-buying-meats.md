@@ -49,3 +49,5 @@
 ![Chicken-Feet](https://github.com/user-attachments/assets/f515a560-0b91-4650-b3a3-bbd64c82e012)
 
 ![getty_b671e33bc476413b9f765a9931904188](https://github.com/user-attachments/assets/3d626753-4932-409a-8aa8-fcc957ebe758)
+
+![chicken_wings](https://github.com/user-attachments/assets/350d0dc5-fc45-4763-ae0c-307eb8e9b26e)

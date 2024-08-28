@@ -8,6 +8,8 @@
 
 ![segments-of-a-sheep](https://github.com/user-attachments/assets/742c60b7-cc7d-4fc9-ad95-79338b7caf75)
 
+![Fine_Dining_Lovers_Food Infographic_Chicken Cuts_0](https://github.com/user-attachments/assets/fa4e8b7f-2f03-463a-bad9-5fb84cad7dee)
+
 ***
 ***
 ***

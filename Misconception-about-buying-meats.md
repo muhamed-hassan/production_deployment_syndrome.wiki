@@ -10,6 +10,8 @@
 
 ![Fine_Dining_Lovers_Food Infographic_Chicken Cuts_0](https://github.com/user-attachments/assets/fa4e8b7f-2f03-463a-bad9-5fb84cad7dee)
 
+![duck-butcher-diagram-illustration](https://github.com/user-attachments/assets/f6a41651-0ed1-4029-8801-80f0eb199e32)
+
 ***
 ***
 ***

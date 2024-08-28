@@ -4,7 +4,9 @@ Minimum cooking time on fire is **2 hours** with observation to disjoint the mea
 
 [**`Example`** on cooking any kind of the below meats.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-meat's-recipe)
 
-**`FYA / FYI:`** There is a [spread misconception](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Misconception-about-buying-meats) about buying / eating meats. Meat is called **MEAT** not by strange non-sense names of cuts which means saying **I want 1 Kg / Pound of beef / sheep meat**, also saying **I want a whole chicken or duck**. Also keep away from uneatable parts in animal. Just check the below eatable parts after well cleaning by running water before cooking it.
+# `FYA / FYI:`
+
+There is a [spread misconception](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Misconception-about-buying-meats) about buying / eating meats. Meat is called **MEAT** not by strange non-sense names of cuts which means saying **`I want 1 Kg / Pound of beef / sheep meat`**, also saying **`I want a whole chicken or duck`**. Also keep away from uneatable parts in animal. Just check the below eatable parts after well cleaning by running water before cooking it.
 
 ***
 *** 

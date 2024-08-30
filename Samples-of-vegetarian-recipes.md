@@ -143,3 +143,27 @@
 
 ![223215-Brown-Lentils-HC__16164](https://github.com/user-attachments/assets/fc22d746-8fd8-4741-8d09-25c1351e612e)
 
+***
+***
+
+# Recipe 8 - [Ingredients (quantity is based on your preference)]:
+
+* [Potatoes](https://en.wikipedia.org/wiki/Potato): **`it takes around 1 hour on fire`**
+  - peeled sliced potatoes
+  - [ghee](https://en.wikipedia.org/wiki/Ghee)
+  - [salt](https://en.wikipedia.org/wiki/Salt)
+  - water
+
+* Finalization:
+  - add some [cumin](https://en.wikipedia.org/wiki/Cumin) or [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+
+* Can be eaten with bread
+
+![potatoes](https://github.com/user-attachments/assets/808435ac-17dc-4147-8bd9-5a2643d003cf)
+
+![579756534054](https://github.com/user-attachments/assets/b286b1da-ca43-474f-bd76-ab53f3b1d526)
+
+![48a5c524b9df43b1818f747fe52a1f3f-Optimal](https://github.com/user-attachments/assets/e1a0d550-0cf1-45d3-951d-d6f72ab70f28)
+
+
+

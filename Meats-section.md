@@ -12,7 +12,7 @@ There is a [spread misconception](https://github.com/muhamed-hassan/production_d
 
 * a clean frozen **`boneless`** meat (cow or sheep)
 
-* a clean frozen **`skinless`** a whole chicken or duck
+* a clean frozen **`skinless`** whole chicken or duck
 
 ***
 *** 

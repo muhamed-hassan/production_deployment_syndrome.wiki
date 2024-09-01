@@ -6,9 +6,15 @@
 
 Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured), while it should be made `locally per each country` **without** depending on the whores of multi-national fake corporations. Establishing local legal corporations per each country shall be made instead. Relocating to foreign countries or working remotely shall be controlled from the governments to make sure it can stabilize its local currency against prices instead of current crazy bull-shit currency rates and prices, besides local-people shall benefit from those local corporations instead of brining mother fucker foreigners to bring down the foreign system where they're fakely working in it.
 
+![333875972-11b6f3f5-8ca9-46ca-9416-2155b585f6e2](https://github.com/user-attachments/assets/831b92d7-be84-4464-89ec-9e33ad05527e)
+
+![333875979-caab4be2-af80-4d00-992d-f3c59edc37c0](https://github.com/user-attachments/assets/b248b9e9-540e-4f40-9350-dcd178056d3c)
+
 ***
 
 ![02-smb-dm-mobile-banner-1080x745-pl-f01-022723-63fe3cbc4df54-1](https://user-images.githubusercontent.com/17825804/233138302-420d9357-b7dd-4613-b924-21c0027fe6af.jpg)
+
+![gta__legends_iii_by_patrickbrown_d1uhain-414w-2x](https://github.com/user-attachments/assets/495e80bf-57e7-41a6-b6c7-45bae327730c)
 
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/482fb651-00a0-46e9-856c-b13191728d0a)
 

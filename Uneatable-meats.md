@@ -1,3 +1,5 @@
+![l-intro-1673991744](https://github.com/user-attachments/assets/d07281be-ff81-4264-be1a-bb4b3bf4e7b9)
+
 ![marketing-view-color-front_content-hub](https://github.com/user-attachments/assets/8e837d60-5489-41a0-a4b1-772cc9eff8c4)
 
 ![award-winning-pork-sausage](https://user-images.githubusercontent.com/17825804/226188111-e6d203df-3a24-466b-a4c8-c76f7a96203b.png)

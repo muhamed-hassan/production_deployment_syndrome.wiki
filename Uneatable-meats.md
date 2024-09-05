@@ -2,15 +2,9 @@
 
 ![award-winning-pork-sausage](https://user-images.githubusercontent.com/17825804/226188111-e6d203df-3a24-466b-a4c8-c76f7a96203b.png)
 
-![maxresdefault (1)](https://user-images.githubusercontent.com/17825804/226188125-f42a749b-82d6-4766-a470-e5137fdd4c79.jpg)
-
-![maxresdefault (2)](https://user-images.githubusercontent.com/17825804/226188127-15f4570a-af8b-41dc-a986-46a42e785e62.jpg)
-
 ![71B295jc9EL _SL1000_](https://github.com/user-attachments/assets/6ecc761b-34e8-4e0d-8a62-6c78efca63c3)
 
 ![Many-varieties-of-salami-hanging-in-an-Italian-food-specialty-market](https://github.com/user-attachments/assets/849460ba-3ed5-4a17-aab4-5355cfc67e23)
-
-![لانشون2](https://user-images.githubusercontent.com/17825804/226188141-72749bbe-d4e6-4931-b78c-7907abea34a5.jpg)
 
 ![italian-sausage-featured](https://github.com/user-attachments/assets/1be17e45-a781-4056-9823-e2ffc17ee5f0)
 
@@ -18,3 +12,10 @@
 
 ![649642_main](https://github.com/user-attachments/assets/efa97272-afbf-4f3d-a20e-2c8bfd871038)
 
+![1000_F_372447858_P045aCMrRs1MWf8183R8NA7t2aaXDs4T](https://github.com/user-attachments/assets/09cf5913-3267-4f82-bbc4-0bc3d1b18561)
+
+![GettyImages-1465023373-e1721506422458](https://github.com/user-attachments/assets/6fb5fd4d-83f2-466c-9164-be0098378473)
+
+![GettyImages-11905957531-e1722022947662](https://github.com/user-attachments/assets/cdd24546-74cd-49e5-b62e-58cf784450cb)
+
+![Thinly-sliced-mortadella-ham-on-ciabatta-bread](https://github.com/user-attachments/assets/deb7ce8e-1146-448a-a6ef-40f828b66b87)

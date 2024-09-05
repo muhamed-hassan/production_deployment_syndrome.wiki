@@ -47,6 +47,8 @@ Beside that you need to teach yourselves how to [cook 🔪 🥄 🥘 🍱 🍖 �
 
 Later a legal [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) is made to grant both parties (groom and bride) rights.
 
+After marriage a **`new governmental procedure`** shall be made to change the ownership of the **bought flat** from the man to both husband and wife.
+
 It's **recommended** to know how to [`manage the home's money for both of you`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/money%E2%80%90management-of-married-people).
 
 If you got kids, you have to teach them how to socialize effectively starting with their relatives. Always do gatherings outside the home to maintain your life's privacy as gathering in public gardens with relatives just for small-clean-talks ✅ to let the kids know each others without showing an aggressive attitude 🚫 ❌ of uneducated tribes.

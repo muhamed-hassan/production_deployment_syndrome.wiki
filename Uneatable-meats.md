@@ -2,15 +2,15 @@
 
 ![award-winning-pork-sausage](https://user-images.githubusercontent.com/17825804/226188111-e6d203df-3a24-466b-a4c8-c76f7a96203b.png)
 
-![Image2_920227133318454918319-سلامي](https://user-images.githubusercontent.com/17825804/226188119-0a2ee0bb-de38-4a54-98f3-404bb91fad72.png)
-
 ![maxresdefault (1)](https://user-images.githubusercontent.com/17825804/226188125-f42a749b-82d6-4766-a470-e5137fdd4c79.jpg)
 
 ![maxresdefault (2)](https://user-images.githubusercontent.com/17825804/226188127-15f4570a-af8b-41dc-a986-46a42e785e62.jpg)
 
 ![maxresdefault](https://user-images.githubusercontent.com/17825804/226188129-844cf3a4-b650-48c5-9d56-28084d6cbee5.jpg)
 
-![السلامي-ثقف-نفسك](https://user-images.githubusercontent.com/17825804/226188132-9bd23af6-9144-407d-8b7c-23dea10dca92.jpg)
+![71B295jc9EL _SL1000_](https://github.com/user-attachments/assets/6ecc761b-34e8-4e0d-8a62-6c78efca63c3)
+
+![Many-varieties-of-salami-hanging-in-an-Italian-food-specialty-market](https://github.com/user-attachments/assets/849460ba-3ed5-4a17-aab4-5355cfc67e23)
 
 ![اللانشون-البيتي](https://user-images.githubusercontent.com/17825804/226188137-d51f13b2-e687-43b1-bdce-47aee000db45.png)
 

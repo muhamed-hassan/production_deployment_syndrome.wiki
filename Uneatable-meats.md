@@ -1,4 +1,5 @@
-![28HOTDOG1-superJumbo](https://user-images.githubusercontent.com/17825804/226188106-0b1bd34e-55c0-477b-9ea8-6b7c2dbe74d6.jpg)
+![marketing-view-color-front_content-hub](https://github.com/user-attachments/assets/8e837d60-5489-41a0-a4b1-772cc9eff8c4)
+
 ![11202220141418409663218](https://user-images.githubusercontent.com/17825804/226188109-ceb716ec-a6d5-480f-8740-3011f2a0032e.jpg)
 ![award-winning-pork-sausage](https://user-images.githubusercontent.com/17825804/226188111-e6d203df-3a24-466b-a4c8-c76f7a96203b.png)
 ![Image2_920227133318454918319-سلامي](https://user-images.githubusercontent.com/17825804/226188119-0a2ee0bb-de38-4a54-98f3-404bb91fad72.png)

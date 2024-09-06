@@ -2,7 +2,7 @@
 
 ***
 
-### Bad Examples ❌:
+# Bad Examples 🛡 ⚠ ⛔ 🚫 ❌:
 
 ![giphy (4)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/7d37e946-38a4-4e54-8ae3-93b05650c302) 
 

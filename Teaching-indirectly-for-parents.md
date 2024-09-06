@@ -18,6 +18,8 @@ Strangers are not allowed to raise the kids or teach them the life skills to be 
 
 ![The-Benefits-of-Teaching-Your-Kids-Good-Cleaning-Habits](https://user-images.githubusercontent.com/17825804/221117339-224b1b90-a28f-4509-adda-3fe4944e054b.jpg)
 
+![Shutterstock_1341261233-scaled](https://github.com/user-attachments/assets/05ab02aa-aca0-4294-965f-553825bb44d7)
+
 ***
 
 # You SHOULD use baby-car-seat while walking outside if you want to take-out the baby with you:

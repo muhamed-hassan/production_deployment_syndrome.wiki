@@ -80,3 +80,7 @@
 ![zsHrXJ2rnoAL0tmZ1n1y6eGGjao2p](https://github.com/user-attachments/assets/e93279bf-e3ca-48c9-b513-f66c2bf57678)
 
 ![pngtree-couple-on-a-beach-at-maldives-paradise-tourism-woman-photo-image_8151530](https://github.com/user-attachments/assets/c23a7f63-64c1-4709-90e1-d96cb713971d)
+
+![2ndAvenueStores-77804-Day-Beach-Summer-image1](https://github.com/user-attachments/assets/3f5405b6-c09a-4655-9c2b-643ca2608ad1)
+
+![manly11](https://github.com/user-attachments/assets/e8578038-e1ff-45c4-b549-f3450f0e3aeb)

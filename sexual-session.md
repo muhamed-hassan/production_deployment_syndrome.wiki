@@ -30,3 +30,7 @@ Always keep yourself clean before and after for happy life to avoid fighting on 
 People, We are humans not fucken [demonic animals](https://youtu.be/2gwXDIiRmU8). Do not be like them 🛡 🚫 ⛔.
 
 **FYI:** Countryside savage dogs = [demonic animals](https://youtu.be/2gwXDIiRmU8)
+
+***
+
+Do not follow the [rumors](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/rumors-about-increasing-sexual-ability-from-ZERO-to-nothing) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ about increasing sexual ability that is made by countryside savage dogs.

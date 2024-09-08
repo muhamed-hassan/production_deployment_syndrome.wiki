@@ -2,6 +2,8 @@
 
 To know yourself well, it's not a shame to read. Check this guide about [puberty](https://en.wikipedia.org/wiki/Puberty) for both males and females unlike below UNKONWN-DANGER-TYPES that shall be evaporated.
 
+![71HIWANJM3L _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/42607a12-905d-45c8-a256-d490aaef722d)
+
 ***
 ***
 

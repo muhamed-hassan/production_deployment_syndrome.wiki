@@ -19,6 +19,8 @@ To know yourself well, it's not a shame to read. Check this guide about [puberty
 
 ![0491454cb24f18742b75d35f26c6d2c5](https://user-images.githubusercontent.com/17825804/221348367-1ad469b2-6918-44d3-b6e1-85e7f94bec39.jpg)
 
+![pngtree-three-women-with-colorful-makeup-posing-for-a-photo-picture-image_2609658](https://github.com/user-attachments/assets/eeb46811-b14e-49b7-92f0-ddd2d579f342)
+
 ![235960946-f6f12bed-048b-4183-9bd1-eb387b983348](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/0860708b-0f53-431c-86d0-b6c08b6af2e7)
 
 ***
@@ -26,7 +28,9 @@ To know yourself well, it's not a shame to read. Check this guide about [puberty
 
 # gays 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧ 💩
 
-![joker_by_jakubjagoda_deirlqr](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/ef1b8e91-1bc4-45da-9e53-defad69c8a4c)
+![shirtless-man-with-gay-pride-flag-colors-on-his-fingers-gender-fluid-male-with-makeup-and-lgbt-rainbow-colored-fingers-JLPSF05694](https://github.com/user-attachments/assets/81f2f488-3fe2-46ff-85fe-7765f2b3a72f)
+
+![covergirl-james-charles](https://github.com/user-attachments/assets/c5fb6766-ff5c-45ed-8439-6087b7e8f662)
 
 ![gq-mens-beauty-november-2019-16x9-lede](https://user-images.githubusercontent.com/17825804/221348379-bb432c1d-f1bf-4b84-a8cd-90514ce1215e.png)
 

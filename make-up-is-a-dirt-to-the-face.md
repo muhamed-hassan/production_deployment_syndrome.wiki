@@ -19,6 +19,10 @@ To know yourself well, it's not a shame to read. Check this guide about [puberty
 
 ![0491454cb24f18742b75d35f26c6d2c5](https://user-images.githubusercontent.com/17825804/221348367-1ad469b2-6918-44d3-b6e1-85e7f94bec39.jpg)
 
+![RSH_Brows_10-min](https://github.com/user-attachments/assets/e2e33758-f223-4461-88c2-6d0660f96560)
+
+![men_waxing](https://github.com/user-attachments/assets/cd8430e4-cfc7-49f1-b331-50e9b362cb11)
+
 ![pngtree-three-women-with-colorful-makeup-posing-for-a-photo-picture-image_2609658](https://github.com/user-attachments/assets/eeb46811-b14e-49b7-92f0-ddd2d579f342)
 
 ![235960946-f6f12bed-048b-4183-9bd1-eb387b983348](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/0860708b-0f53-431c-86d0-b6c08b6af2e7)

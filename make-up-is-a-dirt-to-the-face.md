@@ -9,9 +9,7 @@ To know yourself well, it's not a shame to read. Check this guide about [puberty
 
 # lesbians 🏳️‍🌈 👩‍❤️‍👩 ⚧ 💩
 
-![harley_quinn_by_dandonfuga_deq5n3o](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/f6162f29-425b-4fb0-82c8-c5117bdefb81)
-
-![harley_quinn__1_25th](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/fc42f88e-0ae2-46f0-a48a-195bde2ad683)
+![71NmDSGbgBL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/d85d7078-748a-43d7-8afa-0d99ec42e4d3)
 
 ![D145_30_683_1200](https://user-images.githubusercontent.com/17825804/221348354-43626ab9-9ddc-4479-ae28-5dc516c3dc31.jpg)
 

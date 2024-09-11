@@ -1,4 +1,4 @@
-Shopping 🛒 the materials from the [grocery store](https://en.wikipedia.org/wiki/Grocery_store) upon need and it's better to plan 📝 it weekly, also be aware about [official holidays](https://en.wikipedia.org/wiki/Public_holiday) to avoid food shortage at your home.
+Shopping 🛒 the materials from the [grocery store](https://en.wikipedia.org/wiki/Grocery_store) upon need and it's better to plan 📝 it weekly as a HUMAN unlike [countryside savage dogs who play politics by storing large amounts of food or anything similar to corrupt a country](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector). Also be aware about [official holidays](https://en.wikipedia.org/wiki/Public_holiday) to avoid food shortage at your home.
 
 **Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `Grocery stores in manchester`
 

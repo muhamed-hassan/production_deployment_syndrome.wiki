@@ -52,4 +52,15 @@ To know yourself well, it's not a shame to read. Check this guide about [puberty
 
 ![235960897-79158814-a219-49d0-a3d2-71fa2ae0380c](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/18765e49-4ca4-4a99-8b26-a2191a7e92f8)
 
+![61ki3yHEprL _AC_SX569_](https://github.com/user-attachments/assets/a2e08658-2f37-4bcf-93e6-1aa45fecbaee)
+
+![61PZrhvkc1L _AC_SX466_](https://github.com/user-attachments/assets/a3879174-6349-43ee-a864-5dc8c0051d6f)
+
+![a7ded410faaafdfaf413b40413ff0b24](https://github.com/user-attachments/assets/e61d9b14-d287-4d25-958e-014f0ca3136a)
+
+![61aB5PsuZsL _AC_SX466_](https://github.com/user-attachments/assets/a5256f7c-af25-4fb8-a5db-11076cd2c335)
+
+![61aTnSf04eL _AC_SY550_](https://github.com/user-attachments/assets/a0516945-7d51-49f2-a093-8d08dbd96b2c)
+
+![61ECwrk5TNL _AC_SY550_](https://github.com/user-attachments/assets/a13d1250-3ccd-4534-8532-2d624cd14077)
 

@@ -29,7 +29,7 @@ More [education](https://en.wikipedia.org/wiki/Education) will not affect that m
 
 ### **Legal marriage** ✅
 
-There is nothing called **`engagement`** ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ except for gays and whores. Because it'll [discredit](https://www.dictionary.com/browse/discredit) both of you. As a mature male, take your time before going to marry someone AKA start on a stable ground.
+There is nothing called [**`engagement`**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Pagan-ceremonies) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ except for gays and whores. Because it'll [discredit](https://www.dictionary.com/browse/discredit) both of you. As a mature male, take your time before going to marry someone AKA start on a stable ground.
 
 Legal marriage is built on a [mature](https://en.wikipedia.org/wiki/Maturity_(psychological)) 🧠 ❤ mutual acceptance ✅ 💯 **from both parties** (groom and bride) for a long term healthy stable relationship to have [**kids 👶**](https://en.wikipedia.org/wiki/Infant) upon an agreement AKA a family 👨‍👩‍👧‍👦 without crossing the boundaries of each other as [privacy](https://en.wikipedia.org/wiki/Privacy) 🛡 via the approval ✅ 📝 of a counselor, usually a bride's father 🧔 or something similar like an uncle 👨 if he is dead ⚰ to test a [man's qualities](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/man's-qualities) then a visit to the entire family 👨‍👩‍👧‍👦 of the bride AKA father and mother.
 

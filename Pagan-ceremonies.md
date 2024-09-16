@@ -1,3 +1,7 @@
+![engagement-ring-ideas-simple-platinum-princess-cut-ring-with-twisted-band-coastdiamondjewelry](https://github.com/user-attachments/assets/5a7f8814-1ee2-43e5-92ca-afa7366d78f0)
+
+![HALO-Flowers_ROSELYN-Classic-Red-Rose-Bouquet_HLB001_99agement-2](https://github.com/user-attachments/assets/c9763e70-438e-4f1b-80cc-311b6ada5771)
+
 ![1c23bc1638d2b030eb25638294fe9b7f](https://github.com/user-attachments/assets/e7420925-a628-4967-a09a-03daa70b0f37)
 
 ![j79acqujkun3wytydx95i0idtksqfimv](https://github.com/user-attachments/assets/443ca569-992e-4d50-8565-a91014ef794f)

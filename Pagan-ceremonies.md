@@ -1,4 +1,4 @@
-# Indecent acts in the street during the engagement:
+# Indecent acts in the street during the engagement while their `fake-money` grow on its own doing miracles for such useless shitty people who used to have `unusual-life-style` and buying weird things:
 
 ![viral-nikita-65d76e06614de](https://github.com/user-attachments/assets/b3626cf3-5d52-4cdc-9455-b40346f309ca)
 

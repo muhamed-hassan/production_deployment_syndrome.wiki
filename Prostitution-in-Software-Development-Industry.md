@@ -99,6 +99,7 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 * [Video 38](https://www.youtube.com/watch?v=oBt53YbR9Kk)
 * [Video 39](https://www.youtube.com/watch?v=hzmBanKCpF8)
 * [Video 40](https://www.youtube.com/watch?v=r8RxkpUvxK0)
+* [Video 41](https://www.youtube.com/watch?v=8dkuvAZGfls)
 
 ***
 

@@ -92,6 +92,7 @@
 * [psychopaths part 8](https://www.youtube.com/watch?v=6cBrKlVvCnM)
 * [psychopaths part 9](https://youtu.be/wLXYC2FFcqM)
 * [psychopaths part 10](https://youtu.be/HXHdvON20Lc)
+* [psychopaths part 11](https://www.youtube.com/watch?v=CUKrxK3WH-A)
 * [Land thieves and alikes](https://www.youtube.com/watch?v=0NpcFGcqen8)
 * [Jumping 🙈 🙉 🙊 a lot 💩 and leaving the school will make you sick 🤢 🤮 and homeless in the future](https://youtu.be/4DfQ67E74fU)
   - [Future of crazy naked monkeys 🐵](https://youtu.be/4ic7RNS4Dfo)

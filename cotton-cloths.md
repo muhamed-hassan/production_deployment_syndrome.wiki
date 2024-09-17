@@ -1,4 +1,4 @@
-### Just check this [tutorial for more details](https://github.com/muhamed-hassan/self-care/wiki/Cloths) regarding how to buy them.
+### Just check this [tutorial for more details](https://github.com/muhamed-hassan/self-care/wiki/Clothes) regarding how to buy them.
 
 ***
 

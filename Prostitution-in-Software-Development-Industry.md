@@ -37,6 +37,7 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 * [Channel 14](https://www.youtube.com/@SCALER/)
 * [Channel 15](https://www.youtube.com/@SajjaadKhader)
 * [Channel 16](https://www.youtube.com/@Businessbelarabi)
+* [Channel 17](https://www.youtube.com/@HafedktechOfficial)
 
 ### Playlists:
 * [Playlist 0](https://www.youtube.com/playlist?list=PLbJF4g421wqnghrrFErie3mGPTkfkBTTc)

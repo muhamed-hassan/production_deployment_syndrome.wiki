@@ -58,6 +58,7 @@
   - [i 4](https://youtu.be/7DtGNaKjOE0)
   - [i 5](https://www.youtube.com/watch?v=QNXthDc-4zU)
   - [i 6](https://youtu.be/_Jch0GCKgy0)
+* [Ta3ress in depth](https://www.youtube.com/watch?v=POYw3rm_NGg)
 * [Sample of a slave-employee who has no qualifications with fake graduation certificate !!! => check the full movie for more details](https://www.youtube.com/watch?v=DMOBlEcRuw8)
 * [Falla7a 🤡 in workplace.](https://youtu.be/P8SoYTokl-s)
   - [Soon 😉](https://youtu.be/-ZhwV12DhrE)

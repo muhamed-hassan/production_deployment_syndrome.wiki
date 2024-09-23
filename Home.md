@@ -30,7 +30,7 @@ There is no capacity planning per department. Because there is an **over-capacit
 
 **متلازمة-أصحاب-البلد** الحرامية اللى قاعدين بلطجة فى أراضى الدولة وضع-يد بدون الشكل القانونى عالميا وهو حق الانتفاع عن طريق تملك وحدة سكنية كاملة بالمرافق من الدولة بالحجز منها وليس الاستيلاء بالبلطجة كقبائل رجال الأعمال البدوية
 
-[**Country-owners-syndrome**](https://github.com/muhamed-hassan/self-care/wiki/Life-Advice#warning--) AKA the business-owners-nomadic-tribes-thugs who stole the country's lands without using their right in getting a flat with utilities via buying from the government not stealing.
+[**Country-owners-syndrome**](https://github.com/muhamed-hassan/self-care/wiki/Life-Advice#warning--) AKA the [business-owners-nomadic-tribes-thugs](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) who stole the country's lands without using their right in getting a flat with utilities via buying from the government not stealing.
 
 قول الصواب والخطأ فى وقت واحد تعبر عن عدم أهلية الشخص فى الاندماج فى الحياة ولابد من عزله فى مصحة عقلية للعلاج فورا وعدم اخذ كلامه فى الحسبان
 

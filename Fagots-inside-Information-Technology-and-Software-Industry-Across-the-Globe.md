@@ -98,6 +98,7 @@
 * [Jumping 🙈 🙉 🙊 a lot 💩 and leaving the school will make you sick 🤢 🤮 and homeless in the future](https://youtu.be/4DfQ67E74fU)
   - [Future of crazy naked monkeys 🐵](https://youtu.be/4ic7RNS4Dfo)
   - [Why they jump using cheap underwear ???](https://youtu.be/OC0Vzf3ZPuM)
+  - [Do we need such kind of bullshit ???](https://www.youtube.com/watch?v=-35qxelMt6E)
 * [Japanese Judo 🙄](https://youtu.be/Ovk5ewEzZvw)
 * [WTF](https://www.youtube.com/watch?v=KEWUDWYDdYs)
 * [transgender](https://youtu.be/qbyrWVhDePA)

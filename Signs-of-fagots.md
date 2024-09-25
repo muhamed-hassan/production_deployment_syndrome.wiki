@@ -11,7 +11,8 @@
 
 * He has a bad smell as:
   - farting in public,
-  - does not take a shower regularly
+  - does not take a shower regularly,
+  - mouth smell
 
 * Putting on a perfume
 

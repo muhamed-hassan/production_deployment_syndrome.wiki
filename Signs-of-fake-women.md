@@ -19,6 +19,8 @@
 
 * Wearing repulsive head coverings
 
+* She cut her hair
+
 ***
 ***
 

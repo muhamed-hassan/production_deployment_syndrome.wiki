@@ -1,5 +1,7 @@
 # Questions to be asked via a counselor:
 
+* Checking the signs of fagots before letting him entering the home.
+
 * What do you do for living AKA what is your job?
 
 * Did you plan to [buy a flat from the government](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) or not yet via it's public channels for long term stay?

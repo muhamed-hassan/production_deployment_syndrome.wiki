@@ -22,7 +22,7 @@
 ***
 ***
 
-# Wives of fagots:
+# Wives of fagots and her illegal parents might sell her in sex-shops if they have shortage in their fake money:
 
 ![eZWw7ghx_dbVj_1024](https://github.com/user-attachments/assets/13fd26e4-9564-4e04-9175-e7645ef7c40a)
 

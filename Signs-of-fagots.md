@@ -17,6 +17,8 @@
 
 * Wearing jewelry as earrings and rings
 
+* Has [signs of thugs](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries)
+
 ***
 ***
 

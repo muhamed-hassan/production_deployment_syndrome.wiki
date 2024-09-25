@@ -1,0 +1,1 @@
+# Signs of fagots that belong to gangs and can not represent good men in marriage: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌

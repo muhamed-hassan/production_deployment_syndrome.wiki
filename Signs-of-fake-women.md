@@ -17,6 +17,8 @@
 
 * Do not cover her arm fully with proper clothes
 
+* Wearing repulsive head coverings
+
 ***
 ***
 

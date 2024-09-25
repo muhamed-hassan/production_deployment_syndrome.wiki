@@ -29,7 +29,7 @@ More [education](https://en.wikipedia.org/wiki/Education) will not affect that m
 
 ### **Legal marriage** ✅
 
-As a mature male be aware of [whores ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) to choose a good wife.
+As a mature male be aware of [whores ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) to be able to choose a good wife.
 
 There is nothing called [**`engagement`**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Pagan-ceremonies) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ except for gays and whores. Because it'll [discredit](https://www.dictionary.com/browse/discredit) both of you. As a mature male, take your time before going to marry someone AKA start on a stable ground. To avoid such fucken rumors about knowing yourselves well, you as a **male** do a visit to the family (that represents a family of your relatives) directly and talk to them, then they give you the `permission ✅` to talk to the **female**.
 

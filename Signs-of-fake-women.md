@@ -15,6 +15,8 @@
 
 * Wearing women's jewelry as earrings and rings
 
+* Do not cover her arm fully with proper clothes
+
 ***
 ***
 

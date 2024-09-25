@@ -1,6 +1,6 @@
 # Questions to be asked via a counselor:
 
-* Checking the signs of fagots before letting him entering the home.
+* Checking the [signs of fagots ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) before letting him entering the home.
 
 * What do you do for living AKA what is your job?
 

@@ -5,6 +5,9 @@
 * Lustful voice tone
 
 * Weird beard cuts and hair cuts which belong to gays
+  - grown beard without mustache
+  - too long beard
+  - ...
 
 * He has a bad smell as:
   - farting in public,

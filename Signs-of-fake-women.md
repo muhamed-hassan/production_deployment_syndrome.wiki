@@ -9,7 +9,8 @@
 * She has a bad smell as:
   - farting in public, 
   - does not take a shower regularly, 
-  - does not clean herself well during the menstrual period
+  - does not clean herself well during the menstrual period,
+  - mouth smell
 
 * Putting on makeup and perfume
 

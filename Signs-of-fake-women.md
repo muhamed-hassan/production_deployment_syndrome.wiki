@@ -22,7 +22,9 @@
 
 * She cut her hair
 
-* She has a brain malfunctioning as [saying illogical unconnected things during her normal talking](https://en.wikipedia.org/wiki/Antisocial_personality_disorder)
+* She has a brain malfunctioning as:
+  - [saying illogical unconnected things during her normal talking](https://en.wikipedia.org/wiki/Antisocial_personality_disorder)
+  - suffering from [ADHD](https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder)
 
 ***
 ***

@@ -20,6 +20,8 @@
 
 * Has [signs of thugs](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries)
 
+* He has a brain malfunctioning as [saying illogical unconnected things during his normal talking](https://en.wikipedia.org/wiki/Antisocial_personality_disorder)
+
 ***
 ***
 

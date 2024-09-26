@@ -2,7 +2,7 @@
 
 * Tight and torn clothes
 
-* Lustful voice tone
+* Lustful voice tone because of being [sexually aroused](https://en.wikipedia.org/wiki/Sexual_arousal) and have no self control
 
 * Weird beard cuts and hair cuts which belong to gays
   - grown beard without mustache

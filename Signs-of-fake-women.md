@@ -2,7 +2,7 @@
 
 * Tight and torn clothes AKA showing off her body charms
 
-* Lustful voice tone
+* Lustful voice tone because of being [sexually aroused](https://en.wikipedia.org/wiki/Sexual_arousal) and have no self control
 
 * Her hair is not well tied up using something as clips for that if she doesn't wear a veil
 

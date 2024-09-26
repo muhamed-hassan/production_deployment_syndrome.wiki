@@ -23,6 +23,7 @@
 * He has a brain malfunctioning as:
   - [saying illogical unconnected things during his normal talking](https://en.wikipedia.org/wiki/Antisocial_personality_disorder)
   - suffering from [ADHD](https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder)
+  - suffering from [autism](https://en.wikipedia.org/wiki/Autism)
 
 ***
 ***

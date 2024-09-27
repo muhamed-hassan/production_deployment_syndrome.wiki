@@ -44,3 +44,14 @@
 
 ![Mens-Fashion-Blogger-Grey-T-Shirt-Skinny-Jeans-Outfit](https://github.com/user-attachments/assets/c748cd7a-3d5d-4c10-9d5a-94009c41f97f)
 
+![menlonghairstyles-lukesabbat-806215aaab5d44e99e0a0ef839530a3f](https://github.com/user-attachments/assets/e1d8c67c-dc90-42ef-8435-f06411ec9ee4)
+
+![twist-hairstyles-men-afro-long-ponytail-highlighted](https://github.com/user-attachments/assets/cc6eeb30-5ef0-44c5-be82-32713b035fce)
+
+![10](https://github.com/user-attachments/assets/9b15b400-c436-499d-a36e-1b52b1415891)
+
+![long-box-braids-ponytail](https://github.com/user-attachments/assets/c9ba814e-1744-46b7-b5d4-6050003eacef)
+
+![long-hairstyles-for-black-men-featured](https://github.com/user-attachments/assets/b8402123-b526-4ceb-ae18-6a87d385d697)
+
+![maxresdefault](https://github.com/user-attachments/assets/0c696f04-adfd-4816-a725-4d9562cdad63)

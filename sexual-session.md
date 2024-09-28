@@ -24,6 +24,8 @@
   - [Kissing the other one from the mouth](https://en.wikipedia.org/wiki/Infectious_mononucleosis)
   - Hitting or biting the other one
   - Doing loud voices or spitting over the other one
+  - Peeing or pooping over the other one or the bed
+  - Farting on the other one
 
 Always keep yourself clean before and after for happy life to avoid fighting on non sense 😉.
 

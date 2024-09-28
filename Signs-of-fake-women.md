@@ -112,4 +112,6 @@
 
 ![s-l1200](https://github.com/user-attachments/assets/87eefc7e-db12-44c2-967d-c3c9bf51d4a9)
 
+![Eldina-Jaganjac-1](https://github.com/user-attachments/assets/61d45b21-6027-45be-a5ae-2ead28bfd19d)
+
 ![lead](https://github.com/user-attachments/assets/41b88219-bf5e-4663-b26c-7efb0eb197a4)

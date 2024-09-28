@@ -33,6 +33,8 @@
     - Don't confuse [semen ✅](https://en.wikipedia.org/wiki/Semen) with [urine ❌](https://en.wikipedia.org/wiki/Urine), so it's fine as a **female ♀️** if you did not get all the shot into your [vagina](https://en.wikipedia.org/wiki/Vagina) and some drops on your legs, that's why you should take a shower after that sexual session
   - Farting on the other one
 
+* Cover both of you using something as blanket based on the weather, besides that turn-on the air-conditioner or the fan to have nice temperature on your bedroom.
+
 Always keep yourself clean before and after for happy life to avoid fighting on non sense 😉.
 
 [How baby comes from the sexual session?](https://youtu.be/4km5lp1CXbE)

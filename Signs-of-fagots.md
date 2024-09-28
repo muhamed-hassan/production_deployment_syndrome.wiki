@@ -28,7 +28,8 @@
   - suffering from [OCD](https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder)
   - suffering from [SAD](https://en.wikipedia.org/wiki/Social_anxiety_disorder)
 
-* His appearance causes panic to you as thugs because it irritates your instincts as clothes, body shape, ... etc
+* His appearance causes panic to you as thugs because it irritates your instincts as clothes, body shape, ... etc 
+  - An [eccentric](https://en.wikipedia.org/wiki/Eccentricity_(behavior)) person
 
 ***
 ***

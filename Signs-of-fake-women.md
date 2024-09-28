@@ -28,6 +28,8 @@
   - suffering from [ASD](https://en.wikipedia.org/wiki/Autism)
   - suffering from [OCD](https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder)
 
+* Her appearance causes panic to you as thugs because it irritates your instincts as clothes, body shape, ... etc
+
 ***
 ***
 

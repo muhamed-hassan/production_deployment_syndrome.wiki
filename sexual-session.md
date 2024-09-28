@@ -11,7 +11,10 @@
 
 * [Penis](https://en.wikipedia.org/wiki/Human_penis) into [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system) to avoid 🛡 sexual diseases ([Gonorrhea](https://en.wikipedia.org/wiki/Gonorrhea), [Scabies](https://en.wikipedia.org/wiki/Scabies), [Syphilis](https://en.wikipedia.org/wiki/Syphilis), [AIDS](https://en.wikipedia.org/wiki/HIV/AIDS), ... etc) with warm shower 🚿 after each session to avoid 🛡 bacterial [infection 🤮 🤢 🤒](https://en.wikipedia.org/wiki/Infection).
 
-* Is not allowed 🛡 🚫 ⛔ during the beginning of [pregnancy](https://en.wikipedia.org/wiki/Pregnancy) till a couple of weeks after birth AKA the stabilization of the [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system).
+* Is not allowed 🛡 🚫 ⛔ during:
+  - the beginning of [pregnancy](https://en.wikipedia.org/wiki/Pregnancy) till a couple of weeks after birth AKA the stabilization of the [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system).
+  - the [menstruation](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene) of [female ♀️](https://en.wikipedia.org/wiki/Female) because it'll hurt 🤢 🤒 🤧 🤮 both of them.
+    - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 222 ) And they ask you about `[`menstruation`](https://en.wikipedia.org/wiki/Menstruation)`. Say, "It is harm, so keep away from wives during menstruation. And do not approach them until they are pure. And when they have purified themselves, then come to them from where Allah has ordained for you. Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."` [Sura Al-Baqara - Aya 222]
 
 * Those moves are not allowed because they're considered a [humiliation](https://en.wikipedia.org/wiki/Humiliation) to the [human-body](https://en.wikipedia.org/wiki/Human_body) ⚠ 🚫 ❌ ⛔ ☠:
   - Touching or squeezing or kissing the other one from the buttocks or anus or genitals or legs or chest
@@ -24,14 +27,6 @@ Always keep yourself clean before and after for happy life to avoid fighting on 
 [How baby comes from the sexual session?](https://youtu.be/4km5lp1CXbE)
 * [Explanation 1](https://youtu.be/izOa3-AX8zQ)
 * [Explanation 2](https://youtu.be/WH9ZJu4wRUE)
-
-***
-
-### Warning ⚠:
-
-**sexual session** is NOT ALLOWED 🚫 ⛔ for both parties during [menstruation](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene) of [female ♀️](https://en.wikipedia.org/wiki/Female) because it'll hurt 🤢 🤒 🤧 🤮 both of them.
-
-> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 222 ) And they ask you about `[`menstruation`](https://en.wikipedia.org/wiki/Menstruation)`. Say, "It is harm, so keep away from wives during menstruation. And do not approach them until they are pure. And when they have purified themselves, then come to them from where Allah has ordained for you. Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."` [Sura Al-Baqara - Aya 222]
 
 ***
 

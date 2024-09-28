@@ -32,7 +32,7 @@
   - Peeing or pooping over the other one or the bed
     - Don't confuse [semen ✅](https://en.wikipedia.org/wiki/Semen) with [urine ❌](https://en.wikipedia.org/wiki/Urine), so it's fine as a **female ♀️** if you did not get all the shot into your [vagina](https://en.wikipedia.org/wiki/Vagina) and some drops on your legs, that's why you should take a shower after that sexual session
   - Farting on the other one
-  - Do not walk in the apartment naked
+  - Walking in the apartment naked
   - Leaving your hair not tied up as a **female ♀️**
 
 * Start taking off your clothes in the bedroom after closing it and making sure the curtains are closed well over the windows.

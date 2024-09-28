@@ -83,3 +83,6 @@
 
 ![lgbt-pride-parade-london-2017](https://github.com/user-attachments/assets/0efccaa8-c31f-44ba-bf7c-446ff12fe955)
 
+![132b6a1d1e8551e4ed4d1b3d88b16b90 27](https://github.com/user-attachments/assets/59808e86-5dd6-46c4-a6d5-a4eb60c4c208)
+
+![preview](https://github.com/user-attachments/assets/c98c3176-9537-4941-8269-7bfa05f45f6a)

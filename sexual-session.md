@@ -28,7 +28,6 @@
   - Hitting or biting the other one
   - Doing loud voices or spitting over the other one
   - Peeing or pooping over the other one or the bed
-    - Do not mix [semen](https://en.wikipedia.org/wiki/Semen) and peeing
     - Don't confuse [semen ✅](https://en.wikipedia.org/wiki/Semen) with [urine ❌](https://en.wikipedia.org/wiki/Urine), so it's fine as a **female ♀️** if you did not get all the shot into your [vagina](https://en.wikipedia.org/wiki/Vagina) and some drops on your legs, that's why you should take a shower after that sexual session
   - Farting on the other one
 

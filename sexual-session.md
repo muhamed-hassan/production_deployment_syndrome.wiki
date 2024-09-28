@@ -16,6 +16,8 @@
 * Those moves are not allowed because they're considered a [humiliation](https://en.wikipedia.org/wiki/Humiliation) to the [human-body](https://en.wikipedia.org/wiki/Human_body) ⚠ 🚫 ❌ ⛔ ☠:
   - Touching or squeezing or kissing the other one from the buttocks or anus or genitals or legs or chest
   - Sleeping over the other one from the back 
+  - [Kissing the other one from the mouth](https://en.wikipedia.org/wiki/Infectious_mononucleosis)
+  - Hitting or biting the other one
 
 Always keep yourself clean before and after for happy life to avoid fighting on non sense 😉.
 

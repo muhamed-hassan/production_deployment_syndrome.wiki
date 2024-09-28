@@ -1,5 +1,7 @@
 ### `Hint:` [make-up](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face) for both [males and females](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) makes you as clowns 🤡. 
 
+![Rustic_bedroom_with_rustic_bedroom_color_schemes_setting_a_warm_and_inviting_mood](https://github.com/user-attachments/assets/4d6d3952-eff5-4710-be5c-5b109e88a133)
+
 ***
 
 ## Before: 
@@ -28,6 +30,8 @@ Always keep yourself clean before and after for happy life to avoid fighting on 
 * [Explanation 1](https://youtu.be/izOa3-AX8zQ)
 * [Explanation 2](https://youtu.be/WH9ZJu4wRUE)
 
+![man-and-woman-body-front-and-back-view-illustration-isolated-outline-line-contour-template-human-body-different-gender-without-clothes-vector](https://github.com/user-attachments/assets/1130e653-80a7-4fce-b51e-68356ab44c66)
+
 ***
 
 People, We are humans not fucken [demonic animals](https://youtu.be/2gwXDIiRmU8). Do not be like them 🛡 🚫 ⛔.
@@ -37,3 +41,7 @@ People, We are humans not fucken [demonic animals](https://youtu.be/2gwXDIiRmU8)
 ***
 
 Do not follow the [rumors](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/rumors-about-increasing-sexual-ability-from-ZERO-to-nothing) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ about increasing sexual ability from ZERO to NOTHING 🤡 🤮 💩 that is made by countryside savage dogs.
+
+***
+
+![119336](https://github.com/user-attachments/assets/02fbb885-9bc2-4e1f-8449-918f5469e990)

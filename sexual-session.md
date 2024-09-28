@@ -14,7 +14,7 @@
 * Is not allowed 🛡 🚫 ⛔ during the beginning of [pregnancy](https://en.wikipedia.org/wiki/Pregnancy) till a couple of weeks after birth AKA the stabilization of the [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system).
 
 * Those moves are not allowed because they're considered a [humiliation](https://en.wikipedia.org/wiki/Humiliation) to the [human-body](https://en.wikipedia.org/wiki/Human_body) ⚠ 🚫 ❌ ⛔ ☠:
-  - Touching the buttocks or anus or genitals or legs or chest of each other 
+  - Touching by hand the buttocks or anus or genitals or legs or chest of each other 
 
 Always keep yourself clean before and after for happy life to avoid fighting on non sense 😉.
 

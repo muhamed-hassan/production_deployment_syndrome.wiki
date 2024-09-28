@@ -8,6 +8,8 @@
 
 * Go to toilet to clean your body from pee and poop
 
+* Get a shower 🚿 if you felt a bad smell over your body
+
 * Good smell using [perfumes](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/sample-of-perfumes) besides [brushing the teeth](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/tooth-brushing) ✅ 💯.
 
 ### Mechanism:

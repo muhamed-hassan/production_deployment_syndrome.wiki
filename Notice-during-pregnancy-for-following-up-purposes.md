@@ -51,6 +51,10 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 * Wearing as whores too wide and torn clothes.
 
+* Farting in public.
+
+* Not taking a single shower 🚿 during the 9 months of pregnancy.
+
 ![What-to-eat-while-pregnant-1024x853-2](https://github.com/user-attachments/assets/d7f412d2-8d91-4331-a3b2-ba6a0c521a4a)
 
 ![9cc9787b8d71affe67efa85086275c80](https://github.com/user-attachments/assets/c4a619a9-3c28-49f5-89a6-ecb8f89a6616)

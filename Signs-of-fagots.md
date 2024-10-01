@@ -2,7 +2,7 @@
 
 * He always show negative [body language](https://en.wikipedia.org/wiki/Body_language)
 
-* Tight and torn clothes
+* Too wide or too tight or torn clothes
 
 * Lustful voice tone because of being [sexually aroused](https://en.wikipedia.org/wiki/Sexual_arousal) and have no self control
 

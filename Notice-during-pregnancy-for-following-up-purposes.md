@@ -59,7 +59,7 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 * Farting in public.
 
-* Having the pennis into her mouth or her boobs or her ass, instead of her vagina during the pregnancy to maintain her fertility. 🤪 🤣
+* Having the pennis into her mouth or her boobs or her ass, instead of her vagina during the pregnancy to maintain her fertility 🤪 🤣. Or even fucken using sex toys.
 
 * Not taking a single shower 🚿 during the 9 months of pregnancy.
 

@@ -44,3 +44,6 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 ***
 
 # Rumors of countryside savage dogs:
+
+There is no fucken special food that can be eaten during pregnancy. This women is considered a [whore](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women), if she started doing that.
+

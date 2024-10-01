@@ -23,7 +23,7 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 During checkups with doctors in the hospital, you have to ask for a **`future`** public-service (a taxi), to be comfortable in your trip.
 
-During giving birth, you have to call the [ambulance](https://en.wikipedia.org/wiki/Ambulance) to transport you from your home to the hospital.
+On giving birth, you have to call the [ambulance](https://en.wikipedia.org/wiki/Ambulance) to transport you from your home to the hospital.
 
 **Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `hospital in washington`
 

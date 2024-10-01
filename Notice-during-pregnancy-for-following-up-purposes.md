@@ -45,7 +45,11 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 # Rumors of countryside savage dogs:
 
-There is no fucken special food that can be eaten during pregnancy. Those women are considered [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women).
+* There is no fucken special food that can be eaten during pregnancy. Those women are considered [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women).
+
+* Peeing or pooping on the bed.
+
+* Wearing as whores too wide and torn clothes.
 
 ![What-to-eat-while-pregnant-1024x853-2](https://github.com/user-attachments/assets/d7f412d2-8d91-4331-a3b2-ba6a0c521a4a)
 

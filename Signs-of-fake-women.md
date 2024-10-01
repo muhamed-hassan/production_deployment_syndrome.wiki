@@ -1,5 +1,7 @@
 # The signs of bad women AKA whores for pubs not good for marriage: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
 
+* She always show negative [body language](https://en.wikipedia.org/wiki/Body_language)
+
 * Tight and torn clothes AKA showing off her body charms
 
 * Lustful voice tone because of being [sexually aroused](https://en.wikipedia.org/wiki/Sexual_arousal) and have no self control

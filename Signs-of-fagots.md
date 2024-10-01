@@ -1,5 +1,7 @@
 # Signs of fagots that belong to gangs and can not represent good men in marriage: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
 
+* He always show negative [body language](https://en.wikipedia.org/wiki/Body_language)
+
 * Tight and torn clothes
 
 * Lustful voice tone because of being [sexually aroused](https://en.wikipedia.org/wiki/Sexual_arousal) and have no self control

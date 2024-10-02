@@ -1,5 +1,7 @@
 * They do pee and poop in water
 
+* They are suffering from skin diseases
+
 ***
 ***
 

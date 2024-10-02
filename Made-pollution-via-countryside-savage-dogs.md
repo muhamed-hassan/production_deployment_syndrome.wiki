@@ -5,6 +5,12 @@
 ***
 ***
 
+![caribbeanpollution](https://github.com/user-attachments/assets/0e3af031-3a65-45a7-9ba1-a373c49eddbb)
+
+![ocean-pollution-23](https://github.com/user-attachments/assets/f97e0bd0-9609-4108-9e60-31b8f9baae03)
+
+![plastic-pollution-beach](https://github.com/user-attachments/assets/592985fd-149e-45e9-87dd-214c525fa9fa)
+
 ![CieKen-Women-Bandeau-Bandage-Bikini-Set-Push-Up-Brazilian](https://github.com/user-attachments/assets/01676c56-5202-4f44-97b8-07f56389974e)
 
 ![crowded beach cropped](https://github.com/user-attachments/assets/0619eef2-b113-4f0e-9fcf-5b0d6b17f09d)

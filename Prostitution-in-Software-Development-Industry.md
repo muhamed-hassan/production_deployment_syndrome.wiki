@@ -41,6 +41,7 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 * [Channel 18](https://www.youtube.com/@bigdata4756)
 * [Channel 19](https://www.youtube.com/@SharkTankEgypt)
 * [Channel 20](https://www.youtube.com/@Mukhtalif_Career)
+* [Channel 21](https://www.youtube.com/@ForeignKiDuniya)
 
 ### Playlists:
 * [Playlist 0](https://www.youtube.com/playlist?list=PLbJF4g421wqnghrrFErie3mGPTkfkBTTc)

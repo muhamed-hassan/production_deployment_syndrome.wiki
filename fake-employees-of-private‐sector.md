@@ -60,3 +60,23 @@
 ***
 
 # Spreading blessing all over the place by at least giving birth to 10 thugs:
+
+![leena-sweet-by-her-desk](https://github.com/user-attachments/assets/71386f50-e36a-4414-bd19-36c348e8ffc3)
+
+![naked-on-a-business-trip](https://github.com/user-attachments/assets/25b4f791-d6b1-4e7e-b3a4-e3328c97999d)
+
+![the-best-way-to-destress-at-work](https://github.com/user-attachments/assets/e3fb8c92-dafe-4bde-9b39-3104ea3c320e)
+
+![this-office-has-a-corporate-style-that-is](https://github.com/user-attachments/assets/fd248bb8-00bf-4230-ad6f-49e4aaf827b4)
+
+![tina-kay-keeps-her-coworker-on-a-short-leash](https://github.com/user-attachments/assets/ad69fca2-e144-4fea-8d2b-b719070054de)
+
+![1645191394_6-titis-org-p-nude-at-work-erotika-6](https://github.com/user-attachments/assets/217017eb-2305-406b-aee6-e354cae40e11)
+
+![4](https://github.com/user-attachments/assets/d6348a78-2017-4106-9858-ffeee3debb9f)
+
+![all-business](https://github.com/user-attachments/assets/7d388dba-b4fc-452c-911d-bccffdf2a7e7)
+
+![arianna-marie-is-all-business](https://github.com/user-attachments/assets/0579cd5b-c335-463b-8144-ca5966e64e51)
+
+![krissy-lynn](https://github.com/user-attachments/assets/74a6f678-e65e-4501-91d0-ab699e58757c)

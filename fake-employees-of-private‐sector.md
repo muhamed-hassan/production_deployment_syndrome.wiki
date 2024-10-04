@@ -26,3 +26,22 @@
 
 # Happy animals:
 
+![giphy-9](https://github.com/user-attachments/assets/c938b664-e392-4722-986f-c8f6f6793dc5)
+
+![giphy-10](https://github.com/user-attachments/assets/04dd800e-0ef3-4010-99cb-ba8a87c81842)
+
+![giphy-1](https://github.com/user-attachments/assets/365ff4f9-568c-49b5-a008-590ff81e0d19)
+
+![giphy-2](https://github.com/user-attachments/assets/fa48f99a-cd18-4229-aec6-4c719c2ea681)
+
+![giphy-3](https://github.com/user-attachments/assets/0e27f27f-2e03-4268-82b8-e76824992c54)
+
+![giphy-4](https://github.com/user-attachments/assets/919f0d20-b817-44ed-900e-f7210ba2ced3)
+
+![giphy-5](https://github.com/user-attachments/assets/595b72f2-3122-4cb9-a095-aee7c80678b3)
+
+![giphy-6](https://github.com/user-attachments/assets/b42261c4-8287-47c7-add1-f4077b4e0edf)
+
+![giphy-7](https://github.com/user-attachments/assets/6b6c9d60-002f-4c29-9217-cd8f6b6d2151)
+
+![giphy-8](https://github.com/user-attachments/assets/05f5219e-50fb-4772-a29f-9412e68d57d7)

@@ -1,3 +1,8 @@
+![Dating-A-Gold-Digger-1](https://github.com/user-attachments/assets/989c5dcc-1ed1-42fd-93c8-0f38e4041e97)
+
+***
+***
+
 # fake money distributed over the uneducated thugs:
 
 ![giphy-1](https://github.com/user-attachments/assets/4b6ade48-0439-4167-b95f-6dff94b3ae8a)

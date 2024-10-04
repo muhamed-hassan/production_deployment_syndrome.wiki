@@ -45,3 +45,18 @@
 ![giphy-7](https://github.com/user-attachments/assets/6b6c9d60-002f-4c29-9217-cd8f6b6d2151)
 
 ![giphy-8](https://github.com/user-attachments/assets/05f5219e-50fb-4772-a29f-9412e68d57d7)
+
+![giphy-15](https://github.com/user-attachments/assets/2504ae41-ea42-48eb-ad69-b959e1ae15d6)
+
+![giphy-11](https://github.com/user-attachments/assets/b0b06ecd-c280-4f5f-94d3-61c332689771)
+
+![giphy-12](https://github.com/user-attachments/assets/3bbf4d4e-bcc9-4334-b0d2-3de06a2e9ccf)
+
+![giphy-13](https://github.com/user-attachments/assets/790f8ea2-ff62-4346-a30f-284cf31380c9)
+
+![giphy-14](https://github.com/user-attachments/assets/59c8e479-27bf-499b-90b3-8d6a30c0a2b1)
+
+***
+***
+
+# Spreading blessing all over the place by at least giving birth to 10 thugs:

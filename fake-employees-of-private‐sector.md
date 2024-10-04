@@ -80,3 +80,12 @@
 ![arianna-marie-is-all-business](https://github.com/user-attachments/assets/0579cd5b-c335-463b-8144-ca5966e64e51)
 
 ![krissy-lynn](https://github.com/user-attachments/assets/74a6f678-e65e-4501-91d0-ab699e58757c)
+
+![FaOwWg8WIAEj8cS](https://github.com/user-attachments/assets/1cd5114f-0748-49ce-8544-db80d5db8f6b)
+
+![5aba1a67-c880-4857-800a-0e84c0a864a9](https://github.com/user-attachments/assets/5d25b4f2-9c7b-42ac-b5ea-793703c5749d)
+
+![81NISgzp--L _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/435c3b85-9c2c-41cb-a2e5-c11292fa763a)
+
+![BirthdayParty-GettyImages-1600792233-c2a961509556414f9f41b92b8471a551](https://github.com/user-attachments/assets/2ee94a9d-896d-4484-b05e-71cc70f8c8f9)
+

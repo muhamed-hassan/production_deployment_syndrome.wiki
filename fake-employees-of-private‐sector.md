@@ -31,6 +31,10 @@
 
 # Happy animals:
 
+![giph-0](https://github.com/user-attachments/assets/e7342876-b59d-41be-ab6a-fd2ea6282001)
+
+![200](https://github.com/user-attachments/assets/1df3aa14-a44e-4684-84c4-470ee433e47e)
+
 ![giphy-9](https://github.com/user-attachments/assets/c938b664-e392-4722-986f-c8f6f6793dc5)
 
 ![giphy-10](https://github.com/user-attachments/assets/04dd800e-0ef3-4010-99cb-ba8a87c81842)

@@ -1,3 +1,12 @@
+# Red flag level of [terrorism](https://en.wikipedia.org/wiki/Terrorism):
+
+![understanding-terrorism-in-pakistan-1696495054-8605](https://github.com/user-attachments/assets/d293cfef-31f2-44e9-bac3-a712f70e2ec3)
+
+![HR-team-chaos-ridiculous-amounts-of-paper](https://github.com/user-attachments/assets/f6db43b8-8ad3-401e-b71a-2ed0b36f7a45)
+
+***
+***
+
 ![Dating-A-Gold-Digger-1](https://github.com/user-attachments/assets/989c5dcc-1ed1-42fd-93c8-0f38e4041e97)
 
 ***

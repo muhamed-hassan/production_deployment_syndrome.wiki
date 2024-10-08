@@ -56,6 +56,8 @@ Examples of those patients can be found in colleges where some topics of mathema
 ![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/bda2670c-1c6d-40f7-b315-48f4580bf312)
 ![giphy (2)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/8b624266-6c9a-456d-86fd-ab67e6d997d1)
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/1e22cd2b-0c75-444c-af99-50464aa164ad)
+![giphy-1](https://github.com/user-attachments/assets/53a62847-801d-4cf0-ad7c-f9d6a74df690)
+![giphy-2](https://github.com/user-attachments/assets/9cace0a0-c38e-48bf-8ca2-ce8f0d4b12a1)
 
 ***
 

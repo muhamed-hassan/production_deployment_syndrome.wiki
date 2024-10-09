@@ -38,8 +38,8 @@
 ***
 ***
 
-# Happy animals:
-
+# Happy animals AKA positive energy attitude 😚 🥳 🤡 😻:
+ 
 ![giph-0](https://github.com/user-attachments/assets/e7342876-b59d-41be-ab6a-fd2ea6282001)
 
 ![200](https://github.com/user-attachments/assets/1df3aa14-a44e-4684-84c4-470ee433e47e)

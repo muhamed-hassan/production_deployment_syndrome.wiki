@@ -99,5 +99,6 @@ It has the [symptoms](https://en.wikipedia.org/wiki/Signs_and_symptoms) of [fago
 
 ![maxresdefault](https://github.com/user-attachments/assets/a02d3ff7-fd1f-4057-b183-7b9c96577faa)
 
-![img_55841](https://github.com/user-attachments/assets/b5d94762-f4ca-4eaa-9026-fd625356f97a)
+![375676730-b5d94762-f4ca-4eaa-9026-fd625356f97a](https://github.com/user-attachments/assets/5431f32b-7ee7-46f7-92da-b8712e8ba4c1)
+
 

@@ -93,3 +93,8 @@ It has the [symptoms](https://en.wikipedia.org/wiki/Signs_and_symptoms) of [fago
 
 ![signs-of-high-iq](https://github.com/user-attachments/assets/c4269231-120b-4983-aaea-2bc43f6a2449)
 
+![61XmJKqBDyL](https://github.com/user-attachments/assets/07948c3f-e2ed-42d7-8b10-41f7c0206195)
+
+![71AxEf4ikVL](https://github.com/user-attachments/assets/fa83110e-b6bb-4db1-aeb0-1e02f5778afc)
+
+![maxresdefault](https://github.com/user-attachments/assets/a02d3ff7-fd1f-4057-b183-7b9c96577faa)

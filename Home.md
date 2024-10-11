@@ -81,7 +81,7 @@ You can identify rabbles with this syndrome. Sometimes they claim the can contro
 
 ***
 
-**`Scientist 🤓 term`** is a definition of an uneducated-sorcerer-whore.
+[**`Scientist 🤓 term`**](https://youtu.be/aVps7M4DH4s) is a definition of an uneducated-sorcerer-whore.
 
 In reality, it is called an [employee](https://simple.wikipedia.org/wiki/Employee) with a [PHD degree](https://en.wikipedia.org/wiki/Doctor_of_Philosophy) whether it works for a local [R&D](https://en.wikipedia.org/wiki/Research_and_development) centers OR for a [UN](https://en.wikipedia.org/wiki/United_Nations) [R&D](https://en.wikipedia.org/wiki/Research_and_development) centers. This employee is re-using the science which is specialized in it, NOT doing inventions 🤪 🤡 as savage-barbarians do.
 

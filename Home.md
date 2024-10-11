@@ -98,3 +98,6 @@ It has the [symptoms](https://en.wikipedia.org/wiki/Signs_and_symptoms) of [fago
 ![71AxEf4ikVL](https://github.com/user-attachments/assets/fa83110e-b6bb-4db1-aeb0-1e02f5778afc)
 
 ![maxresdefault](https://github.com/user-attachments/assets/a02d3ff7-fd1f-4057-b183-7b9c96577faa)
+
+![img_55841](https://github.com/user-attachments/assets/b5d94762-f4ca-4eaa-9026-fd625356f97a)
+

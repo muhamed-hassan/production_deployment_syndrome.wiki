@@ -81,6 +81,7 @@
 ![222958782-918dd308-de42-43a9-9fa1-869c4ae03322](https://user-images.githubusercontent.com/17825804/224652035-3c91b0a8-774d-4c29-94cb-aa8840e4b6cd.jpg)
 ![1679596511426](https://user-images.githubusercontent.com/17825804/227704224-200c6536-49e2-47ef-8481-8255538f76c4.jpg)
 ![asset-technology-group-office](https://user-images.githubusercontent.com/17825804/227704337-1da996db-e720-444f-8347-b8526c612fc2.jpg)
+![1702666649350](https://github.com/user-attachments/assets/f9f3cae5-bf5d-484d-a65f-03d346d7b551)
 
 ***
 

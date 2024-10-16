@@ -27,6 +27,8 @@ More [education](https://en.wikipedia.org/wiki/Education) will not affect that m
 
 ***
 
+**`Life wisdom:`** الخول للشرموطة و الشرموطة للخول - The whore get married to a gay and the gay marry a whore. [Proven life facts over history]
+
 ### **Legal marriage** ✅
 
 As a mature male be aware of [whores ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) to be able to choose a good wife.

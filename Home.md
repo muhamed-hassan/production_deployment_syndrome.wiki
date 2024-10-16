@@ -40,6 +40,8 @@ Saying right and wrong at the same time represents a critical mental disorder wh
 
 Uncontacted uneducated isolated nomadic people considered terrorists without citizenship if they couldn't integrate into a country under the umbrella of a government AKA abiding by its law and order.
 
+علية القوم] تطلق على مجموعات البلطجية الحثالة ولاد المتناكة المعرصين حيث أنهم يعتقدون أنهم فوق البشر لمجرد تملكهم لنقود مزورة لا قيمة لها].
+
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/88e9c493-fa73-42d7-be6d-314910f6bc48)
 
 ***

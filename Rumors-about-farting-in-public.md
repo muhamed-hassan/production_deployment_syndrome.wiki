@@ -1,4 +1,4 @@
-# Countryside savage dogs invented a disease called a malfunctioning in [colon](https://en.wikipedia.org/wiki/Large_intestine) that causes a sudden farting 💨 anywhere and anytime 🏳️‍🌈 💩 🤡. Besides eating from trash causes farting as well.
+# Countryside savage dogs invented a disease called a malfunctioning in [colon](https://en.wikipedia.org/wiki/Large_intestine) that causes a sudden farting 💨 anywhere and anytime 🏳️‍🌈 💩 🤡. Besides eating from trash causes farting as homeless do.
 
 ***
 ***

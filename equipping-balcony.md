@@ -9,6 +9,13 @@
 ***
 ***
 
+# Clothes pins:
+
+![71smZFb1gFL _AC_SL1500_](https://github.com/user-attachments/assets/bf2f7c63-12a4-4fb7-9d98-a18657cb3192)
+
+***
+***
+
 # Laundry basket:
 
 ![71UVo+JhkkL _AC_SL1500_](https://github.com/user-attachments/assets/62ff2105-edc3-4213-a63e-873f5d93ed68)

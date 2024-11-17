@@ -18,7 +18,7 @@
 
 * Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
 
-* After that **first hour**, start using the aforementioned recipe as it is by **adding 1 more hour**, so both vegetables and the kind of meat you added can be cooked well
+* After that **first hour**, start using the aforementioned recipe as it is by **adding its expected time of cooking**, so both vegetables and the kind of meat you added can be cooked well
 
 **`Hint:`** This modification is not applicable with ground-meat
 
@@ -50,7 +50,7 @@
 
 * Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
 
-* After that **first hour**, start using the aforementioned recipe as it is by **adding 1 more hour**, so both vegetables and the kind of meat you added can be cooked well
+* After that **first hour**, start using the aforementioned recipe as it is by **adding its expected time of cooking**, so both vegetables and the kind of meat you added can be cooked well
 
 **`Hint:`** This modification is not applicable with ground-meat
 
@@ -80,7 +80,7 @@
 
 * Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
 
-* After that **first hour**, start using the aforementioned recipe as it is by **adding 1 more hour**, so both vegetables and the kind of meat you added can be cooked well
+* After that **first hour**, start using the aforementioned recipe as it is by **adding its expected time of cooking**, so both vegetables and the kind of meat you added can be cooked well
 
 **`Hint:`** This modification is not applicable with ground-meat
 
@@ -107,7 +107,7 @@
 
 * Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
 
-* After that **first hour**, start using the aforementioned recipe as it is by **adding 1 more hour**, so both vegetables and the kind of meat you added can be cooked well
+* After that **first hour**, start using the aforementioned recipe as it is by **adding its expected time of cooking**, so both vegetables and the kind of meat you added can be cooked well
 
 **`Hint:`** This modification is not applicable with ground-meat
 
@@ -136,7 +136,7 @@
 
 * Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
 
-* After that **first hour**, start using the aforementioned recipe as it is by **adding 1 more hour**, so both vegetables and the kind of meat you added can be cooked well
+* After that **first hour**, start using the aforementioned recipe as it is by **adding its expected time of cooking**, so both vegetables and the kind of meat you added can be cooked well
 
 **`Hint:`** This modification is not applicable with ground-meat
 

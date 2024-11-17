@@ -42,6 +42,14 @@ The `next state` is preparing the meal via [kitchen](https://en.wikipedia.org/wi
 
 The `next state` is using fire 🔥 through [gas-stove](https://en.wikipedia.org/wiki/Gas_stove) to cook the meal properly.
 
+# Family class:
+
+![13201598_HGV1F0U50S_STP_def](https://github.com/user-attachments/assets/bf72059b-6ca5-4ef0-9d0d-5ff97949f148)
+
+![ferre-f9s60gf-in-90cm-gas-range-cooker-with-double-turbo-fan-6-burner1-wok](https://github.com/user-attachments/assets/e84f51b5-30c3-4377-a086-781f6f120085)
+
+# Individual class:
+
 ***
 ***
 ***

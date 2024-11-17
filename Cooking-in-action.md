@@ -50,6 +50,8 @@ The `next state` is using fire 🔥 through [gas-stove](https://en.wikipedia.org
 
 # Individual class [3 burners capacity]:
 
+![techimpex-mariner-stainless-steel-gas-stove-deluxe-3-burners](https://github.com/user-attachments/assets/002dde10-2f0e-4dd4-bde7-452e158d9436)
+
 ***
 ***
 ***

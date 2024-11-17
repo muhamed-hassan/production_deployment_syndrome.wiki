@@ -14,6 +14,14 @@
 
 ![how-to-cut-zucchini-6](https://github.com/user-attachments/assets/d662ffdf-275e-4852-880a-9c21c64ae835)
 
+### You can make this recipe non vegan one as well if you would like:
+
+* Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
+
+* After that **first hour**, start using the aforementioned recipe as it is by **adding 1 more hour**, so both vegetables and the kind of meat you added can be cooked well
+
+**`Hint:`** This modification is not applicable with ground-meat
+
 ***
 ***
 
@@ -38,6 +46,14 @@
 
 ![teeba okra_1597057952](https://github.com/user-attachments/assets/9f95ebd8-51b6-47a2-a18e-01eb4caefa23)
 
+### You can make this recipe non vegan one as well if you would like:
+
+* Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
+
+* After that **first hour**, start using the aforementioned recipe as it is by **adding 1 more hour**, so both vegetables and the kind of meat you added can be cooked well
+
+**`Hint:`** This modification is not applicable with ground-meat
+
 ***
 ***
 
@@ -60,6 +76,14 @@
 
 ![20230905SEA-HowtocutCarrots-AmandaSuarez-13-daceee52f21f4647ac2c018b07d11491](https://github.com/user-attachments/assets/d1ffaadc-5d66-4d94-a27c-4c9ac8ecb654)
 
+### You can make this recipe non vegan one as well if you would like:
+
+* Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
+
+* After that **first hour**, start using the aforementioned recipe as it is by **adding 1 more hour**, so both vegetables and the kind of meat you added can be cooked well
+
+**`Hint:`** This modification is not applicable with ground-meat
+
 ***
 ***
 
@@ -78,6 +102,14 @@
 * Can be eaten with rice
 
 ![green-beans-isolated-on-white-260nw-1891962994](https://github.com/user-attachments/assets/85a2d2a8-5c20-4e31-9770-e710957ab9bd)
+
+### You can make this recipe non vegan one as well if you would like:
+
+* Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
+
+* After that **first hour**, start using the aforementioned recipe as it is by **adding 1 more hour**, so both vegetables and the kind of meat you added can be cooked well
+
+**`Hint:`** This modification is not applicable with ground-meat
 
 ***
 ***
@@ -99,6 +131,14 @@
 ![cono-health-seeds-alubia-bean-alce-nero-200803-phk2051](https://github.com/user-attachments/assets/19eddadb-14cc-48ef-bf0f-a890af62adf3)
 
 ![phaseolus-vulgaris-kidney-beans](https://github.com/user-attachments/assets/6aeb98fc-27d1-46c8-8f09-994ab451f285)
+
+### You can make this recipe non vegan one as well if you would like:
+
+* Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
+
+* After that **first hour**, start using the aforementioned recipe as it is by **adding 1 more hour**, so both vegetables and the kind of meat you added can be cooked well
+
+**`Hint:`** This modification is not applicable with ground-meat
 
 ***
 ***

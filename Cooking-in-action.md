@@ -80,3 +80,12 @@ You should have the eating-tools during having your meal, like spoon, fork, and 
 ***
 
 [Suggested list of eatable fruits](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Suggested-fruites) during breakfast or dinner.
+
+***
+***
+
+# Samples of dining tables to eat on it unlike the countryside savage dogs who eat as animals on the floor:
+
+![91qR9-zF2cL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/efb55ab1-daaf-45c5-9fe0-cee5d8da4143)
+
+![danderyd-ingolf-table-and-4-chairs-pine-veneer-black-brown-black__0926681_pe789461_s5](https://github.com/user-attachments/assets/ab166946-d208-479d-a6e3-a692e09e54fa)

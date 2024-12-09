@@ -43,3 +43,6 @@
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/d6e94b12-56a1-446c-963d-2dba7aa4239f)
 
+![s-l1200](https://github.com/user-attachments/assets/a86da9a6-59fa-4726-bd7f-99b167e48fec)
+
+![331852__68877](https://github.com/user-attachments/assets/2c116c37-af20-4261-9ad4-4efe754a6e2a)

@@ -16,7 +16,7 @@
 
 # You can make this recipe non vegan one as well if you would like:
 
-Just prepare the ground-meat alone with the tomato sauce before being added to the pasta later. It shall take around **30 mins** on fire.
+Just prepare the [`ground-meat`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-meat's-recipe#special-case-that-applies-on-ground-meat-only) alone with the tomato sauce before being added to the pasta later. It shall take around **30 mins** on fire.
 
 ***
 ***

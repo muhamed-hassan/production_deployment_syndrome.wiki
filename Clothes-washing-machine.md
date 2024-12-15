@@ -1,1 +1,1 @@
-TODO
+# What is a [washing machine](https://en.wikipedia.org/wiki/Washing_machine)?

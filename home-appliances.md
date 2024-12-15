@@ -41,7 +41,7 @@ Just follow the instructions of the store. No need to memorize anything.
   - is equipped with:
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator)
     - [Gas Oven](https://en.wikipedia.org/wiki/Gas_stove) [5 burners capacity]
-    - [Clothes washing machine](https://en.wikipedia.org/wiki/Washing_machine)
+    - [Clothes washing machine](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Clothes-washing-machine)
     - [Kitchenware](https://en.wikipedia.org/wiki/Kitchenware) as [food processor](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/food-processors)
     - [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
     - [Eating table](https://en.wikipedia.org/wiki/Table_(furniture))

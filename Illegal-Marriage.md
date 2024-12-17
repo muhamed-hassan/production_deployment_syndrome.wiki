@@ -82,3 +82,8 @@ Successful ✅ marriage is marked with self-independence to [males ♂️](https
 ***
 
 # [Ignorance](https://en.wikipedia.org/wiki/Ignorance) [🤡 🙀](https://en.wikipedia.org/wiki/Joker_(character)) is a [terror phenomena](https://en.wikipedia.org/wiki/Terrorism) 💩 💣 ☠ which shall be eliminated upon identification via spreading [education](https://en.wikipedia.org/wiki/Education) 🏫 📚 🖊 [worldwide](https://en.wikipedia.org/wiki/Earth) 🌐 under the supervision of [Government](https://en.wikipedia.org/wiki/Government)s.
+
+***
+
+![8cd5c7d1de5df457039e9ca285512d98](https://github.com/user-attachments/assets/e6a4ffeb-117f-49e6-a86a-294bfeb70e6a)
+

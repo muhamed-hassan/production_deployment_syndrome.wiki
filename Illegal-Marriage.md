@@ -27,7 +27,7 @@ More [education](https://en.wikipedia.org/wiki/Education) will not affect that m
 
 ***
 
-**`Life wisdom:`** الخول للشرموطة و الشرموطة للخول - The whore get married to a gay and the gay marry a whore. [Proven life facts over history]
+**`Life wisdom:`** الخول للشرموطة و الشرموطة للخول 🏳️‍🌈 - 🏳️‍🌈 The whore get married to a gay and the gay marry a whore. [Proven life facts over history]
 
 ### **Legal marriage** ✅
 

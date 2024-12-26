@@ -68,8 +68,6 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 ![Maternity-dress-Philadelphia-0005-scaled](https://github.com/user-attachments/assets/14e8204d-7f32-48d7-abf9-58b46c4ceb53)
 
-![pnp05079_web](https://github.com/user-attachments/assets/4c1b6dde-1aef-4577-aa3c-bbf6f33b4805)
-
 ![Slide_1](https://github.com/user-attachments/assets/5d4e7db8-35a6-46db-b97b-c60833cc2a2d)
 
 ![l_20231-s3fl46z8-gxl-85-61-89-176_a](https://github.com/user-attachments/assets/5742cc1a-5fe0-4419-8250-980be84b670e)

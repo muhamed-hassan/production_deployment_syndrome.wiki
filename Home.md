@@ -89,6 +89,12 @@ In reality, it is called an [employee](https://simple.wikipedia.org/wiki/Employe
 
 It has the [symptoms](https://en.wikipedia.org/wiki/Signs_and_symptoms) of [fagots](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) or [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women), if **employee term** is not recognized inside its brain. So you can find it lacks the proper communication skills.
 
+[Eng. prefix_syndrome]. It's a short for a mother fucker [psychopath introvert engineer 🤪 🤡](https://en.wikipedia.org/wiki/Psychopathy).
+
+[Dr. prefix_syndrome]. It's a short for a mother fucker [psychopath introvert non-sense PHD holder 🤪 🤡](https://en.wikipedia.org/wiki/Psychopathy), while it should be called "Professor". For your information, in English, Dr. is a short for a [doctor](https://en.wikipedia.org/wiki/Physician) not a [professor](https://en.wikipedia.org/wiki/Professor).
+
+**`Real people 💪 🧠 ✅ 💯 🌍`** not fictional characters 💩 use **the name of a person directly** without prefixing its name with non-sense titles, because it's considered a communication issue 💩 that results a [hatred](https://en.wikipedia.org/wiki/Hatred) between people during communication.
+
 ![imposter-syndrome-5089237-Final](https://github.com/user-attachments/assets/66954fba-a8d2-426a-821e-88f8646d1db7)
 
 ![introvert+meaning](https://github.com/user-attachments/assets/b28e73f8-f5b7-4f27-9059-eb1b2107fa0d)

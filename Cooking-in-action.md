@@ -78,6 +78,8 @@ You should have the eating-tools during having your meal, like spoon, fork, and 
 
 After mastering the basic level of cooking, you can level yourself up a bit in cooking by adding more complexity to the recipes. Try the traditional recipes at your home country or another one for instance.
 
+[List of world cuisines](https://en.wikipedia.org/wiki/List_of_cuisines)
+
 ***
 ***
 

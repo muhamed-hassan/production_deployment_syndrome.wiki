@@ -76,6 +76,8 @@ Avoid [livestock feed ☠ 💩 ❌](https://github.com/muhamed-hassan/production
 
 You should have the eating-tools during having your meal, like spoon, fork, and knife. Wash your hands well before and after having your meal to avoid being a countryside savage dog using running clean water and soap.
 
+After mastering the basic level of cooking, you can level yourself up a bit in cooking by adding more complexity to the recipes. Try the traditional recipes at your home country or another one for instance.
+
 ***
 ***
 

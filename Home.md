@@ -97,6 +97,8 @@ It has the [symptoms](https://en.wikipedia.org/wiki/Signs_and_symptoms) of [fago
 
 **`Real people 💪 🧠 ✅ 💯 🌍`** not fictional characters 💩 use **the name of a person directly** without prefixing its name with non-sense titles, because it's considered a communication issue 💩 that results a [hatred](https://en.wikipedia.org/wiki/Hatred) between people during communication.
 
+![engproc-59-00205](https://github.com/user-attachments/assets/ac8722c7-8230-443d-8c67-00805b955310)
+
 ![imposter-syndrome-5089237-Final](https://github.com/user-attachments/assets/66954fba-a8d2-426a-821e-88f8646d1db7)
 
 ![introvert+meaning](https://github.com/user-attachments/assets/b28e73f8-f5b7-4f27-9059-eb1b2107fa0d)

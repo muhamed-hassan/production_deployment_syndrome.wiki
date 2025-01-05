@@ -93,6 +93,8 @@ It has the [symptoms](https://en.wikipedia.org/wiki/Signs_and_symptoms) of [fago
 
 **[Dr. -> name_prefix_syndrome]**. It's a short for a mother fucker [psychopath introvert non-sense PHD holder 🤪 🤡](https://en.wikipedia.org/wiki/Psychopathy), while it should be called "Professor". For your information, in English, Dr. is a short for a [doctor](https://en.wikipedia.org/wiki/Physician) not a [professor](https://en.wikipedia.org/wiki/Professor).
 
+**{ [Mr. -> name_prefix_syndrome], [Ms. -> name_prefix_syndrome], [Mrs. -> name_prefix_syndrome];**: To avoid being called by bad words 🤪 🤡 as it's mentioned HERE, you have to stop adding those prefixes before calling people, just use their name directly after graduation in **`work`**. However there is an exceptional case during interaction with relatives that makes you add another prefixes as uncle, aunt, grandfather, grandmother, ... etc.
+
 **`Real people 💪 🧠 ✅ 💯 🌍`** not fictional characters 💩 use **the name of a person directly** without prefixing its name with non-sense titles, because it's considered a communication issue 💩 that results a [hatred](https://en.wikipedia.org/wiki/Hatred) between people during communication.
 
 ![imposter-syndrome-5089237-Final](https://github.com/user-attachments/assets/66954fba-a8d2-426a-821e-88f8646d1db7)

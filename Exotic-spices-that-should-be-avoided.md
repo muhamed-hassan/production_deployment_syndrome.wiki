@@ -26,4 +26,5 @@
 
 ![81pLAY-s5EL](https://github.com/user-attachments/assets/e14e4cb0-ce16-4b9a-8c6a-42137de0b1c9)
 
-![smokedpaprikas](https://github.com/user-attachments/assets/29f672d7-8ac4-42ac-8331-d39d15179d06)
+![smokedpaprikas](https://github.com/user-attachments/assets/4fb171fc-44fd-4389-a8fa-31b92dec74a2)
+

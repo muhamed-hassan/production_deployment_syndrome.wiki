@@ -79,6 +79,8 @@ Successful ✅ marriage is marked with self-independence to [males ♂️](https
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 21 ) And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.` [Sura Ar-Room - Aya 21]
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 33 ) But let them who find not [the means for] marriage abstain [from sexual relations] until Allah enriches them from His bounty. And those who seek a contract [for eventual emancipation] from among whom your right hands possess - then make a contract with them if you know there is within them goodness and give them from the wealth of Allah which He has given you. And do not compel your slave girls to prostitution, if they desire chastity, to seek [thereby] the temporary interests of worldly life. And if someone should compel them, then indeed, Allah is [to them], after their compulsion, Forgiving and Merciful.` [Sura An-Noor - Aya 33]
+
 ***
 
 # [Ignorance](https://en.wikipedia.org/wiki/Ignorance) [🤡 🙀](https://en.wikipedia.org/wiki/Joker_(character)) is a [terror phenomena](https://en.wikipedia.org/wiki/Terrorism) 💩 💣 ☠ which shall be eliminated upon identification via spreading [education](https://en.wikipedia.org/wiki/Education) 🏫 📚 🖊 [worldwide](https://en.wikipedia.org/wiki/Earth) 🌐 under the supervision of [Government](https://en.wikipedia.org/wiki/Government)s.

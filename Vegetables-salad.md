@@ -33,5 +33,7 @@ Salt, and cumin
 
 ![Diced_tomatoes](https://github.com/user-attachments/assets/d56ee7b8-d643-4fd9-8ff7-147d91932aba)
 
+![photo](https://github.com/user-attachments/assets/0ff147fd-9b6b-41ca-b253-f06e45428706)
+
 ![CPK](https://github.com/user-attachments/assets/e48ed555-a21c-437c-8112-c3488e9ff26d)
 

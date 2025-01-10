@@ -26,3 +26,12 @@ Salt, and cumin
 
 ***
 ***
+
+![355806870-d1ffaadc-5d66-4d94-a27c-4c9ac8ecb654](https://github.com/user-attachments/assets/d5e43a02-2577-4025-844e-2a968df11d71)
+
+![cucumber2_1500x](https://github.com/user-attachments/assets/defb05d6-5ebb-4240-bec5-ab3d7c61f3ab)
+
+![Diced_tomatoes](https://github.com/user-attachments/assets/d56ee7b8-d643-4fd9-8ff7-147d91932aba)
+
+![CPK](https://github.com/user-attachments/assets/e48ed555-a21c-437c-8112-c3488e9ff26d)
+

@@ -20,3 +20,9 @@ Salt, and cumin
 ***
 ***
 
+![308469400_771449633934582_3099246510845128992_n](https://github.com/user-attachments/assets/baadc0bc-4783-426d-9540-1934fd86f4b8)
+
+![voerda-vegetable-knife-black__0710385_pe727513_s5](https://github.com/user-attachments/assets/600a7c3a-c662-402a-a604-18fd0ce36916)
+
+***
+***

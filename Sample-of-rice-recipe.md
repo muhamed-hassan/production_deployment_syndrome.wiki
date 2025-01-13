@@ -14,3 +14,7 @@
 ![eb01f0b2-35e5-45e6-8705-1c83cf64ef20_1482198316](https://github.com/user-attachments/assets/94700f06-f7e7-49ec-99cf-56b5410aa35e)
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
+
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)

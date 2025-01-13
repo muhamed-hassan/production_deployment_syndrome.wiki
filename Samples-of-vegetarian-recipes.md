@@ -10,7 +10,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - water
 
-* Can be eaten with rice
+* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe)
 
 ![how-to-cut-zucchini-6](https://github.com/user-attachments/assets/d662ffdf-275e-4852-880a-9c21c64ae835)
 
@@ -44,7 +44,7 @@
 * Finalization:
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
 
-* Can be eaten with rice or bread
+* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) or bread
 
 ![fried-okra-32](https://github.com/user-attachments/assets/f2eb1eb6-d13b-4b7a-809d-30d8ae690e57)
 
@@ -78,7 +78,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - water
 
-* Can be eaten with rice
+* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe)
 
 ![download](https://github.com/user-attachments/assets/aa3d0393-15a2-4fbb-a164-925db528188c)
 
@@ -111,7 +111,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - water
 
-* Can be eaten with rice
+* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe)
 
 ![green-beans-isolated-on-white-260nw-1891962994](https://github.com/user-attachments/assets/85a2d2a8-5c20-4e31-9770-e710957ab9bd)
 
@@ -142,7 +142,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - water
 
-* Can be eaten with rice
+* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe)
 
 ![cono-health-seeds-alubia-bean-alce-nero-200803-phk2051](https://github.com/user-attachments/assets/19eddadb-14cc-48ef-bf0f-a890af62adf3)
 

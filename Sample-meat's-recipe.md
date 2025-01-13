@@ -20,7 +20,7 @@
 * Finalization:
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
 
-* You can use either bread or rice beside this main-dish
+* You can use either bread or [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) beside this main-dish
 
 ***
 

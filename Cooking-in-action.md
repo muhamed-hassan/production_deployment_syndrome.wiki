@@ -94,6 +94,10 @@ After mastering the basic level of cooking, you can level yourself up a bit in c
 
 # Samples of dining tables to eat on it unlike the countryside savage dogs who eat as animals on the floor:
 
-![91qR9-zF2cL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/efb55ab1-daaf-45c5-9fe0-cee5d8da4143)
+It's recommended to cover the dinning table using the **`tablecloth`**. Note that it's washable to keep the table itself clean.
+
+![broeggan-tablecloth-dot-pattern-white-yellow__1290525_ph196749_s5](https://github.com/user-attachments/assets/cc64a5ca-1f67-493f-ac07-c2da73d78fd3)
+
+![cotton-square-tablecloth-black-white-1_25733ed7-94f5-45c7-93fa-d89594609679_1200x](https://github.com/user-attachments/assets/1f8fbc71-6ae5-475c-834d-d44f04721b22)
 
 ![danderyd-ingolf-table-and-4-chairs-pine-veneer-black-brown-black__0926681_pe789461_s5](https://github.com/user-attachments/assets/ab166946-d208-479d-a6e3-a692e09e54fa)

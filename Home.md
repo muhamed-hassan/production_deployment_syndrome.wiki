@@ -75,7 +75,7 @@ Examples of those patients can be found in colleges where some topics of mathema
 
 # `loud-voice-syndrome` || [`متلازمة-هوس-السيطرة-الوهمية-بالأخرين` || `fake-control-obsession-syndrome-of-others`](https://www.youtube.com/watch?v=9A4_GnALZd4): 
 
-### متلازمة - الفلاحين - الرعاع - الغجر - أحفاد الزنا - مجهولى النسب - القوادين - عديمى المأوى - الكفرة - الفجرة - المثليين
+### متلازمة - الفلاحين - الرعاع - الغجر - أحفاد الزنا - مجهولى النسب - السرسجية - القوادين - عديمى المأوى - الكفرة - الفجرة - المثليين
 
 It occurs to patients (uneducated-tribes) who are porn in countryside-uncivilized-villages which can be called people from prostitution-families as well.
 

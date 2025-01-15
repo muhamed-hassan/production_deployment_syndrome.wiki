@@ -30,7 +30,7 @@ There is no capacity planning per department. Because there is an **over-capacit
 
 The **fuck-process** of old-people is in-progress globally because of their procrastination and laziness.
 
-متلازمة-أصحاب-البلد (متلازمة أسياد البلد زى العربجية اللى بحمار فى الشارع) => الحرامية اللى قاعدين بلطجة فى أراضى الدولة وضع-يد بدون الشكل القانونى عالمياً وهو حق الإنتفاع عن طريق تملك وحدة سكنية كاملة بالمرافق من الدولة بالحجز منها وليس الإستيلاء عليها بالبلطجة كقبائل رجال الأعمال البدوية
+متلازمة-أصحاب-البلد (متلازمة أسياد البلد زى العربجية اللى بحمار فى الشارع) => الحرامية اللى قاعدين بلطجة فى أراضى الدولة وضع-يد بدون الشكل القانونى عالمياً وهو [حق الإنتفاع عن طريق تملك وحدة سكنية كاملة بالمرافق من الدولة بالحجز منها](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) وليس الإستيلاء عليها بالبلطجة كقبائل رجال الأعمال البدوية
 
 [**Country-owners-syndrome**](https://github.com/muhamed-hassan/self-care/wiki/Life-Advice#warning--) AKA the [business-owners-nomadic-tribes-thugs](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) who stole the country's lands without using their right in getting a flat with utilities via buying from the government not stealing.
 

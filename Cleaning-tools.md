@@ -52,3 +52,11 @@
 ## Automated Version:
 
 ![61XQN-wYAWL _AC_SL1500_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/7e9b316d-b53f-4c22-a3c9-3bf303f307ff)
+
+***
+***
+
+# Washable cleaning rags (cotton ones):
+
+![81maN4B+0GS](https://github.com/user-attachments/assets/f8541ab7-cfe9-4987-a049-8441c9640a05)
+

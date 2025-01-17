@@ -14,6 +14,12 @@ To know yourself well, it's not a shame to read. Check this guide about [puberty
 
 ![snow_white_by_dim_draws_de67qfr-fullview](https://github.com/user-attachments/assets/380a4dcf-99e6-446f-842a-84f3dc2049fe)
 
+![giphy](https://github.com/user-attachments/assets/3def402b-d1c1-4010-9591-dc31f8988036)
+
+![giphy-1](https://github.com/user-attachments/assets/e3967728-5ddb-425e-8e37-52a94f7360b4)
+
+![giphy-2](https://github.com/user-attachments/assets/ba7d72b2-e935-4ad2-a91d-862a3daaa098)
+
 ***
 ***
 

@@ -1,0 +1,1 @@
+# What is a [disk rack drainer](https://en.wikipedia.org/wiki/Dish_drying_cabinet)?

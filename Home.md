@@ -89,7 +89,7 @@ You can identify rabbles with this syndrome. Sometimes they claim the can contro
 
 In reality, it is called an [employee](https://simple.wikipedia.org/wiki/Employee) with a [PHD degree](https://en.wikipedia.org/wiki/Doctor_of_Philosophy) whether it works for a local [R&D](https://en.wikipedia.org/wiki/Research_and_development) centers OR for a [UN](https://en.wikipedia.org/wiki/United_Nations) [R&D](https://en.wikipedia.org/wiki/Research_and_development) centers. This employee is re-using the science which is specialized in it, NOT doing inventions 🤪 🤡 as savage-barbarians do.
 
-It has the [symptoms](https://en.wikipedia.org/wiki/Signs_and_symptoms) of [fagots](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) or [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women), if **employee term** is not recognized inside its brain. So you can find it lacks the proper communication skills.
+It has the [symptoms](https://en.wikipedia.org/wiki/Signs_and_symptoms) of [fagots](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) or [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women), if **employee term** is not recognized inside its [brain](https://youtu.be/tuSbQ8osGPc?si=ZULLXRWdv-ZfWmUa). So you can find it lacks the proper communication skills.
 
 **[Eng. -> name_prefix_syndrome]**. It's a short for a mother fucker [psychopath introvert engineer 🤪 🤡](https://en.wikipedia.org/wiki/Psychopathy).
 

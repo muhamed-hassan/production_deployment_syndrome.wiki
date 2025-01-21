@@ -28,8 +28,8 @@ Just follow the instructions of the store. No need to memorize anything.
 ***
 
 * Room 1 [Personal room ([wife](https://en.wikipedia.org/wiki/Female) ♀️ and [husband](https://en.wikipedia.org/wiki/Male) ♂️)] 
-  - [Bed 🛏](https://en.wikipedia.org/wiki/Bed) and [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
-    - [Bed preparation](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bed-preparation)
+  - [Bed 🛏](https://en.wikipedia.org/wiki/Bed) and [cupboard](https://en.wikipedia.org/wiki/Cupboard)
+    - [room preparation](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bed-preparation)
   - [Alarm clock ⏰](https://en.wikipedia.org/wiki/Alarm_clock)
 * Room 2
   - is empty and get equipped upon need AKA having kids 👶

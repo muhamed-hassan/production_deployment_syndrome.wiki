@@ -231,6 +231,8 @@
 
 ![579756534054](https://github.com/user-attachments/assets/b286b1da-ca43-474f-bd76-ab53f3b1d526)
 
+![y-shaped-peeler](https://github.com/user-attachments/assets/6afcefe9-0446-447b-bade-70f6f6fd9b37)
+
 ![48a5c524b9df43b1818f747fe52a1f3f-Optimal](https://github.com/user-attachments/assets/e1a0d550-0cf1-45d3-951d-d6f72ab70f28)
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)

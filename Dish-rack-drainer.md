@@ -15,4 +15,14 @@
 ***
 ***
 
-# (OPTIONAL) - you might need kitchen towels to dry what you had washed instead of letting them dry by time using the rack-drainer:
+# `(OPTIONAL)` - you might need kitchen towels to dry what you had washed instead of letting them dry by time using the rack-drainer:
+
+![1681165873463](https://github.com/user-attachments/assets/10f5784a-592b-42fc-8584-fc15dd0887a0)
+
+![essential-dish-towel-group-yarn-dyed-HNY 500 75 040](https://github.com/user-attachments/assets/56a7f018-0568-4890-b8a7-5a76a7d76773)
+
+![French-Linen-Kitchen-Towel-set-2](https://github.com/user-attachments/assets/e91c6242-6078-4214-8eb1-eddbbe9ab9b7)
+
+![MEEMAtowelsquare2_1](https://github.com/user-attachments/assets/d3c17ac7-5661-481e-b1ca-bd0db25abcc0)
+
+![NC_CC007149-001-2-1200x1200-bd93c0f](https://github.com/user-attachments/assets/38f34200-6e7b-4223-af85-b506c62644a8)

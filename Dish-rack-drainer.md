@@ -11,3 +11,8 @@
 ![81C73EJlzxL _AC_SL1500_](https://github.com/user-attachments/assets/ead955bb-92ce-46fc-9fb5-60b8562145e4)
 
 ![81GdQAF7J6L _AC_SL1500_](https://github.com/user-attachments/assets/1b6b1b14-8de6-440c-a918-570de97ff724)
+
+***
+***
+
+# (OPTIONAL) - you might need kitchen towels to dry what you had washed instead of letting them dry by time using the rack-drainer:

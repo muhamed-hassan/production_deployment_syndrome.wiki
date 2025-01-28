@@ -6,7 +6,7 @@
 
 * Lustful voice tone because of being [sexually aroused](https://en.wikipedia.org/wiki/Sexual_arousal) and have no self control
 
-* Her hair is not well tied up using something as clips for that if she doesn't wear a veil
+* Her hair is not well tied up like gorillas
 
 * She has a bad smell as:
   - farting in public, 

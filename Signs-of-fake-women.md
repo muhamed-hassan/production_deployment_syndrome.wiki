@@ -20,7 +20,7 @@
 
 * Do not cover her arm fully with proper clothes
 
-* Wearing repulsive head coverings as nomadic barbarian head veil, [niqab](https://en.wikipedia.org/wiki/Niq%C4%81b), khimar, african turban head wrap, and ..., etc
+* Wearing repulsive head coverings as nomadic barbarian head veil, [niqab](https://en.wikipedia.org/wiki/Niq%C4%81b), khimar, african turban head wrap, and ... etc
 
 * She cut her hair
 

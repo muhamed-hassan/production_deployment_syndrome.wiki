@@ -20,7 +20,7 @@
 
 * Do not cover her arm fully with proper clothes
 
-* Wearing repulsive head coverings
+* Wearing repulsive head coverings as nomadic barbarian head veil, [niqab](https://en.wikipedia.org/wiki/Niq%C4%81b), and khimar
 
 * She cut her hair
 

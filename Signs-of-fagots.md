@@ -21,6 +21,8 @@
 
 * Wearing jewelry as earrings and rings
 
+* Wearing repulsive head coverings as nomadic barbarian indian turban, arabic shemagh, and ... etc
+
 * Has [signs of thugs](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries)
 
 * He has a brain malfunctioning as:

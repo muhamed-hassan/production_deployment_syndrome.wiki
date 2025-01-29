@@ -3,7 +3,7 @@
 ***
 ***
 
-# WARNING: 🛡 [Those medicines shall not be sold to anyone except a legally married woman who can prove that with her papers or for her husband in the same way, to reduce the crimes of adultery and illegitimate children]
+# `WARNING: 🛡` [Those medicines shall not be sold to anyone except a legally married woman who can prove that with her papers or for her husband in the same way, to reduce the crimes of adultery and illegitimate children]
 
 # Samples of such medicines on the planet:
 

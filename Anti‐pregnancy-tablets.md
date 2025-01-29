@@ -3,4 +3,14 @@
 ***
 ***
 
+# WARNING: 🛡 [Those medicines shall not be sold to anyone except a legally married woman who can prove that with her papers or for her husband in the same way, to reduce the crimes of adultery and illegitimate children]
+
 # Samples of such medicines on the planet:
+
+![i-Pill-Daily-Pack-of-2](https://github.com/user-attachments/assets/266ed390-b918-40ce-ae8f-8a11483b390e)
+![m-contraceptive-tablet-offered-my-private-pharmacist-online-pharmacy](https://github.com/user-attachments/assets/6e652dee-ddfe-4c3c-9848-e12824ef9788)
+![09OTC-pill-pkfz-mediumSquareAt3X](https://github.com/user-attachments/assets/8a4c236d-3ced-4e75-9cea-a008b9123f5b)
+![156e09b3847f32a86fd10adaaaf794079e2eb52f](https://github.com/user-attachments/assets/f76d3876-b15d-4061-8779-45ef1e8f65be)
+
+***
+***

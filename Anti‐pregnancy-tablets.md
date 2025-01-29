@@ -14,3 +14,5 @@
 
 ***
 ***
+
+# Natural intrauterine fertilization that means putting the sperms into the vagina through the pennis:

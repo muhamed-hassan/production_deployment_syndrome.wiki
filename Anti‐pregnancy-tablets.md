@@ -16,3 +16,5 @@
 ***
 
 # Natural intrauterine fertilization that means putting the sperms into the vagina through the pennis:
+
+![41585_2021_530_Fig1_HTML](https://github.com/user-attachments/assets/721772da-c143-4a7d-829b-9b5080b027ed)

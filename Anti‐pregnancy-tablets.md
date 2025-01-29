@@ -17,4 +17,8 @@
 
 # Natural intrauterine fertilization that means putting the sperms if produced into the vagina that might find produced eggs through the pennis to create the zygote if both sperms and eggs exist:
 
+![reproductive_health2](https://github.com/user-attachments/assets/a18f232a-3545-430c-b53c-e54c92325c2d)
+
+![xxxxxxxxx5555_](https://github.com/user-attachments/assets/c546afdc-d264-4688-94d4-5632938ef272)
+
 ![41585_2021_530_Fig1_HTML](https://github.com/user-attachments/assets/721772da-c143-4a7d-829b-9b5080b027ed)

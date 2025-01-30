@@ -19,3 +19,12 @@
 ![a-eating-out-of-trash-can](https://github.com/user-attachments/assets/fb542b20-502e-4c8b-b774-297d8a93de71)
 
 ![eating_trash_by_jadedphotographer_dhdxsqs-fullview](https://github.com/user-attachments/assets/1851bbd1-7184-497d-ad83-330565b75c8d)
+
+***
+***
+
+# [Human digestive system](https://en.wikipedia.org/wiki/Human_digestive_system):
+
+![25668049_k2kc_4ufc_220217-scaled](https://github.com/user-attachments/assets/9fc19941-37b6-48aa-9241-94c0f8891833)
+
+# [Urinary system](https://en.wikipedia.org/wiki/Urinary_system):

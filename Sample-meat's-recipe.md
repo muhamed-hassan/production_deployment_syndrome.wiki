@@ -61,8 +61,6 @@ Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
 
 ***
 
-![81YUOXsS-uL _AC_SL1500_](https://github.com/user-attachments/assets/61597890-e6e2-49b5-a90c-4843bd96497a)
-
-![61vROa5f3UL _AC_SL1500_](https://github.com/user-attachments/assets/b149a5ae-0a77-41f7-9937-b140dacda467)
+![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
 
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)

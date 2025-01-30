@@ -15,7 +15,7 @@
 
 * Mix the ingredients well
 
-* Leave it for **2 hours at minimum** with observation on each hour
+* Leave it for **2 hours at minimum** with observation every 30 minutes till well cooked from your POV
 
 * Finalization:
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference

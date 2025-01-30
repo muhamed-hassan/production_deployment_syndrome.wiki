@@ -1,6 +1,6 @@
 Good taste came from well cleaning beside using fresh vegetables and [salt](https://en.wikipedia.org/wiki/Salt) + [black pepper](https://en.wikipedia.org/wiki/Black_pepper) ONLY and well cooking time. Do not be in rush while cooking. No need for fucken [inventions](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
-Minimum cooking time on fire is **2 hours** with observation, to disjoint the meat tissues well using proper degree of heat.
+Approximate cooking time on fire is **2 hours** with observation, to disjoint the meat tissues well using proper degree of heat.
 
 [**`Example`** on cooking any kind of the below meats.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-meat's-recipe)
 

@@ -3,7 +3,7 @@
 * Heat 🔥 the oven for **10 mins** before putting the tray
 
 * Ingredients (quantity is based on your preference):
-  - pieces of meat or the poultry 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on top of the tray after mixing them well with the ingredients 
+  - pieces of meat or poultry 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on top of the tray after mixing them well with the ingredients 
   - slices of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
   - slices of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **

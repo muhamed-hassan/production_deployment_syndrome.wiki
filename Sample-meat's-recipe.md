@@ -24,9 +24,9 @@
 
 ***
 
-### FYI/FYA: 
+### FYI / FYA: 
 
-Low heat in the oven can be translated as indirect source of heat because you're not putting the tray directly on the fire. So medium-heat is enough as 250 celsius-degree (482 fahrenheit-degrees).
+Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
 
 ***
 

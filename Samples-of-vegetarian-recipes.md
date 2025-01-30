@@ -10,7 +10,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - water
 
-* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe)
+* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) or bread
 
 ![how-to-cut-zucchini-6](https://github.com/user-attachments/assets/d662ffdf-275e-4852-880a-9c21c64ae835)
 
@@ -20,11 +20,11 @@
 
 ### You can make this recipe non vegan one as well if you would like:
 
-* Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
+* You need to cook [the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
-* After that **first hour**, start using the aforementioned recipe as it is by **adding its expected time of cooking**, so both vegetables and the kind of meat you added can be cooked well
+* After that **first hour**, start using the aforementioned recipe of cooking the zucchini as it is by **adding its expected time of cooking**, so they will be cooked well together
 
-**`Hint:`** This modification is not applicable with ground-meat
+**`Hint:`** This modification is not applicable on ground-meat
 
 ***
 ***
@@ -56,11 +56,11 @@
 
 ### You can make this recipe non vegan one as well if you would like:
 
-* Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
+* You need to cook [the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
-* After that **first hour**, start using the aforementioned recipe as it is by **adding its expected time of cooking**, so both vegetables and the kind of meat you added can be cooked well
+* After that **first hour**, start using the aforementioned recipe of cooking the okra as it is by **adding its expected time of cooking**, so they will be cooked well together
 
-**`Hint:`** This modification is not applicable with ground-meat
+**`Hint:`** This modification is not applicable on ground-meat
 
 ***
 ***
@@ -78,7 +78,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - water
 
-* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe)
+* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) or bread
 
 ![download](https://github.com/user-attachments/assets/aa3d0393-15a2-4fbb-a164-925db528188c)
 
@@ -90,11 +90,11 @@
 
 ### You can make this recipe non vegan one as well if you would like:
 
-* Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
+* You need to cook [the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
-* After that **first hour**, start using the aforementioned recipe as it is by **adding its expected time of cooking**, so both vegetables and the kind of meat you added can be cooked well
+* After that **first hour**, start using the aforementioned recipe of cooking the peas as it is by **adding its expected time of cooking**, so they will be cooked well together
 
-**`Hint:`** This modification is not applicable with ground-meat
+**`Hint:`** This modification is not applicable on ground-meat
 
 ***
 ***
@@ -111,7 +111,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - water
 
-* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe)
+* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) or bread
 
 ![green-beans-isolated-on-white-260nw-1891962994](https://github.com/user-attachments/assets/85a2d2a8-5c20-4e31-9770-e710957ab9bd)
 
@@ -121,11 +121,11 @@
 
 ### You can make this recipe non vegan one as well if you would like:
 
-* Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
+* You need to cook [the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
-* After that **first hour**, start using the aforementioned recipe as it is by **adding its expected time of cooking**, so both vegetables and the kind of meat you added can be cooked well
+* After that **first hour**, start using the aforementioned recipe of cooking the green beans as it is by **adding its expected time of cooking**, so they will be cooked well together
 
-**`Hint:`** This modification is not applicable with ground-meat
+**`Hint:`** This modification is not applicable on ground-meat
 
 ***
 ***
@@ -142,7 +142,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - water
 
-* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe)
+* Can be eaten with [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) or bread
 
 ![cono-health-seeds-alubia-bean-alce-nero-200803-phk2051](https://github.com/user-attachments/assets/19eddadb-14cc-48ef-bf0f-a890af62adf3)
 
@@ -154,11 +154,11 @@
 
 ### You can make this recipe non vegan one as well if you would like:
 
-* Just add the kind of [meat 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) you like into water, then boil it on high heat for `exactly` **1 hour**
+* You need to cook [the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
-* After that **first hour**, start using the aforementioned recipe as it is by **adding its expected time of cooking**, so both vegetables and the kind of meat you added can be cooked well
+* After that **first hour**, start using the aforementioned recipe of cooking the white beans as it is by **adding its expected time of cooking**, so they will be cooked well together
 
-**`Hint:`** This modification is not applicable with ground-meat
+**`Hint:`** This modification is not applicable on ground-meat
 
 ***
 ***

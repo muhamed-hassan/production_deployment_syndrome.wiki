@@ -72,11 +72,13 @@ To get the best cooking experience, just follow [KISS](https://en.wikipedia.org/
 
 You have to wash vegetables, fruits, meats and similar things **before eating or cooking** using `running clean water` to avoid diseases as [typhoid](https://en.wikipedia.org/wiki/Typhoid_fever) or [ascaris](https://en.wikipedia.org/wiki/Ascaris_lumbricoides) besides quick-body-bad-smell as the bad smell of sweat ❌ and periodical issues in stomach as undesirable [locked-in gases](https://en.wikipedia.org/wiki/Flatulence) 💨 🤢 🤮, because these raw vegetables and fruits will be rotten if you washed them then saved them for long time whether in fridge or in kitchen without using them directly in cooking. Despite that meats shall be cleaned first then prepared in eatable pieces then they shall be stored in freezer using small plastic bags.
 
-[How to save raw vegetables and fruits in the kitchen safely?](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Saving-vegetables-and-fruits-outside-the-fridge-safely)
-
 [Don't follow the rumors of countryside savage dogs regarding farting 💨 in public.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Rumors-about-farting-in-public)
 
 Avoid [livestock feed ☠ 💩 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/livestock-feed) for your own health as much as you can.
+
+XXX
+
+[How to save raw vegetables and fruits in the kitchen safely?](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Saving-vegetables-and-fruits-outside-the-fridge-safely)
 
 **`Each person`** should has it's own [plate 🍽](https://en.wikipedia.org/wiki/Plate_(dishware)) to eat from it, to avoid being a [countryside savage dog](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 

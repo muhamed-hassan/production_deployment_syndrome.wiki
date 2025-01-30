@@ -6,7 +6,7 @@ Approximate cooking time on fire is **2 hours** with observation, to disjoint th
 
 # `FYA / FYI:`
 
-There is a [spread misconception](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Misconception-about-buying-meats) about buying / eating meats. Meat is called **MEAT** not by strange non-sense names of cuts which means saying **`I want 1 Kg / Pound of beef / sheep meat`**, also saying **`I want a whole chicken or duck`**. Also keep away from uneatable parts in animal. Just check the below eatable parts after well cleaning by running water before cooking it.
+There is a [spread misconception](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Misconception-about-buying-meats) about buying / eating meat or poultry. Meat is called **MEAT** not by strange non-sense names of cuts which means saying **`I want 1 Kg / Pound of beef / sheep meat`**, also saying **`I want a whole chicken or duck`**. Also keep away from uneatable parts in animal. Just check the below eatable parts after well cleaning by running water before cooking it.
 
 ### You SHOULD buy from the butcher that belongs to the `ministry-of-agriculture` not as the case globally:
 

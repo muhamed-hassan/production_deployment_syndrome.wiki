@@ -7,7 +7,7 @@
   - slices of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
   - slices of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - slices of [tomatoes](https://en.wikipedia.org/wiki/Tomato) 🍅
+  - tomato sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee) in a liquid state
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
@@ -50,7 +50,7 @@ Low heat in the oven can be translated as indirect source of heat because you're
   - cubes of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - cubes of [tomatoes](https://en.wikipedia.org/wiki/Tomato) 🍅
+  - tomato sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)

@@ -28,3 +28,6 @@
 ![25668049_k2kc_4ufc_220217-scaled](https://github.com/user-attachments/assets/9fc19941-37b6-48aa-9241-94c0f8891833)
 
 # [Urinary system](https://en.wikipedia.org/wiki/Urinary_system):
+
+![dcf3dc6f15c7b6638755d4ab81133aab](https://github.com/user-attachments/assets/9180bb3d-f935-45b5-8754-475d0bbcabce)
+

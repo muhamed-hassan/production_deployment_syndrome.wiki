@@ -2,7 +2,7 @@ Good taste came from well cleaning beside using fresh vegetables and [salt](http
 
 Approximate cooking time on fire is **2 hours** with observation, to disjoint the meat tissues well using proper degree of heat.
 
-[**`Example`** on cooking any kind of the below meats.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-meat's-recipe)
+[**`Example`** on cooking any kind of the below meat or poultry.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-meat's-recipe)
 
 # `FYA / FYI:`
 

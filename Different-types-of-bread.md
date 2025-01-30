@@ -4,6 +4,4 @@
 
 ![hamburger-buns-02](https://github.com/user-attachments/assets/3fc02fe1-6178-46f7-8241-e094886376d8)
 
-![Hot-dog-Buns-Featured](https://github.com/user-attachments/assets/1cf938fb-af68-47f2-a217-4ddb510b8731)
-
 ![IMG_0181_1_2048x](https://github.com/user-attachments/assets/c85232e5-7c2f-47d1-9bb0-2bdc72453abb)

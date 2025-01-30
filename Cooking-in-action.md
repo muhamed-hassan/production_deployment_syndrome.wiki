@@ -76,8 +76,6 @@ You have to wash vegetables, fruits, meats and similar things **before eating or
 
 Avoid [livestock feed ☠ 💩 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/livestock-feed) for your own health as much as you can.
 
-XXX
-
 [How to save raw vegetables and fruits in the kitchen safely?](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Saving-vegetables-and-fruits-outside-the-fridge-safely)
 
 **`Each person`** should has it's own [plate 🍽](https://en.wikipedia.org/wiki/Plate_(dishware)) to eat from it, to avoid being a [countryside savage dog](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).

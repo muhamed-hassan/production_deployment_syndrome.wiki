@@ -45,7 +45,7 @@ Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
 
 * Prepare a pot for that recipe 
 
-* Ingredients (quantity is based on your preference):
+* Ingredients (quantity is based on your preference): `it takes around 1 hour on fire`
   - ground-meat
   - cubes of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)

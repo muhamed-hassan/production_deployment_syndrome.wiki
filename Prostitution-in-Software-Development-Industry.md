@@ -151,4 +151,20 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 
 ![cp](https://user-images.githubusercontent.com/17825804/230155963-4fec4d90-311d-42f8-9d5f-3e9b4de383d6.jpg)
 
+![iq shit](https://github.com/user-attachments/assets/56352ad0-962c-4883-90ab-c968135134db)
+
+![maxresdefault](https://github.com/user-attachments/assets/c4b2b9f3-0233-41e0-a3f3-1f89a5942804)
+
+![smartgames-product-banner_IQ-Puzzler-Pro_0](https://github.com/user-attachments/assets/6ec508b3-f381-4e9e-8100-b0b3ebead126)
+
+![0_TL0AWppDv-IS13ET](https://github.com/user-attachments/assets/41690837-68dd-4b98-8db6-77ab13639ef8)
+
+![108052](https://github.com/user-attachments/assets/7ce9d1f3-1191-4e7c-bb5c-c7187c04cd21)
+
+![chess-rf-gty-ml-240809_1723208882223_hpMain_16x9](https://github.com/user-attachments/assets/1f9fa7a1-4dff-4ecf-8b62-c945ac242343)
+
+![Genius-IQ-Test-v20240607](https://github.com/user-attachments/assets/89e87f7e-a2e2-4baa-a182-828e5a49b542)
+
+![Info-B03](https://github.com/user-attachments/assets/7485d6c1-e462-4f3c-85df-e00950bbc59d)
+
 ![dangH169-keepaway__64118](https://user-images.githubusercontent.com/17825804/230618692-ce13208b-a6f8-4c59-8a7d-6d9843d2894a.png)

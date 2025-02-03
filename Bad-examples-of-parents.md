@@ -3,8 +3,6 @@
 * [✊ Happiness around the globe 🗺 regarding the first killing stone inside the heart of the mother fuckers 🤣.](https://youtu.be/vCFqpdHQzGs)
 * [Greetings to warriors, little sluts.](https://youtu.be/BoN-rkcb6v8)
 
-**Life wisdom: 😉** `Hand to Hand Combat 🧠 💪` is a mixture ➕ of [mechanics](https://en.wikipedia.org/wiki/Mechanics) and [physics](https://en.wikipedia.org/wiki/Physics) to get the maximum of each hit 🤜 🕳 to vanish the targets effectively ✅ 💯 not as [gays 🥋 🎠 🤡](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Fagots-inside-Information-Technology-and-Software-Industry-Across-the-Globe#martials-arts-section). 
-
 # [Kahkahat Al Entahakat 🤣](https://www.youtube.com/watch?v=oRrCRTgg8eM)
 
 ## [Just like animals](https://www.youtube.com/watch?v=qpgTC9MDx1o) AND [hypocrites in action](https://youtu.be/J3UesvwWdlA)

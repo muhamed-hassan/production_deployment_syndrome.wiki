@@ -157,7 +157,13 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 
 ![smartgames-product-banner_IQ-Puzzler-Pro_0](https://github.com/user-attachments/assets/6ec508b3-f381-4e9e-8100-b0b3ebead126)
 
-![0_TL0AWppDv-IS13ET](https://github.com/user-attachments/assets/41690837-68dd-4b98-8db6-77ab13639ef8)
+![hero image](https://github.com/user-attachments/assets/de3dba6f-7bc1-4e03-8f6d-4b7c11f31f5f)
+
+![maxresdefault](https://github.com/user-attachments/assets/798ff7ff-a867-4ffc-a83f-a8f4d6fa9e7f)
+
+![91CqSOSQlZL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/4d6418a4-aa43-4d36-a236-1e35bc138ad0)
+
+![Brain-Games-for-Kids](https://github.com/user-attachments/assets/9ebebd3d-5108-42b2-8130-812ac7546264)
 
 ![108052](https://github.com/user-attachments/assets/7ce9d1f3-1191-4e7c-bb5c-c7187c04cd21)
 

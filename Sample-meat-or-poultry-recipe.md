@@ -13,7 +13,7 @@
 
 * Mix the ingredients well
 
-* **1 hour** using `medium heat level` well covered
+* **1 hour** using `medium heat level` well covered using the largest burner
 
 * Finalization:
   - Heat 🔥 the oven for **10 mins** before putting the tray

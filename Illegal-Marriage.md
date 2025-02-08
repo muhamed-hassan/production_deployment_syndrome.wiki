@@ -77,7 +77,7 @@ There is a difference between a man 💪 🧠 and a fagot 🤡.
 
 # Note for [females ♀️](https://en.wikipedia.org/wiki/Female):
 
-You can get multiple marriage invitations in parallel till giving the final word to one of them, then you have to give the proper polite rejection for the other [males ♂️](https://en.wikipedia.org/wiki/Male) of your relatives via your counselor whether directly to his parents or directly to him.
+You can get multiple marriage invitations in parallel till giving the final word ✅ to one of them, then you have to give the** proper polite rejection ✅** for the other [males ♂️](https://en.wikipedia.org/wiki/Male) of your relatives via your counselor whether directly to his parents or directly to him.
 
 **`Example:`** Thanks for considering our daughter for marriage, she got multiple marriage invitations and she finally found someone suitable for her. We appreciate your efforts and time.
 

@@ -1,7 +1,5 @@
 # Instructions:
 
-* Heat 🔥 the oven for **10 mins** before putting the tray
-
 * Ingredients (quantity is based on your preference):
   - pieces of meat or poultry 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on top of the tray after mixing them well with the ingredients 
   - slices of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
@@ -15,9 +13,11 @@
 
 * Mix the ingredients well
 
-* Leave it for **2 hours at minimum** with observation every 30 minutes till well cooked from your POV
+* **1 hour** using `medium heat level` well covered
 
 * Finalization:
+  - Heat 🔥 the oven for **10 mins** before putting the tray
+    - 15 minutes to 30 minutes in the oven to [caramelize](https://en.wikipedia.org/wiki/Caramelization) the top level of the tray well
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
 
 * You can use either bread or [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) beside this main-dish

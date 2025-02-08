@@ -75,6 +75,14 @@ There is a difference between a man 💪 🧠 and a fagot 🤡.
 
 ***
 
+# Note for [females ♀️](https://en.wikipedia.org/wiki/Female):
+
+You can get multiple marriage invitations in parallel till giving the final word to one of them, then you have to give the proper polite rejection for the other [males ♂️](https://en.wikipedia.org/wiki/Male) of your relatives via your counselor whether directly to his parents or directly to him.
+
+**`Example:`** Thanks for considering our daughter for marriage, she got multiple marriage invitations and she finally found someone suitable for her. We appreciate your efforts and time.
+
+***
+
 Successful ✅ marriage is marked with self-independence to [males ♂️](https://en.wikipedia.org/wiki/Male) and [females ♀️](https://en.wikipedia.org/wiki/Female) unlike [`prostitution`](https://en.wikipedia.org/wiki/Prostitution) AKA [mama in everything 🤡](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 21 ) And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.` [Sura Ar-Room - Aya 21]

@@ -30,9 +30,11 @@ Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
 
 ***
 
-![61vROa5f3UL _AC_SL1500_](https://github.com/user-attachments/assets/d7746cfc-794e-436e-9a40-b4dde249a708)
+![Untitled-design-2023-07-03T163558 020](https://github.com/user-attachments/assets/e0043e73-6923-4f16-9a3f-2a8c83d23029)
 
-![81YUOXsS-uL _AC_SL1500_](https://github.com/user-attachments/assets/5eb539ae-5064-4bc2-841e-d8e7c5af26a5)
+![a-135g-1](https://github.com/user-attachments/assets/0927dda9-4945-420b-b66e-2be7e350956a)
+
+![oven-with-lid](https://github.com/user-attachments/assets/a1177f26-2c53-4f3b-aedc-2a9d8fcd5ac4)
 
 ***
 ***

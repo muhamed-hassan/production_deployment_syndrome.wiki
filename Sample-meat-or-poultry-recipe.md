@@ -18,6 +18,7 @@
 * Finalization:
   - Heat 🔥 the oven for **10 mins** before putting the tray
     - 15 minutes to 30 minutes in the oven to [caramelize](https://en.wikipedia.org/wiki/Caramelization) the top level of the tray well
+      - remove the cover of the tray
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
 
 * You can use either bread or [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) beside this main-dish

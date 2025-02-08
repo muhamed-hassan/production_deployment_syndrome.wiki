@@ -1,7 +1,7 @@
 # Instructions:
 
 * Ingredients (quantity is based on your preference):
-  - pieces of meat or poultry 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on top of the tray after mixing them well with the ingredients 
+  - pieces of meat or poultry 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on top of the casserole after mixing them well with the ingredients 
   - slices of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
   - slices of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -9,16 +9,16 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee) in a liquid state
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
-  - fill the tray with water
+  - fill the casserole with water
 
 * Mix the ingredients well
 
 * **1 hour** using `medium heat level` well covered using the largest burner
 
 * Finalization:
-  - Heat 🔥 the oven for **10 mins** before putting the tray
-    - 15 minutes to 30 minutes in the oven to [caramelize](https://en.wikipedia.org/wiki/Caramelization) the top level of the tray well
-      - remove the cover of the tray
+  - Heat 🔥 the oven for **10 mins** before putting the casserole
+    - 15 minutes to 30 minutes in the oven to [caramelize](https://en.wikipedia.org/wiki/Caramelization) the top level of the casserole well
+      - you have to remove the cover of the casserole
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
 
 * You can use either bread or [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) beside this main-dish
@@ -30,6 +30,8 @@
 Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
 
 ***
+
+# [Casserole](https://en.wikipedia.org/wiki/Casserole) with cover:
 
 ![Untitled-design-2023-07-03T163558 020](https://github.com/user-attachments/assets/e0043e73-6923-4f16-9a3f-2a8c83d23029)
 

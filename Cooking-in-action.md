@@ -103,3 +103,12 @@ It's recommended to cover the dinning table using the **`tablecloth`**. Note tha
 ![cotton-square-tablecloth-black-white-1_25733ed7-94f5-45c7-93fa-d89594609679_1200x](https://github.com/user-attachments/assets/1f8fbc71-6ae5-475c-834d-d44f04721b22)
 
 ![danderyd-ingolf-table-and-4-chairs-pine-veneer-black-brown-black__0926681_pe789461_s5](https://github.com/user-attachments/assets/ab166946-d208-479d-a6e3-a692e09e54fa)
+
+***
+***
+
+# Sample of grocery bags:
+
+![Shopping-Bag_1000x1000_IMG_4121](https://github.com/user-attachments/assets/9f6144ef-95ac-41d5-8e88-915d832c721d)
+
+![download](https://github.com/user-attachments/assets/ec119ba2-de85-4072-8185-97c849d5834a)

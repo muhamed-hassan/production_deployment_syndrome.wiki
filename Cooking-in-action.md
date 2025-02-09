@@ -107,7 +107,7 @@ It's recommended to cover the dinning table using the **`tablecloth`**. Note tha
 ***
 ***
 
-# Sample of grocery bags:
+# Sample of [grocery bags](https://en.wikipedia.org/wiki/Shopping_bag):
 
 ![Shopping-Bag_1000x1000_IMG_4121](https://github.com/user-attachments/assets/9f6144ef-95ac-41d5-8e88-915d832c721d)
 

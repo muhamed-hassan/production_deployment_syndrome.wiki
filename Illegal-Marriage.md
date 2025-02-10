@@ -26,6 +26,8 @@ More [education](https://en.wikipedia.org/wiki/Education) will not affect that m
 
 ![50364556_605](https://user-images.githubusercontent.com/17825804/233841181-ca95596b-8304-45fe-9efd-2ebb0fa6d887.jpg)
 
+![soundblock-Wood-scales-books-stack-background-leather](https://github.com/muhamed-hassan/self-care/assets/17825804/69b1690c-4e8b-43ac-b3b3-0731dbd63d39)
+
 # Solution to go the legal and ethical way. 👍 👌
 
 **|**

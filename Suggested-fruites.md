@@ -45,4 +45,5 @@
 
 ![Strawberries-c5f434e7729e47c5b32c0deaa029386c](https://github.com/user-attachments/assets/2ca545b9-cd4d-4f8d-b8d5-178c6d5231ad)
 
-![a1d1cb62dd69ab4896013f1b5abf3f04](https://github.com/user-attachments/assets/08e66200-15f5-4d59-b80c-e70cc20f5e1e)
+![FD2FE7AE2C678C77D418920D8CD3C2891798779FF77D78E8F14E2EB66CCC5091](https://github.com/user-attachments/assets/39e072ba-aa14-4288-9b96-0cbf38ac58e7)
+

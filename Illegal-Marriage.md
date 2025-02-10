@@ -24,7 +24,9 @@ More [education](https://en.wikipedia.org/wiki/Education) will not affect that m
 
 ***
 
-**Solution to go the legal and ethical way. 👍 👌**
+![50364556_605](https://user-images.githubusercontent.com/17825804/233841181-ca95596b-8304-45fe-9efd-2ebb0fa6d887.jpg)
+
+# Solution to go the legal and ethical way. 👍 👌
 
 **|**
 

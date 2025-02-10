@@ -92,6 +92,8 @@ Successful ✅ marriage is marked with self-independence to [males ♂️](https
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 33 ) But let them who find not [the means for] marriage abstain [from sexual relations] until Allah enriches them from His bounty. And those who seek a contract [for eventual emancipation] from among whom your right hands possess - then make a contract with them if you know there is within them goodness and give them from the wealth of Allah which He has given you. And do not compel your slave girls to prostitution, if they desire chastity, to seek [thereby] the temporary interests of worldly life. And if someone should compel them, then indeed, Allah is [to them], after their compulsion, Forgiving and Merciful.` [Sura An-Noor - Aya 33]
 
+It's nice to evaporate the **countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌** from the planet wherever they exist because they're the root cause of [violence against women ❌](https://en.wikipedia.org/wiki/Violence_against_women).
+
 ***
 
 # [Ignorance](https://en.wikipedia.org/wiki/Ignorance) [🤡 🙀](https://en.wikipedia.org/wiki/Joker_(character)) is a [terror phenomena](https://en.wikipedia.org/wiki/Terrorism) 💩 💣 ☠ which shall be eliminated upon identification via spreading [education](https://en.wikipedia.org/wiki/Education) 🏫 📚 🖊 [worldwide](https://en.wikipedia.org/wiki/Earth) 🌐 under the supervision of [Government](https://en.wikipedia.org/wiki/Government)s.

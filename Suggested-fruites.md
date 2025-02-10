@@ -20,7 +20,7 @@
 
 * [Strawberry](https://en.wikipedia.org/wiki/Strawberry)
 
-* [Dates](https://en.wikipedia.org/wiki/Date_palm)
+* [Dates](https://en.wikipedia.org/wiki/Medjool)
 
 ***
 ***

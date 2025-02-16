@@ -21,3 +21,8 @@ The baby can start eating solid food as cerelac after taking the milk for a cert
 
 ![fe6e98ad-aaf0-4031-b547-3245342924a5_316712692](https://github.com/user-attachments/assets/6260cfbd-08dd-459e-81e8-489dbd92a942)
 
+![0d3fc5aace10ffaa3da971963437ddb2 jpg_960x960q80](https://github.com/user-attachments/assets/8a2b2c4a-5738-47d4-a958-a815504b75cc)
+
+![a-bowl-full-of-goodness-and-nutritious-food_0](https://github.com/user-attachments/assets/91a257aa-a320-4e60-ac11-b7f044216704)
+
+![new-cerelac3](https://github.com/user-attachments/assets/92006e48-3bef-4cc1-9b1a-9b99caca96ee)

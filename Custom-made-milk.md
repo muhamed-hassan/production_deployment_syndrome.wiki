@@ -12,3 +12,12 @@
 
 ![paced-bottle-feeding-infographic-sq](https://github.com/user-attachments/assets/9e32fc7d-be53-4c24-91c7-45ca1ee1d04e)
 
+***
+***
+
+# Later, after 6 months approximately, you can start feeding the baby [cerelac](https://en.wikipedia.org/wiki/Cerelac):
+
+The baby can start eating solid food as cerelac after taking the milk for a certain  period of time. Just check the instructions.
+
+![fe6e98ad-aaf0-4031-b547-3245342924a5_316712692](https://github.com/user-attachments/assets/6260cfbd-08dd-459e-81e8-489dbd92a942)
+

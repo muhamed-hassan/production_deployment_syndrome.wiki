@@ -2,8 +2,6 @@
 
 ![330010301000_CF](https://user-images.githubusercontent.com/17825804/216810886-3a9465f2-da84-4eb4-8e6b-2beddf1327d4.jpg)
 
-![gildan-mens-premium-cotton-soft-feel-small-2xl-t-shirt-top](https://github.com/user-attachments/assets/85b3a3b6-a36e-44ec-b645-0bfa7146a94f)
-
 ![indigo-blue-cotton-tshirt](https://github.com/user-attachments/assets/01636b70-ff57-4afc-96dd-0263dcd90645)
 
 ![Regular_fit_Basic_tee-T-shirts-1010113-1073_Dark_Grey_Melange](https://github.com/user-attachments/assets/9f5a4703-1494-4481-94e0-18794ea1ac8f)

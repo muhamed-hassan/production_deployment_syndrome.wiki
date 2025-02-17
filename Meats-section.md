@@ -1,3 +1,7 @@
+Allowed [animals](https://en.wikipedia.org/wiki/Animal) ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆) shall be **slaughtered only** and this is enough _not be killed_ because it becomes a [poison](https://en.wikipedia.org/wiki/Poison) later to the [body](https://en.wikipedia.org/wiki/Human_body) AKA => BAD [CHEMICAL REACTION](https://en.wikipedia.org/wiki/Chemical_reaction)S 💥 ☠.
+
+Note that [pork](https://en.wikipedia.org/wiki/Taenia_solium) ☠ shall not be eaten, or camels, or similar exotic meats in different cultures.
+
 Good taste came from well cleaning beside using fresh vegetables and [salt](https://en.wikipedia.org/wiki/Salt) + [black pepper](https://en.wikipedia.org/wiki/Black_pepper) ONLY and well cooking time. Do not be in rush while cooking. No need for fucken [inventions](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 Approximate cooking time on fire is **2 hours** with observation, to disjoint the meat tissues well using proper degree of heat.

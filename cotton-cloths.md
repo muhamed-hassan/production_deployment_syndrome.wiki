@@ -6,7 +6,7 @@
 
 ![71AtQNuEw3L _AC_UF1000,1000_QL80_](https://user-images.githubusercontent.com/17825804/216810605-fca5119c-cbd4-4e65-b6ce-cd4006fd1d52.jpg)
 
-![19QYFMWVNTRNNGPNTDSG_Pure_Black](https://user-images.githubusercontent.com/17825804/216810609-0cc642ec-2f11-40e1-aba5-3cbabd7a47e0.png)
+![s-l1200](https://github.com/user-attachments/assets/def5dc40-6018-463e-9325-0451b7fd122f)
 
 ![w2000_q60](https://user-images.githubusercontent.com/17825804/216810613-1b9a5060-6f6f-445a-8705-3af8cac09930.png)
 

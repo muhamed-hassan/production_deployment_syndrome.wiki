@@ -22,6 +22,12 @@
 
 ![eating_trash_by_jadedphotographer_dhdxsqs-fullview](https://github.com/user-attachments/assets/1851bbd1-7184-497d-ad83-330565b75c8d)
 
+![_2019-03-01T175012Z_32527_MRPRC1E5F1E6B30_RTRMADP_0_VENEZUELA-POLITICS-TRASH](https://github.com/user-attachments/assets/0e7f8119-c469-4aa3-b5c6-ce2e6f6cf17c)
+
+![019_03_01_2019-03-01T175012Z_32527_MRPRC11D8663150_RTRMADP_0_VENEZUELA-POLITICS-TRASH](https://github.com/user-attachments/assets/c3cc8d1f-2a41-46fb-9e72-e53db6c60533)
+
+![deccanherald_2024-11-01_87lsqjmu_file7xs0jakylmhsi0apeej](https://github.com/user-attachments/assets/f2b82598-2da3-42f1-b99e-979ca8f216aa)
+
 ***
 ***
 

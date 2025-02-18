@@ -16,6 +16,8 @@
 
 # Healthy food 🤢 🤮 from trash that make countryside savage dogs too strong 🙄:
 
+![71Fl38+B4BL](https://github.com/user-attachments/assets/d6b5295c-80de-4ba2-8936-bdcfb839037a)
+
 ![a-eating-out-of-trash-can](https://github.com/user-attachments/assets/fb542b20-502e-4c8b-b774-297d8a93de71)
 
 ![eating_trash_by_jadedphotographer_dhdxsqs-fullview](https://github.com/user-attachments/assets/1851bbd1-7184-497d-ad83-330565b75c8d)

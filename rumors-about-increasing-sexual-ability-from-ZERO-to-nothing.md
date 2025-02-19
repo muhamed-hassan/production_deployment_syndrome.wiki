@@ -198,3 +198,10 @@
 ![happy-valentine-s-day-poster-or-banner-with-cute-font-and-many-sweet-hearts-on-red-background-promotion-and-shopping-template-or-background-for-love-and-valentine-s-day-concept-vector](https://github.com/user-attachments/assets/0dfdd08b-b178-4bee-aae1-e1bbd2718492)
 
 ![neesa-be-my-valentine-metart_04](https://github.com/user-attachments/assets/f3142b1b-435b-4299-9bad-72be929b7adb)
+
+***
+***
+
+# [Sexual frigidity](https://en.wikipedia.org/wiki/Sexual_dysfunction)
+
+## [FSAD](https://en.wikipedia.org/wiki/Female_sexual_arousal_disorder)

@@ -138,7 +138,7 @@
 ***
 ***
 
-# Massaging:
+# Massaging 🏳️‍🌈:
 
 ![0cY1ltBq9csAxW9E](https://github.com/user-attachments/assets/bed00bcc-ff95-4c43-ba68-3c9f54bf060c)
 
@@ -183,7 +183,7 @@
 ***
 ***
 
-# Valentine:
+# Valentine 🏳️‍🌈:
 
 ![(m=eaSaaTbWx)(mh=_atynJGfAZ6_xFDb)0](https://github.com/user-attachments/assets/05bd4722-18c3-4770-b50e-ca118e12a403)
 
@@ -202,9 +202,9 @@
 ***
 ***
 
-# [Sexual frigidity](https://en.wikipedia.org/wiki/Sexual_dysfunction)
+# [Sexual frigidity 🏳️‍🌈](https://en.wikipedia.org/wiki/Sexual_dysfunction)
 
-## [FSAD](https://en.wikipedia.org/wiki/Female_sexual_arousal_disorder)
+## [FSAD 🏳️‍🌈](https://en.wikipedia.org/wiki/Female_sexual_arousal_disorder)
 
 ![742a9f](https://github.com/user-attachments/assets/03045a30-96e7-4f14-91f4-9067fc6bbf7f)
 

@@ -28,14 +28,16 @@ There is a [spread misconception](https://github.com/muhamed-hassan/production_d
 ![Cow_female_black_white](https://github.com/user-attachments/assets/7d393c45-5dfd-4336-8a23-f4f9da6449a3)
 
 ## Cubes:
+
 ![90099088_XL1_20210902](https://user-images.githubusercontent.com/17825804/227719648-f6887c48-cdd1-4e3c-badc-286ceda909cb.png)
 
 ![Frozen-Beef-Cubes](https://user-images.githubusercontent.com/17825804/227719663-a3885b2f-c203-441b-91c5-053a84acaf51.png)
 
 ## Ground:
-![POG-Original_Front_Final-1](https://user-images.githubusercontent.com/17825804/227719666-cf80b8c6-e80d-40ae-8d7e-846ac460e185.jpg)
 
-![ground-beef-defrost-horiz-0822-2000-e1096624c40343deb6901d31818b639f](https://user-images.githubusercontent.com/17825804/227719665-9217b06e-fefe-4659-9100-b58649e16ba3.jpg)
+![729e114f-4ead-4b8d-a047-c2f8935551c7](https://github.com/user-attachments/assets/43949bab-88f3-4629-b145-13eed0261f85)
+
+![ground-beef](https://github.com/user-attachments/assets/eb9e51d3-05a6-4a7f-9c28-04e69601a2bf)
 
 ***
 

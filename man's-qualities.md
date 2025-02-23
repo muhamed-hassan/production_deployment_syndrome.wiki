@@ -2,7 +2,7 @@
 
 * Checking the [signs of fagots ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) before letting him entering the home.
 
-* What do you do for living AKA what is your job?
+* What do you do for living AKA what is your job as your job name without violating the privacy of your work as working as an **`Accountant`**?
 
 * Did you plan to [buy a flat from the government](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) or not yet via it's public channels for long term stay?
   - Flat model: [3 rooms, 1 living, 1 kitchen, 1 bathroom, 1 balcony].   

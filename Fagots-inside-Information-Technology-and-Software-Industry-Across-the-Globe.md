@@ -74,7 +74,7 @@
 * [Authentic Oriental Belly Dancing 💃](https://youtu.be/SkKylSHfSPM)  
 * [Oriental fine arts](https://youtu.be/OCq9sSrJ5EM)
 * [Brazilian Jiu-Jitsu 🤼‍♀️](https://youtu.be/PfQXzqE2tHw)
-* [Japanese Aikido 🎨](https://youtu.be/jw_O6N8eLe8)
+* [The art of mysterious japanese aikido dancing 🎨 💃](https://youtu.be/jw_O6N8eLe8)
 * [Korean Taekwondo 🎽](https://youtu.be/gnO-1I4oes0)
 * [Japanese Karate 🥋](https://youtu.be/R_ivManmNFg)
 * [Ninja Warriors part 1](https://youtu.be/OMVHFduY_Eo)

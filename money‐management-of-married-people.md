@@ -1,5 +1,7 @@
 Assuming that **before marriage you BOTH are working in a [`legal job`](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)**. The below rules will be applied in money-management of your new home, no fucken stranger is allowed 🚫 ❌ to give you a penny:
 
+After marriage, you have to deliver the financial-programs you where applying them on your life to manage it as covering life expenses, home's food, ..., etc. In the form of (item and its cost). So she can apply them properly using your prior experience and she can check if she can optimize them further or not.
+
 1. A male ♂️ shall cut out his periodical mandatory expenses from the monthly salary as transportation, clothes, ..., etc. Then the remaining amount shall be given to home's expenses and will be in the female's ♀️ possession. It's called the `home's money ✅` which means it's does not belong to either of them. It works that way between the male ♂️ and the female ♀️. No one is allowed to waste 🚫 ❌ a penny from it without a proper justification to the other one.
 
 2. The female ♀️ uses the `home's money ✅` to cover her personal expenses as buying clothes, ..., etc. While her job related expenses shall be paid by her as work-transportation, work-paperwork, ..., etc.

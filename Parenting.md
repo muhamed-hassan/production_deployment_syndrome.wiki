@@ -10,7 +10,7 @@
 
 ***
 
-### [Baby](https://en.wikipedia.org/wiki/Infant) caring 👶 🍼 from its mother and father ONLY without any **external interference 🛡 ⛔ 🚫**:
+# [Baby](https://en.wikipedia.org/wiki/Infant) caring 👶 🍼 from its mother and father ONLY without any **external interference 🛡 ⛔ 🚫**:
 
 * [Custom made milk 🍼 ✅ 💯](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Custom-made-milk) NOT [breast feeding 🛡 ⛔ 🚫](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/breast-feeding)
 * [Protective wear for outputs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Protective-wear-for-outputs) of [digestive system](https://en.wikipedia.org/wiki/Human_digestive_system) where this output 💩 is considered the accumulation of the cleaning process of the internal-organs of the human-body
@@ -30,7 +30,7 @@
 
 ***
 
-### For managing kids production and healthy sexual relationships, Just check the below references for more details: 
+# For managing kids production and healthy sexual relationships, Just check the below references for more details: 
 
 * The [female ♀️](https://en.wikipedia.org/wiki/Female) has to take [anti-pregnancy tablets 💊](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Anti%E2%80%90pregnancy-tablets) **after each [sexual session 🛏](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/sexual-session)** upon mutual acceptance ✅ 💯 with her [husband ♂️](https://en.wikipedia.org/wiki/Male) to prevent creating a [zygote](https://en.wikipedia.org/wiki/Zygote) inside her [womb](https://en.wikipedia.org/wiki/Uterus) 
 

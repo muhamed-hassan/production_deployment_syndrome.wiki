@@ -6,7 +6,7 @@
 
 ![219938789-65d7ea5f-dc55-47ce-80c8-964d0edfca81](https://user-images.githubusercontent.com/17825804/221113287-4be8a5be-6a9e-42bd-b36a-3df271198f10.jpg)
 
-![219938895-1a3575cc-b122-4729-9109-cdcc77c844b6](https://user-images.githubusercontent.com/17825804/221113306-7adc0bbc-aa12-4d7e-bd67-907b1b13e29c.png)
+XXX
 
 ***
 ***

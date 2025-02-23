@@ -233,6 +233,8 @@
 
 ![y-shaped-peeler](https://github.com/user-attachments/assets/6afcefe9-0446-447b-bade-70f6f6fd9b37)
 
+![professional-swivel-peeler](https://github.com/user-attachments/assets/88e37357-bcb5-49a6-a235-b20496bc91f2)
+
 ![48a5c524b9df43b1818f747fe52a1f3f-Optimal](https://github.com/user-attachments/assets/e1a0d550-0cf1-45d3-951d-d6f72ab70f28)
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)

@@ -45,8 +45,10 @@
 
 ***
 
-### Note to both wives and husbands:
+# Note to both wives and husbands:
 
-`That being unemployed and having no good purpose in life causes `[`depression`](https://en.wikipedia.org/wiki/Major_depressive_disorder)` and can lead to `[`suicide`](https://en.wikipedia.org/wiki/Suicide)`. So both husband and wife shall be attached to a `[`legal job`](https://en.wikipedia.org/wiki/Work_(human_activity))` according to their responsibility level in life.`
+That being unemployed and having no good purpose in life causes [`depression`](https://en.wikipedia.org/wiki/Major_depressive_disorder) and can lead to [`suicide`](https://en.wikipedia.org/wiki/Suicide). So both husband and wife shall be attached to a [`legal job`](https://en.wikipedia.org/wiki/Work_(human_activity)) according to their responsibility level in life.
+
+Note to females ♀️, you have to utilize your education in a legal job without discarding it by staying at home upon marriage. Your brain and body shall be in active state. You shall be able to interact with the surrounding society safely as your husband does - based on your biological type.
 
 ![cq5dam web 1280 1280](https://user-images.githubusercontent.com/17825804/235470448-d268cb7e-6a51-4bb3-b387-4a00bdb6560a.png)

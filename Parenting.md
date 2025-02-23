@@ -49,6 +49,10 @@
 
 That being unemployed and having no good purpose in life causes [`depression`](https://en.wikipedia.org/wiki/Major_depressive_disorder) and can lead to [`suicide`](https://en.wikipedia.org/wiki/Suicide). So both husband and wife shall be attached to a [`legal job`](https://en.wikipedia.org/wiki/Work_(human_activity)) according to their responsibility level in life.
 
-Note to females ♀️, you have to utilize your education in a legal job without discarding it by staying at home upon marriage. Your brain and body shall be in active state. You shall be able to interact with the surrounding society safely as your husband does - based on your biological type.
+Note to females ♀️, you have to utilize your education in a `legal job ✅` without discarding it by staying at home upon marriage. Your brain and body shall be in active state. You shall be able to interact with the surrounding society safely as your husband does - based on your biological type.
+
+![2022_WarningSignsofSuicide_Infographic](https://github.com/user-attachments/assets/08df9c08-e753-46cb-a12e-5e65c4f7e410)
+
+![servier-insights-depression-symptoms](https://github.com/user-attachments/assets/b312723e-edb2-4358-8caf-2d98efcb3ae3)
 
 ![cq5dam web 1280 1280](https://user-images.githubusercontent.com/17825804/235470448-d268cb7e-6a51-4bb3-b387-4a00bdb6560a.png)

@@ -1,3 +1,5 @@
+![financial_plan_final-e8e690fce7c7406fb4cc607e408681df](https://github.com/user-attachments/assets/dc8e2da3-bd15-428e-842c-eb9ede59a8e5)
+
 Assuming that **before marriage you BOTH are working in a [`legal job`](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)**. The below rules will be applied in money-management of your new home, no fucken stranger is allowed 🚫 ❌ to give you a penny:
 
 After marriage, you have to deliver the financial-programs you where applying them on your life to manage it as covering life expenses, home's food, ..., etc. In the form of (item and its cost). So she can apply them properly using your prior experience and she can check if she can optimize them further or not.

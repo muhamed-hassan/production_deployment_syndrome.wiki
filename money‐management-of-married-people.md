@@ -4,7 +4,7 @@ Assuming that **before marriage you BOTH are working in a [`legal job`](https://
 
 2. The female ♀️ uses the `home's money ✅` to cover her personal expenses as buying clothes, ..., etc. While her job related expenses shall be paid by her as work-transportation, work-paperwork, ..., etc.
 
-3. `Home's money ✅` is used to cover life expenses as flat's bills, home's food, ..., etc.
+3. `Home's money ✅` is used to cover life expenses as flat's bills, home's food, ..., etc. Besides covering the expenses of the kids if any.
 
 4. The female ♀️ is not allowed 🚫 ❌ to pay a penny in life expenses as long as her husband is still alive.
 

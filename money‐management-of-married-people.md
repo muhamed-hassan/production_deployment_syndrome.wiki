@@ -10,6 +10,6 @@ Assuming that **before marriage you BOTH are working in a [`legal job`](https://
 
 5. Both of them are not allowed 🚫 ❌ to share with each other the details of their monthly salary. Just the details of their bank account in case of the death of someone of them for post-procedures paperwork.
 
-6. In case of the death of one of them, then the other one has to close its account then transfer its balance to its bank account for life continuation purposes. 
+6. In case of the death of one of them, then the other one has to transfer its balance to its bank account before closing it, for life continuation purposes. 
 
 ![wp13749899](https://github.com/user-attachments/assets/cf745040-6026-4250-baa7-7b16200d77b5)

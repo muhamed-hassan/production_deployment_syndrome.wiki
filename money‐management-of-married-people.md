@@ -2,7 +2,7 @@ Assuming that **before marriage you BOTH are working in a [`legal job`](https://
 
 1. A male ♂️ shall cut out his periodical mandatory expenses from the monthly salary as transportation, clothes, ... - then the remaining amount shall be given to home expenses and will be in female's ♀️ possession. It's called the `home's money ✅` which means it's does not belong to either of them. It works that way between the male ♂️ and the female ♀️. No one is allowed to waste 🚫 ❌ a penny from it without a proper justification to the other one.
 
-2. The female ♀️ uses the `home's money ✅` to cover her personal expenses as buying clothes, flat's bills, ..., etc. While her job related expenses shall be paid by her as work-transportation, work-paperwork, ..., etc - NO MORE THAN FUCKEN THIS.
+2. The female ♀️ uses the `home's money ✅` to cover her personal expenses as buying clothes, ..., etc. Besides flat's bills, home's food, ..., etc. While her job related expenses shall be paid by her as work-transportation, work-paperwork, ..., etc - NO MORE THAN FUCKEN THIS.
 
 3. The female ♀️ is not allowed 🚫 ❌ to pay a penny in life expenses as long as her husband is still alive.
 

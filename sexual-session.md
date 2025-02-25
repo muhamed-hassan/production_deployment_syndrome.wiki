@@ -1,7 +1,5 @@
 # `Hint:` [make-up](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face) for both [males and females](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) makes you as clowns 🤡. 
 
-![Rustic_bedroom_with_rustic_bedroom_color_schemes_setting_a_warm_and_inviting_mood](https://github.com/user-attachments/assets/4d6d3952-eff5-4710-be5c-5b109e88a133)
-
 ***
 
 ## Before: 

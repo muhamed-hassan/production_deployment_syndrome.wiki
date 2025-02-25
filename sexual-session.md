@@ -1,4 +1,4 @@
-### `Hint:` [make-up](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face) for both [males and females](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) makes you as clowns 🤡. 
+# `Hint:` [make-up](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face) for both [males and females](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) makes you as clowns 🤡. 
 
 ![Rustic_bedroom_with_rustic_bedroom_color_schemes_setting_a_warm_and_inviting_mood](https://github.com/user-attachments/assets/4d6d3952-eff5-4710-be5c-5b109e88a133)
 
@@ -23,7 +23,7 @@
   - the [menstruation](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene) of [female ♀️](https://en.wikipedia.org/wiki/Female) because it'll hurt 🤢 🤒 🤧 🤮 both of them.
     - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 222 ) And they ask you about `[`menstruation`](https://en.wikipedia.org/wiki/Menstruation)`. Say, "It is harm, so keep away from wives during menstruation. And do not approach them until they are pure. And when they have purified themselves, then come to them from where Allah has ordained for you. Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."` [Sura Al-Baqara - Aya 222]
 
-* Those moves are not allowed because they're considered a [humiliation](https://en.wikipedia.org/wiki/Humiliation) to the [human-body](https://en.wikipedia.org/wiki/Human_body) and a sign of [domestic violence](https://en.wikipedia.org/wiki/Domestic_violence) ⚠ 🚫 ❌ ⛔ ☠:
+* Those moves are not allowed because they're considered a [humiliation](https://en.wikipedia.org/wiki/Humiliation) to the [human-body](https://en.wikipedia.org/wiki/Human_body) and a sign of [domestic violence](https://en.wikipedia.org/wiki/Domestic_violence) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
   - Touching ❌ or licking ❌ or squeezing ❌ or kissing ❌ the other one from the buttocks or anus or genitals or legs or chest by hand, because it means you're suffering from [homosexuality](https://en.wikipedia.org/wiki/Homosexuality)
   - Sleeping over the other one from the back ❌ 
   - [Kissing the other one from the mouth ❌](https://en.wikipedia.org/wiki/Infectious_mononucleosis)

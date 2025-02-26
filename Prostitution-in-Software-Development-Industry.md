@@ -139,8 +139,6 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 
 ![iq-scale-distribution-infographic_74440-1836](https://user-images.githubusercontent.com/17825804/224815691-8a82241d-fd9c-458b-84a1-9a50836c2c31.png)
 
-![Piis5O3](https://user-images.githubusercontent.com/17825804/224815697-e95fc4fd-d347-4060-a2ed-daccf97deaf5.jpg)
-
 ![wallpaper-strange-funny-weird-crazy-absurd-awesome-720](https://user-images.githubusercontent.com/17825804/224815700-7ee09a40-8dbb-408d-b165-c8183087faea.png)
 
 ![sexual-harassment-illustration-1](https://user-images.githubusercontent.com/17825804/230155903-41f958ad-282c-44b7-9828-56ca56937613.png)

@@ -1,3 +1,5 @@
+![61mIq2iJUXL](https://github.com/user-attachments/assets/8c507a49-4342-4439-8a59-48430828a146)
+
 # Contents:
 
 Cracking the Coding Interview gives you the interview preparation you need to get the top software developer jobs. This is a deeply technical book and focuses on the software engineering skills to ace your interview. The book is over 700 pages and includes 189 programming interview questions and answers, as well as other advice. 
@@ -116,3 +118,15 @@ This section forms the bulk of the book. Each section opens with a discussion of
 * Threads and Locks
 * Assorted Moderate Problems
 * Assorted Hard Problems
+
+![91I3THqIo2L-min](https://github.com/user-attachments/assets/6d55aa6b-2c2f-4b08-90cf-878f1ced177d)
+
+
+
+
+
+
+
+
+
+

@@ -119,8 +119,6 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 
 ![1943699009_o](https://user-images.githubusercontent.com/17825804/232772432-ef363ca1-7635-4747-8507-5cff38b45697.png)
 
-![3afl3Kl](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/39077cc8-684a-44ae-9313-d6ef2d6e3a74)
-
 ![022_devil_representation](https://user-images.githubusercontent.com/17825804/233386902-fda39c6d-d6ff-4cc5-b3ca-cb0fa1e6a104.jpg)
 
 ![sexualharassment](https://user-images.githubusercontent.com/17825804/230155817-ca72a63e-1f05-4fda-a0d4-aab3978f6e86.jpg)

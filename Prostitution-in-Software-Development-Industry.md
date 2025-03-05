@@ -12,6 +12,8 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 
 ***
 
+# [Cracking the coding interview bullshit ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Cracking-the-coding-interview-bullshit)
+
 ![02-smb-dm-mobile-banner-1080x745-pl-f01-022723-63fe3cbc4df54-1](https://user-images.githubusercontent.com/17825804/233138302-420d9357-b7dd-4613-b924-21c0027fe6af.jpg)
 
 ![gta__legends_iii_by_patrickbrown_d1uhain-414w-2x](https://github.com/user-attachments/assets/495e80bf-57e7-41a6-b6c7-45bae327730c)

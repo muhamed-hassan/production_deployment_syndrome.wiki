@@ -117,4 +117,7 @@ It has the [symptoms](https://en.wikipedia.org/wiki/Signs_and_symptoms) of [fago
 
 ![375676730-b5d94762-f4ca-4eaa-9026-fd625356f97a](https://github.com/user-attachments/assets/5431f32b-7ee7-46f7-92da-b8712e8ba4c1)
 
+![The-True-Meaning-of-Creative-Talent-2-770x400@2x](https://github.com/user-attachments/assets/dfc657ab-7753-499a-9e57-961226b99974)
+
+![stage-or-podium-in-front-of-judges-judging-them-in-cartoon-illustration-vector](https://github.com/user-attachments/assets/fd928b4c-53b5-4400-86db-bb78d0d30a07)
 

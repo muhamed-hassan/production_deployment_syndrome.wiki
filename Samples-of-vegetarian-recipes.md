@@ -26,6 +26,10 @@
 
 **`Hint:`** This modification is not applicable on ground-meat
 
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
+
 ***
 ***
 
@@ -62,6 +66,10 @@
 
 **`Hint:`** This modification is not applicable on ground-meat
 
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
+
 ***
 ***
 
@@ -96,6 +104,10 @@
 
 **`Hint:`** This modification is not applicable on ground-meat
 
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
+
 ***
 ***
 
@@ -126,6 +138,10 @@
 * After that **first hour**, start using the aforementioned recipe of cooking the green beans as it is by **adding its expected time of cooking**, so they will be cooked well together
 
 **`Hint:`** This modification is not applicable on ground-meat
+
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
 
 ***
 ***
@@ -160,6 +176,10 @@
 
 **`Hint:`** This modification is not applicable on ground-meat
 
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
+
 ***
 ***
 
@@ -184,6 +204,10 @@
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
 
 ![sg-11134201-7rdxt-lzpxuqsd12iv8f](https://github.com/user-attachments/assets/16b03921-cdbd-48bd-8e55-3558180d0276)
+
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
 
 ***
 ***
@@ -210,6 +234,10 @@
 ![sg-11134201-7rdxt-lzpxuqsd12iv8f](https://github.com/user-attachments/assets/16b03921-cdbd-48bd-8e55-3558180d0276)
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
+
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
 
 ***
 ***
@@ -244,5 +272,7 @@
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
 
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
 
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
 

@@ -223,7 +223,12 @@
   - water
 
 * Finalization:
-  - add some [cumin](https://en.wikipedia.org/wiki/Cumin) or [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+  - add some [cumin](https://en.wikipedia.org/wiki/Cumin) 
+  - **`OR`**
+  - add pre-prepared tomato sauce that is mixed on fire well using the below ingredients:
+    - raw tomato sauce
+    - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
+    - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
 * Can be eaten with bread
 

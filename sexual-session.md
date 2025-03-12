@@ -1,8 +1,13 @@
 # `Hint:` [make-up](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face) for both [males and females](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) makes you as clowns 🤡. 
 
 ***
+***
+***
+***
 
-## Before: 
+# Marital intercourse:
+
+### Before: 
 
 * Go to toilet to clean your body from pee and poop
 

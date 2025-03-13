@@ -12,6 +12,10 @@
 
 # [Baby](https://en.wikipedia.org/wiki/Infant) caring 👶 🍼 from its mother and father ONLY without any **external interference 🛡 ⛔ 🚫**:
 
+Upon giving birth, the husband have to register the baby officially as a new citizen following the paperwork of [birth certificate](https://en.wikipedia.org/wiki/Birth_certificate).
+
+Then, there is a parental follow-up over the [national ID](https://en.wikipedia.org/wiki/National_identification_number) when the born baby become a mature person.
+
 * [Custom made milk 🍼 ✅ 💯](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Custom-made-milk) NOT [breast feeding 🛡 ⛔ 🚫](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/breast-feeding)
 * [Protective wear for outputs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Protective-wear-for-outputs) of [digestive system](https://en.wikipedia.org/wiki/Human_digestive_system) where this output 💩 is considered the accumulation of the cleaning process of the internal-organs of the human-body
 * Moderate room temperature 🌡

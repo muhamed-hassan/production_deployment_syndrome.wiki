@@ -123,3 +123,5 @@ It has the [symptoms](https://en.wikipedia.org/wiki/Signs_and_symptoms) of [fago
 
 ![stage-or-podium-in-front-of-judges-judging-them-in-cartoon-illustration-vector](https://github.com/user-attachments/assets/fd928b4c-53b5-4400-86db-bb78d0d30a07)
 
+![9742-narcissistic-personality-disorder](https://github.com/user-attachments/assets/54a17c72-3808-4e29-ae7a-84a74298240e)
+

@@ -3,9 +3,9 @@
 * Raising [animals](https://en.wikipedia.org/wiki/Animal) as [sheeps 🐏](https://en.wikipedia.org/wiki/Sheep), [ducks 🦆](https://en.wikipedia.org/wiki/Duck), [chickens 🐔](https://en.wikipedia.org/wiki/Chicken), [dogs 🐶](https://en.wikipedia.org/wiki/Dog), [cats 🐱](https://en.wikipedia.org/wiki/Cat), ..., etc.
 
 * [Pickling](https://en.wikipedia.org/wiki/Pickling) (It causes bad smell 💨 🤢 🤮 to both human body and home besides [poisoning](https://en.wikipedia.org/wiki/Poison) the [human body](https://github.com/muhamed-hassan/self-care/wiki/Human-body) at some point of time):
-  - [Fish 🐟 🐠 🐡 🦈 🦐](https://en.wikipedia.org/wiki/Fish) (Fese5)
-  - [Cheese 🧀](https://en.wikipedia.org/wiki/Cheese) (mesh)
-  - [Vegetables 🍋 🍅 🍆 🥔 🥕 🌶 🥒 🥦](https://en.wikipedia.org/wiki/Vegetable) (torshi)
+  - Fish 🐟 🐠 🐡 🦈 🦐
+  - Cheese 🧀
+  - Vegetables 🍋 🍅 🍆 🥔 🥕 🌶 🥒 🥦
 
 * Raising plants into home whether you bought it yourself or did it at home based on the nasty [bio-garbage 🤢 💩 🤮](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/bio%E2%80%90garbage) of unwanted food. 
 

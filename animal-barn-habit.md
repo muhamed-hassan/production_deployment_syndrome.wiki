@@ -19,10 +19,6 @@
 
 ![4202222155946426723103](https://user-images.githubusercontent.com/17825804/225892363-8c9eb48a-4b27-4cd4-950c-e21192dbe11f.jpg)
 
-![elaosboa48327](https://user-images.githubusercontent.com/17825804/225892382-be1f520e-d55d-4eef-aa0e-9078ac6ba5e1.jpg)
-
-![الرنجة](https://user-images.githubusercontent.com/17825804/225892401-550fdbbb-76c1-4469-8dd4-8eebda80b7af.jpg)
-
 ![maxresdefault](https://user-images.githubusercontent.com/17825804/225891386-47006679-6076-4591-82e1-7845f67ae69c.jpg)
 
 ![514](https://user-images.githubusercontent.com/17825804/225891411-bee90e7f-9714-4b7d-8a99-834cc937f03b.png)

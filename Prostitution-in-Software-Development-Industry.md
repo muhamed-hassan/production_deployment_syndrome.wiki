@@ -117,6 +117,10 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 
 ***
 
+![3ed6fb07f5c9475c9402968fafe0b73beba5dd76](https://github.com/user-attachments/assets/8c6b53a8-f379-45c9-96cb-3afc94821e9c)
+
+![ioi_felhivas1](https://github.com/user-attachments/assets/a3034013-8ba3-439a-897b-13642b50941d)
+
 ![wp11076841](https://user-images.githubusercontent.com/17825804/224815664-cc72efb0-6856-4e86-899b-0b39b0cad8a5.jpg)
 
 ![1943699009_o](https://user-images.githubusercontent.com/17825804/232772432-ef363ca1-7635-4747-8507-5cff38b45697.png)

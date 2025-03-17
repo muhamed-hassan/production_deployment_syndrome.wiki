@@ -2,6 +2,10 @@
 
 ![ioi_felhivas1](https://github.com/user-attachments/assets/a3034013-8ba3-439a-897b-13642b50941d)
 
+![0_doNNzbpoTrv1KV9n](https://github.com/user-attachments/assets/1b75a711-d831-459c-a32a-cdfe381190da)
+
+![672e0fad4b2fa897097b-2ac89122-n-t7WWdsZjMY-Fw](https://github.com/user-attachments/assets/d1c9036d-36d4-4f1a-9995-19368ab548d6)
+
 ![wp11076841](https://user-images.githubusercontent.com/17825804/224815664-cc72efb0-6856-4e86-899b-0b39b0cad8a5.jpg)
 
 ![1943699009_o](https://user-images.githubusercontent.com/17825804/232772432-ef363ca1-7635-4747-8507-5cff38b45697.png)

@@ -172,3 +172,7 @@ Always teach 📚 yourself keeping your [personal boundaries](https://en.wikiped
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 15 ) But if they endeavor to make you associate with Me that of which you have no knowledge, do not obey them but accompany them in [this] world with appropriate kindness and follow the way of those who turn back to Me [in repentance]. Then to Me will be your return, and I will inform you about what you used to do.` [Sura Luqman - Aya 15]
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 125 ) Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best. Indeed, your Lord is most knowing of who has strayed from His way, and He is most knowing of who is [rightly] guided.` [Sura An-Nahl - Aya 125]
+
+***
+
+# [Domestic violence](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Domestic-violence)

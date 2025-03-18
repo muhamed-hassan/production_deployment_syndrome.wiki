@@ -40,4 +40,19 @@
 ***
 ***
 
-# [Sexual harassment](https://en.wikipedia.org/wiki/Sexual_harassment) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
+# [Sexual harassment](https://en.wikipedia.org/wiki/Sexual_harassment) in workplace ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
+
+![Signs-of-sexual-harassment](https://github.com/user-attachments/assets/86e46bb6-973c-45c3-a40a-90fe2f3c2298)
+
+![Active-bystander-training-1](https://github.com/user-attachments/assets/351bf376-846c-46b0-9610-b6b44c31d28b)
+
+![EQS-Blog_Sexual-Harassment](https://github.com/user-attachments/assets/a916cffc-3176-462a-9107-001043e4ce0d)
+
+![How-to-Prove-Sexual-Harassment-at-a-Workplace-in-California-2022](https://github.com/user-attachments/assets/c6ba0e13-bcb0-4158-a0a8-f50719ee1fed)
+
+![HR-fit-Harassment-1170x781](https://github.com/user-attachments/assets/708172bf-7bf8-4a28-93fd-db0afdb85057)
+
+![improper-conduct-for-the-office](https://github.com/user-attachments/assets/b2de2509-ee54-4d0a-9776-4e129fa84854)
+
+![sexual-banner](https://github.com/user-attachments/assets/1c90fa6b-ce0a-42cb-a5ca-d7a225329581)
+

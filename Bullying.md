@@ -23,4 +23,4 @@
 ***
 ***
 
-# Workplace bullying ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
+# [Workplace bullying](https://en.wikipedia.org/wiki/Workplace_bullying) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌

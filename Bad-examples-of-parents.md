@@ -176,3 +176,7 @@ Always teach 📚 yourself keeping your [personal boundaries](https://en.wikiped
 ***
 
 # [Domestic violence](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Domestic-violence)
+
+***
+
+# [Bullying](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bullying)

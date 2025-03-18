@@ -39,3 +39,5 @@
 
 ***
 ***
+
+# [Sexual harassment](https://en.wikipedia.org/wiki/Sexual_harassment) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌

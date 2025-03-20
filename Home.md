@@ -30,18 +30,6 @@ There is no capacity planning per department. Because there is an **over-capacit
 
 The **fuck-process** of old-people is in-progress globally because of their procrastination and laziness.
 
-متلازمة-أصحاب-البلد (متلازمة أسياد البلد زى العربجية اللى بحمار فى الشارع) => الحرامية اللى قاعدين بلطجة فى أراضى الدولة وضع-يد بدون الشكل القانونى عالمياً وهو [حق الإنتفاع عن طريق تملك وحدة سكنية كاملة بالمرافق من الدولة بالحجز منها](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) وليس الإستيلاء عليها بالبلطجة كقبائل رجال الأعمال البدوية
-
-[**Country-owners-syndrome**](https://github.com/muhamed-hassan/self-care/wiki/Life-Advice#warning--) AKA the [business-owners-nomadic-tribes-thugs](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) who stole the country's lands without using their right in getting a flat with utilities via buying from the government not stealing.
-
-قول الصواب والخطأ فى وقت واحد تعبر عن عدم أهلية الشخص فى الاندماج فى الحياة ولابد من عزله فى مصحة عقلية للعلاج فورا وعدم اخذ كلامه فى الحسبان
-
-Saying right and wrong at the same time represents a critical mental disorder which shall put the patient under a psychiatry-care immediately.
-
-Uncontacted uneducated isolated nomadic people considered terrorists without citizenship if they couldn't integrate into a country under the umbrella of a government AKA abiding by its law and order.
-
-علية القوم تطلق على مجموعات البلطجية الحثالة ولاد المتناكة المعرصين حيث أنهم يعتقدون أنهم فوق البشر لمجرد تملكهم لنقود مزورة لا قيمة لها.
-
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/88e9c493-fa73-42d7-be6d-314910f6bc48)
 
 ***

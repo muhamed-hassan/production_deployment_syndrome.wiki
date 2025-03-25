@@ -62,8 +62,6 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 # Examples of pregnant clothes:
 
-![406357461ec6c28aaf7d576f5c4d0f06](https://github.com/user-attachments/assets/7ea3a4c5-4ae4-4f68-a830-6449f0754708)
-
 ![Maternity-dress-Philadelphia-0005-scaled](https://github.com/user-attachments/assets/14e8204d-7f32-48d7-abf9-58b46c4ceb53)
 
 ![Slide_1](https://github.com/user-attachments/assets/5d4e7db8-35a6-46db-b97b-c60833cc2a2d)

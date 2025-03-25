@@ -67,3 +67,8 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 ![Slide_1](https://github.com/user-attachments/assets/5d4e7db8-35a6-46db-b97b-c60833cc2a2d)
 
 ![l_20231-s3fl46z8-gxl-85-61-89-176_a](https://github.com/user-attachments/assets/5742cc1a-5fe0-4419-8250-980be84b670e)
+
+![l_20241-s41122z8-lrr-83-61-92-174_a](https://github.com/user-attachments/assets/ea40dc64-667a-4928-b97d-4d586e52befc)
+
+![D242868BLU_FR](https://github.com/user-attachments/assets/a0ee9b33-e565-47ed-b9f6-dc6929c44c62)
+

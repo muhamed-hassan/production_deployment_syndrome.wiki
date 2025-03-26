@@ -56,4 +56,10 @@
 
 ![Untitled](https://github.com/user-attachments/assets/aa5d2777-7078-4391-a713-b90f4824ff35)
 
+***
+
+![A_cartoon-style_illustration_of_a_woman_farting,_p](https://github.com/user-attachments/assets/33e396db-ebf5-4d26-8705-7a1a5a188865)
+
+![affa5fc7-ac4f-4047-a4ed-05bb584804ca](https://github.com/user-attachments/assets/3e3e0154-8232-4388-a03b-a87080b5eef7)
+
 

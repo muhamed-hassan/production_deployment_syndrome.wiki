@@ -10,6 +10,14 @@
 * Raising plants into home whether you bought it yourself or did it at home based on the nasty [bio-garbage 🤢 💩 🤮](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/bio%E2%80%90garbage) of unwanted food. 
 
 * Collecting waste of plastics, cans, old clothes, and others inside home to be used later as an alternative of [custom-specialized-stuff](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/custom%E2%80%90specialized%E2%80%90stuff-to-keep-food-and-similar-things).
+
+***
+***
+
+# Samples of home pets:
+
+![pets_large](https://github.com/user-attachments/assets/8a60a9ed-2c9d-4b75-b6ba-d6ac42b155f0)
+
  
 
 

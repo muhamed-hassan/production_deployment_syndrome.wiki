@@ -52,7 +52,7 @@
 
 ![fried-okra-32](https://github.com/user-attachments/assets/f2eb1eb6-d13b-4b7a-809d-30d8ae690e57)
 
-![teeba okra_1597057952](https://github.com/user-attachments/assets/9f95ebd8-51b6-47a2-a18e-01eb4caefa23)
+![crown_farms_okra_cut_300g_101959_T1](https://github.com/user-attachments/assets/1da3c0d2-794f-4dd6-882f-4b25fd250fc9)
 
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
 

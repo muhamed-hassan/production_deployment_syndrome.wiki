@@ -14,6 +14,7 @@
 * Mix the ingredients well
 
 * **1 hour** using `medium heat level` well covered using the largest burner
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need
 
 * Finalization:
   - Heat 🔥 the oven for **10 mins** before putting the casserole

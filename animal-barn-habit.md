@@ -18,6 +18,13 @@
 
 ![pets_large](https://github.com/user-attachments/assets/8a60a9ed-2c9d-4b75-b6ba-d6ac42b155f0)
 
+***
+
+# Samples of home plants:
+
+![Osofsky_Oct19-5](https://github.com/user-attachments/assets/0b06ada7-8bd5-4697-b090-3b9a22cfcd6d)
+
+
  
 
 

@@ -15,3 +15,12 @@
 ![61boq-ApXaL _AC_UF894,1000_QL80_](https://github.com/user-attachments/assets/b568ca96-654a-4287-b592-31553d86bbdc)
 
 ![71POnd9wdGL _AC_UF894,1000_QL80_](https://github.com/user-attachments/assets/7c32c18f-d665-48cf-bc75-9ae8c722287c)
+
+### `Optional tools`, if you can not make it using the knife:
+
+![Effective-Stainless-Steel-Potato-Cutter-Veg-Slicer-Potato-Chipper-Kitchen-Helper_jpg_1024x](https://github.com/user-attachments/assets/da295f68-70df-40b8-9116-8004f7eeed4f)
+
+![s-l1600](https://github.com/user-attachments/assets/bc8c7aad-44c1-42ac-b77a-33bce72a746a)
+
+
+

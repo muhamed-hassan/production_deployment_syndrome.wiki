@@ -4,7 +4,7 @@
 
 * boil the pasta in water till it becomes well cooked 
 
-* prepare the tomato sauce on fire as below:
+* prepare the tomato sauce on fire 🔥 as below:
   - mix the below together:
     - raw tomato sauce
     - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)

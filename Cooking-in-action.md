@@ -52,11 +52,11 @@ The `next state` is using fire 🔥 through [gas-stove](https://en.wikipedia.org
 
 # Individual class :
 
-## Option 1 [3 burners capacity] Gas stove that includes an oven:
+## `Option 1` [3 burners capacity] Gas stove that includes an oven:
 
 ![techimpex-mariner-stainless-steel-gas-stove-deluxe-3-burners](https://github.com/user-attachments/assets/002dde10-2f0e-4dd4-bde7-452e158d9436)
 
-## Option 2 [2 burners capacity] Cooktop:
+## `Option 2` [2 burners capacity] Cooktop:
 
 
 

@@ -10,9 +10,9 @@
 
 ![rinnig-oven-glove-grey__0918261_pe786434_s5](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/65467ee6-11af-4fa6-a584-59fa7493cd00)
 
-![rinnig-tea-towel-white-dark-grey-patterned__0813216_pe772338_s5](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/2f4dd4a5-9457-49f1-b9a7-3ca34381b053)
+![1681165873463](https://github.com/user-attachments/assets/10f5784a-592b-42fc-8584-fc15dd0887a0)
 
-![rinnig-tea-towel-white-dark-grey-patterned__0918268_pe786441_s5](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/1bbb5d5f-a3dc-4534-9901-16d7bd27eb93)
+![essential-dish-towel-group-yarn-dyed-HNY 500 75 040](https://github.com/user-attachments/assets/56a7f018-0568-4890-b8a7-5a76a7d76773)
 
 ![mariatheres-apron-grey__0918051_pe786112_s5](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/01e2df5f-7896-4ee5-a162-aa402b5848ba)
 

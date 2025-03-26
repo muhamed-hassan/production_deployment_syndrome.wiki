@@ -56,7 +56,7 @@
 
 # [Broth](https://en.wikipedia.org/wiki/Broth) ☠ 💩 🏳️‍🌈 is the UNSAFE way of cooking meats, poultry, and vegetables:
 
-![Untitled](https://github.com/user-attachments/assets/aa5d2777-7078-4391-a713-b90f4824ff35)
+
 
 ***
 

@@ -14,7 +14,3 @@
 
 ![essential-dish-towel-group-yarn-dyed-HNY 500 75 040](https://github.com/user-attachments/assets/56a7f018-0568-4890-b8a7-5a76a7d76773)
 
-![mariatheres-apron-grey__0918051_pe786112_s5](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/01e2df5f-7896-4ee5-a162-aa402b5848ba)
-
-![mariatheres-apron-grey__1014488_pe829670_s5](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/97473167-8fb6-41f6-9ddf-286db373e2a7)
-

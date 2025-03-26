@@ -58,7 +58,7 @@ The `next state` is using fire 🔥 through [gas-stove](https://en.wikipedia.org
 
 ## `Option 2` [2 burners capacity] Cooktop:
 
-
+![Portable-Stainless-Steel-Two-Cooktops-Gas-Stove-2](https://github.com/user-attachments/assets/f8871adf-fbab-4b63-800b-c6614df01caa)
 
 ***
 ***

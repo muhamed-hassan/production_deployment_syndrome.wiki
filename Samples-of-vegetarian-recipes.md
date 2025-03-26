@@ -20,7 +20,7 @@
 
 ### You can make this recipe non vegan one as well if you would like:
 
-* You need to cook [the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
+* You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
 * After that **first hour**, start using the aforementioned recipe of cooking the zucchini as it is by **adding its expected time of cooking**, so they will be cooked well together
 
@@ -60,7 +60,7 @@
 
 ### You can make this recipe non vegan one as well if you would like:
 
-* You need to cook [the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
+* You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
 * After that **first hour**, start using the aforementioned recipe of cooking the okra as it is by **adding its expected time of cooking**, so they will be cooked well together
 
@@ -98,7 +98,7 @@
 
 ### You can make this recipe non vegan one as well if you would like:
 
-* You need to cook [the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
+* You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
 * After that **first hour**, start using the aforementioned recipe of cooking the peas as it is by **adding its expected time of cooking**, so they will be cooked well together
 
@@ -133,7 +133,7 @@
 
 ### You can make this recipe non vegan one as well if you would like:
 
-* You need to cook [the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
+* You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
 * After that **first hour**, start using the aforementioned recipe of cooking the green beans as it is by **adding its expected time of cooking**, so they will be cooked well together
 
@@ -170,7 +170,7 @@
 
 ### You can make this recipe non vegan one as well if you would like:
 
-* You need to cook [the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section) into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
+* You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
 * After that **first hour**, start using the aforementioned recipe of cooking the white beans as it is by **adding its expected time of cooking**, so they will be cooked well together
 

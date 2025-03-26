@@ -50,9 +50,15 @@ The `next state` is using fire 🔥 through [gas-stove](https://en.wikipedia.org
 
 ![ferre-f9s60gf-in-90cm-gas-range-cooker-with-double-turbo-fan-6-burner1-wok](https://github.com/user-attachments/assets/e84f51b5-30c3-4377-a086-781f6f120085)
 
-# Individual class [3 burners capacity]:
+# Individual class :
+
+## Option 1 [3 burners capacity] Gas stove that includes an oven:
 
 ![techimpex-mariner-stainless-steel-gas-stove-deluxe-3-burners](https://github.com/user-attachments/assets/002dde10-2f0e-4dd4-bde7-452e158d9436)
+
+## Option 2 [2 burners capacity] Cooktop:
+
+
 
 ***
 ***

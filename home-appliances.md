@@ -45,7 +45,7 @@ Just follow the instructions of the store. No need to memorize anything.
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator) => **You can clean it via dried cleaning rag not as countryside savage dogs do using running water, then it'll need an immediate maintenance if it's not shutdown completely**
     - [Gas stove](https://en.wikipedia.org/wiki/Gas_stove) [5 burners capacity]
     - [Clothes washing machine](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Clothes-washing-machine)
-    - [Kitchenware](https://en.wikipedia.org/wiki/Kitchenware) as [food processor](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/food-processors)
+    - [Kitchenware](https://en.wikipedia.org/wiki/Kitchenware)
     - [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
     - [Dish rack drainer](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Dish-rack-drainer)
     - [Eating table](https://en.wikipedia.org/wiki/Table_(furniture)) => **2 persons capacity, then increase it per kid**

@@ -12,8 +12,6 @@ Which means no harm for all involved parties in the [contract 📄 🖊](https:/
 
 More [education](https://en.wikipedia.org/wiki/Education) will not affect that much, it's just an education-type for certain purpose in life.
 
-**[`Exceptional cases`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Exceptional-cases-in-marriage-worldwide) in marriage worldwide which represents humanity and doesn't represent usual cases in marriage.**
-
 ![forced-marriage-image](https://github.com/user-attachments/assets/36df5a80-50db-44d3-b8b2-4e0bd17bfcef)
 
 ![1_tCcUGqAReoKTYAneCAqLiA](https://github.com/user-attachments/assets/3dc8747d-e7a1-48bb-b875-600604324597)

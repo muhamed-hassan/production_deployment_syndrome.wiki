@@ -1,4 +1,4 @@
-# Instructions:
+# Instructions to cook pieces of meat or poultry:
 
 * Ingredients (quantity is based on your preference):
   - pieces of meat or poultry 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on top of the casserole after mixing them well with the ingredients 
@@ -14,7 +14,8 @@
 * Mix the ingredients well
 
 * **1 hour** using `medium heat level` well covered using the largest burner
-  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need
+  - adding the cover will increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked faster
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) `upon need`
 
 * Finalization:
   - Heat 🔥 the oven for **10 mins** before putting the casserole

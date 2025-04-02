@@ -33,6 +33,8 @@
   - suffering from [NPD](https://en.wikipedia.org/wiki/Narcissistic_personality_disorder)
   - suffering from [homosexuality](https://en.wikipedia.org/wiki/Homosexuality)
   - suffering from [stuttering](https://en.wikipedia.org/wiki/Stuttering)
+  - suffering from [paranoia](https://en.wikipedia.org/wiki/Paranoia)
+  - suffering from [schizophrenia](https://en.wikipedia.org/wiki/Schizophrenia)
 
 * Her appearance causes panic to you as thugs because it irritates your instincts as clothes, body shape, ... etc
   - An [eccentric](https://en.wikipedia.org/wiki/Eccentricity_(behavior)) person

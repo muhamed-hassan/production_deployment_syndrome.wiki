@@ -14,12 +14,14 @@ Approximate cooking time on fire is **2 hours** with observation, to disjoint th
 
 There is a [spread misconception](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Misconception-about-buying-meats) about buying / eating meat or poultry. 
 
-Meat is called **MEAT** not by strange non-sense names of cuts which means saying:
+### Meat is called **MEAT** not by strange non-sense names of cuts which means saying:
+
 * I want 1 kg (2 pounds) of beef, 
 * I want 0.5 kg (1 pound) of sheep meat,
 * ...
 
-Poultry can be bought as below examples:
+### Poultry can be bought as below examples:
+
 * I want a whole chicken or duck,
 * I want 1 leg from a chicken,
 * I want 2 breasts from a duck,
@@ -27,7 +29,7 @@ Poultry can be bought as below examples:
 
 Also keep away from uneatable parts in the animal. Just check the below eatable parts after well cleaning by running water before cooking it.
 
-### You SHOULD buy from the butcher that belongs to the `ministry-of-agriculture` not as the case globally:
+## You SHOULD buy from the butcher that belongs to the `ministry-of-agriculture` not as the case globally 🌍:
 
 * a clean frozen **`boneless`** meat (cow or sheep)
 

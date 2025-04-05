@@ -96,9 +96,9 @@ Also keep away from uneatable parts in the animal. Just check the below eatable 
 
 ![484171235](https://github.com/user-attachments/assets/81738602-6670-4419-a4c8-a3a63243797e)
 
-![DUCK-WH-FRZ-EA-2 5KG_530x@2x](https://user-images.githubusercontent.com/17825804/227719662-7ecc6c32-ec13-4b3b-be83-c12972d06f80.png)
-
 ## Whole duck:
+
+![DUCK-WH-FRZ-EA-2 5KG_530x@2x](https://user-images.githubusercontent.com/17825804/227719662-7ecc6c32-ec13-4b3b-be83-c12972d06f80.png)
 
 ![Wild_Meat_Company291_gressingham-whole_web](https://user-images.githubusercontent.com/17825804/227719645-e5887d04-eb6b-40c0-a64b-1339b53a0bc8.png)
 

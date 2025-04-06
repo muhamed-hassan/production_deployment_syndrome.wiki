@@ -2,7 +2,7 @@
 
 ### [How to do parenting?](https://www.wikihow.com/Category:Parenting)
 
-# **`PAID`** vacations for [females ♀️](https://en.wikipedia.org/wiki/Female) to balance between the work 🏢 and the family 👨‍👩‍👧‍👦 that SHOULD exist globally 🌍 per country.
+# `PAID` vacations for [females ♀️](https://en.wikipedia.org/wiki/Female) to balance between the work 🏢 and the family 👨‍👩‍👧‍👦 that SHOULD exist globally 🌍 per country.
 
 * Maternity leave 🤰
   - 9 months of pregnancy 

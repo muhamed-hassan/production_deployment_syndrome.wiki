@@ -2,11 +2,16 @@
 
 ### [How to do parenting?](https://www.wikihow.com/Category:Parenting)
 
-### Always ask your [workplace](https://en.wikipedia.org/wiki/Workplace) about the details of the [parental leave](https://en.wikipedia.org/wiki/Parental_leave) to have enough time ⏱ to balance between your work 🏢 and your family 👨‍👩‍👧‍👦 regardless if you're a [male ♂️](https://en.wikipedia.org/wiki/Male) or a [female ♀️](https://en.wikipedia.org/wiki/Female).
+# **PAID** vacations for [females ♀️](https://en.wikipedia.org/wiki/Female) to balance between the work 🏢 and the family 👨‍👩‍👧‍👦 that SHOULD exist globally 🌍 per country.
 
-### Special vacations for [females ♀️](https://en.wikipedia.org/wiki/Female) to be asked upon need as well:
-* **Maternity Leave 🤰**
-* **Unpaid Leave** to cover the home and kids if this responsibility becomes heavy a bit and intersect with daily work.
+* Maternity leave 🤰
+  - 9 months of pregnancy 
+  - PLUS 1 month of recovery period after giving the birth
+
+* Childcare leave
+  - Since day 1 of giving the birth till enrolling the kid in the 1st year of the primary school
+
+### Working hours shall be aligned with school hours if the female got kids, because she will be responsible about getting them to school and brining them back.
 
 ***
 

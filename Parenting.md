@@ -12,6 +12,7 @@
   - Since day 1 of giving the birth till enrolling the kid in the 1st year of the primary school
 
 ### Working hours shall be aligned with school hours if the female ♀️ got kids, because she will be responsible about getting them to school before going to work and bringing them back after the work.
+  * **Exceptional case:** it can happen in case of the mother's sickness, where the husband have to ask for a permission to leave the work early to bring back the kid after the school
 
 ***
 

@@ -12,6 +12,10 @@
 
 ![5288370](https://github.com/user-attachments/assets/e1b28bf5-2eda-44ae-a813-b8d0cbd8b8c3)
 
+![Bauchlage original](https://github.com/user-attachments/assets/a63d04b6-3180-4dd7-8a5f-5f00c52923eb)
+
+![MDRUM_NUDE_BREASTFEEDING_LACTAVIST-11](https://github.com/user-attachments/assets/bcdf1a65-41ee-4864-8e8d-950acedb6018)
+
 ![If_You_re_Experiencing_Breastfeeding_Aversion_You_re_Not_Alone](https://github.com/user-attachments/assets/9c488cc9-ba30-465a-8078-0c9bf3879d2c)
 
 ![woman-with-c-section-and-nipple-shield](https://github.com/user-attachments/assets/ed49250f-333a-48e1-b97d-af5c03a1c462)

@@ -4,6 +4,8 @@
 
 ![giphy (4)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/7d37e946-38a4-4e54-8ae3-93b05650c302) 
 
+![ftop ru_36671](https://github.com/user-attachments/assets/4d54a326-0c6c-4d99-9a7a-e81ece0d5b2c)
+
 ***
 
 # Bad examples inspired from countryside savage dogs 🛡 ⚠ ⛔ 🚫 ❌:

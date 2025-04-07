@@ -10,10 +10,6 @@
 
 ![Can_You_Use_Breastfeeding_as_a_Form_of_Birth_Control](https://github.com/user-attachments/assets/fdd30887-4bd8-4ad0-aeee-d71584eea6a6)
 
-![breastfeeding-triplets-dublin-family-photographer-johanna-king-011](https://github.com/user-attachments/assets/c0c7e2c6-40bb-4b70-8278-2d3ab5d7cee1)
-
-![breastfeeding-woman-1600x900](https://github.com/user-attachments/assets/93d84274-a7d7-4fc4-a7be-462df22ee388)
-
 ![5288370](https://github.com/user-attachments/assets/e1b28bf5-2eda-44ae-a813-b8d0cbd8b8c3)
 
 ![erotic-breastfeeding-mamando-com-vontade-huge-juggs-daisy](https://github.com/user-attachments/assets/da8303a1-3de6-4c48-ae42-54f046df1a49)

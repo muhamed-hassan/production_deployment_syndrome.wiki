@@ -12,6 +12,10 @@
 
 ![5288370](https://github.com/user-attachments/assets/e1b28bf5-2eda-44ae-a813-b8d0cbd8b8c3)
 
+![If_You_re_Experiencing_Breastfeeding_Aversion_You_re_Not_Alone](https://github.com/user-attachments/assets/9c488cc9-ba30-465a-8078-0c9bf3879d2c)
+
+![woman-with-c-section-and-nipple-shield](https://github.com/user-attachments/assets/ed49250f-333a-48e1-b97d-af5c03a1c462)
+
 ![erotic-breastfeeding-mamando-com-vontade-huge-juggs-daisy](https://github.com/user-attachments/assets/da8303a1-3de6-4c48-ae42-54f046df1a49)
 
 ![natasha-starr-8](https://github.com/user-attachments/assets/2bd99152-15ca-46d5-b3a9-4e8e0da6cd68)

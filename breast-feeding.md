@@ -6,6 +6,8 @@
 
 ![ftop ru_36671](https://github.com/user-attachments/assets/4d54a326-0c6c-4d99-9a7a-e81ece0d5b2c)
 
+![347_1000](https://github.com/user-attachments/assets/903da133-ee3b-4a7e-8765-0c7c7de9c473)
+
 ***
 
 # Bad examples inspired from countryside savage dogs 🛡 ⚠ ⛔ 🚫 ❌:

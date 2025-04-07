@@ -2,6 +2,10 @@
 
 ![364332931-b26b3a7c-9715-45d4-81b1-ff40ea711e45](https://github.com/user-attachments/assets/c6e5002f-8193-4e52-9e83-dfbcd1bf5891)
 
+![giphy (4)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/7d37e946-38a4-4e54-8ae3-93b05650c302) 
+
+![giphy (3)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/d88c6433-846b-4995-9efd-e529fe069dc3)
+
 ***
 
 # Bad examples inspired from countryside savage dogs 🛡 ⚠ ⛔ 🚫 ❌:
@@ -22,7 +26,6 @@
 
 ![nrm_1413196081-slut-walk-2103](https://github.com/user-attachments/assets/2bb725dd-41e4-4066-97be-49d92ae927d3)
 
-![giphy (4)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/7d37e946-38a4-4e54-8ae3-93b05650c302) 
+![how-to-milk-a-cow-by-hand](https://github.com/user-attachments/assets/368a0276-6913-4888-b33f-2f982f42d66f)
 
-![giphy (3)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/d88c6433-846b-4995-9efd-e529fe069dc3)
 

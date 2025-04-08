@@ -1,3 +1,5 @@
+![shutterstock_189429203](https://github.com/user-attachments/assets/0647ec37-f899-4f6e-a742-e6f549c402d7)
+
 # [Baby](https://en.wikipedia.org/wiki/Infant) caring 👶 🍼 from its mother and father ONLY without any **external interference 🛡 ⛔ 🚫**:
 
 Upon giving birth, the husband have to register the baby officially as a new citizen following the paperwork of [birth certificate](https://en.wikipedia.org/wiki/Birth_certificate).

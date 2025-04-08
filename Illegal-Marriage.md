@@ -50,7 +50,8 @@ Legal marriage is built on a [mature](https://en.wikipedia.org/wiki/Maturity_(ps
 
 After getting the **APPROVAL** ✅ of the bride's counselor, then you have to bring your parents for another meeting with the bride's parents to know each other as saying **HI 🖐** in a polite way without the existing fucken bullshit non-sense fights globally mate 😇.
 
-Bride's counselor shall buy a [**`marriage document`**](https://en.wikipedia.org/wiki/Marriage_certificate) from governmental authorities to fill it to continue the marriage procedures to legalize it.
+Bride's counselor shall buy a [**`marriage document`**](https://en.wikipedia.org/wiki/Marriage_certificate) 📄 🖊 from the governmental authorities to fill it to continue the marriage procedures that will be legalized later.
+  - It shall mention the compulsory flat model as **`[3 rooms, 1 living, 1 kitchen, 1 bathroom, 1 balcony]`**
 
 Male age **`SHOULD BE`** equal or greater than female's age by 5 years at the most. To avoid kids and weaklings marriage.
 
@@ -61,8 +62,6 @@ Think in the future as [males](https://en.wikipedia.org/wiki/Male) ♂️ and [f
 Also reading a bit in [**human rights**](https://en.wikipedia.org/wiki/Human_rights) to educate yourself well about your self-rights and its boundaries and avoiding crossing it subconsciously. Check this [guide](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/maintaining-privacy-between-couples) about maintaining privacy between couples.
 
 Beside that you need to teach yourselves how to [cook 🔪 🥄 🥘 🍱 🍖 🍲 🥧](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Cooking-in-action).
-
-Later a legal [contract 📄 🖊](https://en.wikipedia.org/wiki/Contract) is made to grant both parties (groom and bride) rights.
 
 After marriage a **`new governmental procedure`** shall be made to change the ownership of the **bought flat** from the man to both husband and wife.
 

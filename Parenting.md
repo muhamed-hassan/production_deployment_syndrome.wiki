@@ -20,6 +20,8 @@
 
 Upon giving birth, the husband have to register the baby officially as a new citizen following the paperwork of [birth certificate](https://en.wikipedia.org/wiki/Birth_certificate).
 
+There is a parental follow-up about the mandatory [vaccination](https://en.wikipedia.org/wiki/Vaccination) for the kid whether it'll be taken in the hospital or the school.
+
 Then, there is a parental follow-up over the [national ID](https://en.wikipedia.org/wiki/National_identification_number) when the born baby become a mature person.
 
 * [Custom made milk 🍼 ✅ 💯](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Custom-made-milk) NOT [breast feeding 🛡 ⛔ 🚫](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/breast-feeding)

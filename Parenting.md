@@ -46,6 +46,7 @@ As a female ♀️ because of your biological design, It's recommended ✅ to wo
 
 * Working in military (army or police) sector.
 * Working in construction sector using vocational education level.
+* Jobs that do not have paperwork as a main activity as working in food industry, vehicles manufacturing industry, or iron and steel industry, ..., etc.
 * ...
 
 ![2022_WarningSignsofSuicide_Infographic](https://github.com/user-attachments/assets/08df9c08-e753-46cb-a12e-5e65c4f7e410)

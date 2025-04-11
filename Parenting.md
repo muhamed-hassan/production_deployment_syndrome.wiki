@@ -38,7 +38,15 @@
 
 That being unemployed and having no good purpose in life causes [`depression`](https://en.wikipedia.org/wiki/Major_depressive_disorder) and can lead to [`suicide`](https://en.wikipedia.org/wiki/Suicide). So both husband and wife shall be attached to a [`legal job`](https://en.wikipedia.org/wiki/Work_(human_activity)) according to their responsibility level in life.
 
-Note to females ♀️, you have to utilize your education in a `legal job ✅` without discarding it by staying at home upon marriage. Your brain and body shall be in active state. You shall be able to interact with the surrounding society safely as your husband does - based on your biological type.
+Note to females ♀️, you have to utilize your education in a `legal job ✅` without discarding it by staying at home upon marriage. Your brain and body shall be in an active state. You shall be able to interact with the surrounding society safely ✅ as your husband does - based on your biological type.
+
+As a female ♀️ because of your biological design, It's recommended ✅ to work in jobs that do not include intense physical activities ❌.
+
+### Bad examples 💩 ⚠ 🚫 ❌ regardless of your education level (vocational education or university education):
+
+* Working in military (army or police) sector.
+* Working in construction sector using vocational education level.
+* ...
 
 ![2022_WarningSignsofSuicide_Infographic](https://github.com/user-attachments/assets/08df9c08-e753-46cb-a12e-5e65c4f7e410)
 

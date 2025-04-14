@@ -5,7 +5,7 @@
 * What do you do for living AKA what is your job as your job name without violating the privacy of your work as working as an **`Accountant`**?
 
 * Did you plan to [buy a flat from the government](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) or not yet via it's public channels for long term stay?
-  - Ground floor ☠ ❌ is not for living, you have to pick from the first floor ✅ and so on.
+  - Ground floor ☠ ❌ is not for suitable living, you have to pick from the first floor ✅ and so on.
   - Flat model: [3 rooms, 1 living, 1 kitchen, 1 bathroom, 1 balcony].   
   - Plan for flat utilities as:
     - [Gas](https://en.wikipedia.org/wiki/Gas) subscription 

@@ -6,7 +6,7 @@
 
 * Did you plan to [buy a flat from the government](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) or not yet via it's public channels for long term stay?
   - Ground floor ☠ ❌ is not for suitable living, you have to pick from the first floor ✅ and so on.
-  - Flat model: [3 rooms, 1 living, 1 kitchen, 1 bathroom, 1 balcony].   
+  - **Flat model:** [3 rooms, 1 living, 1 kitchen, 1 bathroom, 1 balcony].   
   - Plan for flat utilities as:
     - [Gas](https://en.wikipedia.org/wiki/Gas) subscription 
     - [Water 💧](https://en.wikipedia.org/wiki/Water) subscription 

@@ -18,7 +18,7 @@
   - does not take a shower regularly,
   - mouth smell
 
-* Putting on a perfume
+* Putting on makeup and perfume
 
 * Wearing jewelry as earrings and rings
 

@@ -10,6 +10,7 @@
   - grown beard without mustache
   - too long beard
   - too long hair
+  - mustache 
   - ...
 
 * He has a bad smell as:

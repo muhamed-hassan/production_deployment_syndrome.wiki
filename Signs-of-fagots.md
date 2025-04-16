@@ -59,6 +59,18 @@
 
 ![Mens-Fashion-Blogger-Grey-T-Shirt-Skinny-Jeans-Outfit](https://github.com/user-attachments/assets/c748cd7a-3d5d-4c10-9d5a-94009c41f97f)
 
+![AMP_img_5efec4016bdde](https://github.com/user-attachments/assets/92dca656-0957-453b-bbac-b3b7798be36d)
+
+![long_hair](https://github.com/user-attachments/assets/4b5041d4-020a-4679-94e7-9937e40f29c3)
+
+![mens_long_hairstyle](https://github.com/user-attachments/assets/1f858efd-f8ce-48dd-a8fa-a37224025206)
+
+![Ombre-Hairstyle-men-2-1024x1024](https://github.com/user-attachments/assets/a3d056b4-125c-463a-a9ac-be163842a106)
+
+![07-long-top-with-undercut](https://github.com/user-attachments/assets/fa90f0d8-5c6f-407b-8db3-8b5b5e995336)
+
+![15-top-knot](https://github.com/user-attachments/assets/0d2e74f8-26b0-43e2-a015-14210567cfec)
+
 ![menlonghairstyles-lukesabbat-806215aaab5d44e99e0a0ef839530a3f](https://github.com/user-attachments/assets/e1d8c67c-dc90-42ef-8435-f06411ec9ee4)
 
 ![twist-hairstyles-men-afro-long-ponytail-highlighted](https://github.com/user-attachments/assets/cc6eeb30-5ef0-44c5-be82-32713b035fce)

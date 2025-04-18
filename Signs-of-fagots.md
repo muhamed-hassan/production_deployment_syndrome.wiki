@@ -11,6 +11,7 @@
   - too long beard
   - too long hair
   - mustache 
+  - too long sideburns
   - ...
 
 * He has a bad smell as:

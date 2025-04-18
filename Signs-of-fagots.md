@@ -47,6 +47,10 @@
 
 ![mustache-05](https://github.com/user-attachments/assets/8ce4a8c5-9661-419d-9668-4d61bd279e18)
 
+![avc-mpg-card-how-to-trim-sideburns-long](https://github.com/user-attachments/assets/7f98129c-e846-4e2a-ad8b-06441c4409bc)
+
+![tp-how-to-trim-your-sideburnss-2](https://github.com/user-attachments/assets/b129b504-7403-4a04-a2b6-b3e85baa934a)
+
 ![07053-3-d blue_1](https://github.com/user-attachments/assets/11f55b41-9e0c-406f-b49e-4204bdf9a614)
 
 ![1Q9A3669_9c217f43-cb4e-4003-a349-988a8abcd2f0_1067x](https://github.com/user-attachments/assets/c705f757-e3bf-4df3-8912-810be15d3d51)

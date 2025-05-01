@@ -1,5 +1,13 @@
 # [What is tooth brushing?](https://en.wikipedia.org/wiki/Tooth_brushing)
 
+### Keep it as a habit ✅ 🌍:
+
+* It's better to wash your tooth at night before going to sleep.
+
+* Gargle your mouth using running water, when you wake up at the morning.
+
+* Gargle your mouth using running water after each meal.
+
 ![Brush_Teeth_Steps](https://user-images.githubusercontent.com/17825804/221113239-634b3f7b-dfbd-450b-bd27-dc4fb6d15eec.jpg)
 
 ![Brushing-Teeth-Hibicus-Dental-Satellite-Beach](https://user-images.githubusercontent.com/17825804/221113257-38fab6f4-c8b8-46ab-a9a5-1bb68fefeaa1.jpg)

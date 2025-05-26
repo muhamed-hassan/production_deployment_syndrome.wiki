@@ -6,7 +6,7 @@
 
 * Lustful voice tone because of being [sexually aroused](https://en.wikipedia.org/wiki/Sexual_arousal) and have no self control
 
-* Her hair is not well tied up like gorillas
+* Her hair is not well tied up like gorillas or she cut it
 
 * She has a bad smell 🤢 🤮 as:
   - farting in public, 
@@ -21,8 +21,6 @@
 * Do not cover her arm fully with proper clothes
 
 * Wearing [repulsive head coverings](https://github.com/muhamed-hassan/self-care/wiki/Countryside-head-covers) as nomadic barbarian head veil, niqab, khimar, african turban head wrap, and ... etc
-
-* She cut her hair
 
 * She has a brain malfunctioning as:
   - [saying illogical unconnected things during her normal talking](https://en.wikipedia.org/wiki/Antisocial_personality_disorder)

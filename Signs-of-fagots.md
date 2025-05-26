@@ -27,6 +27,8 @@
 
 * Has [signs of thugs](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries)
 
+* Does not cut his nails regularly
+
 * He has a brain malfunctioning as:
   - [saying illogical unconnected things during his normal talking](https://en.wikipedia.org/wiki/Antisocial_personality_disorder)
   - suffering from [ADHD](https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder)

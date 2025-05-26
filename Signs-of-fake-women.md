@@ -8,7 +8,7 @@
 
 * Her hair is not well tied up like gorillas
 
-* She has a bad smell as:
+* She has a bad smell 🤢 🤮 as:
   - farting in public, 
   - does not take a shower regularly, 
   - [does not clean herself well during the menstrual period](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-menstrual),

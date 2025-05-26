@@ -14,7 +14,7 @@
   - [does not clean herself well during the menstrual period](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-menstrual),
   - mouth smell
 
-* Putting on makeup and perfume
+* Putting on [makeup](https://github.com/muhamed-hassan/self-care/wiki/Make-up-is-a-dirt-to-the-face) and perfume
 
 * Wearing women's jewelry as earrings and rings
 

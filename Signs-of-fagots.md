@@ -14,7 +14,7 @@
   - too long sideburns
   - ...
 
-* He has a bad smell as:
+* He has a bad smell 🤢 🤮 as:
   - farting in public,
   - does not take a shower regularly,
   - mouth smell

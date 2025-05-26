@@ -42,19 +42,11 @@
 
 # Wives of fagots and her illegal parents might sell her in sex-shops if they have shortage in their fake money:
 
-![eZWw7ghx_dbVj_1024](https://github.com/user-attachments/assets/13fd26e4-9564-4e04-9175-e7645ef7c40a)
-
 ![f3a4c958-64ce-4fb7-810b-ec9039b96f3a](https://github.com/user-attachments/assets/3c72065c-b126-4b70-870d-71e8a9c8c884)
-
-![image](https://github.com/user-attachments/assets/a6b3b9e2-b47d-489c-8533-871c45925b42)
 
 ![l-intro-1695656613](https://github.com/user-attachments/assets/50b20877-c9d5-4f0d-8b79-b800a4db86fa)
 
 ![red-nail-varnish-11ml-02](https://github.com/user-attachments/assets/5f149892-bb9b-485f-9254-488e27b2a581)
-
-![Sexy-Slim-Tight-Long-Sleeve-Shirts-Deep-V-Neck-Women-Blouse-Crop-Tops-Lady-Skinny-Bare](https://github.com/user-attachments/assets/e42e020a-7bf0-43e3-836b-0649c3dad919)
-
-![shoulder-length-thick-curls-for-black-women](https://github.com/user-attachments/assets/72f5ed15-4d5f-4a36-94ed-7df8cade06eb)
 
 ![s-l1200](https://github.com/user-attachments/assets/ccdccd46-f442-4016-b750-54b134f00915)
 

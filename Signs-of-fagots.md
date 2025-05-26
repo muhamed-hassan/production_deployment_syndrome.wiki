@@ -19,7 +19,7 @@
   - does not take a shower regularly,
   - mouth smell
 
-* Putting on makeup and perfume
+* Putting on [makeup](https://github.com/muhamed-hassan/self-care/wiki/Make-up-is-a-dirt-to-the-face) and perfume
 
 * Wearing jewelry as earrings and rings
 

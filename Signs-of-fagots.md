@@ -6,7 +6,7 @@
 
 * Lustful voice tone because of being [sexually aroused](https://en.wikipedia.org/wiki/Sexual_arousal) and have no self control
 
-* Weird beard cuts and hair cuts which belong to gays
+* Weird [beard cuts](https://github.com/muhamed-hassan/self-care/wiki/Countryside-beard-shaving) and hair cuts which belong to gays
   - grown beard without mustache
   - too long beard
   - too long hair

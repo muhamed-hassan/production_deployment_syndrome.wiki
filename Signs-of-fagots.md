@@ -6,7 +6,7 @@
 
 * Lustful voice tone because of being [sexually aroused](https://en.wikipedia.org/wiki/Sexual_arousal) and have no self control
 
-* Weird [beard cuts](https://github.com/muhamed-hassan/self-care/wiki/Countryside-beard-shaving) and hair cuts which belong to gays
+* Weird [beard cuts](https://github.com/muhamed-hassan/self-care/wiki/Countryside-beard-shaving) and [hair cuts](https://github.com/muhamed-hassan/self-care/wiki/Countryside-hair-trimming) which belong to gays
   - grown beard without mustache
   - too long beard
   - too long hair
@@ -45,10 +45,6 @@
 ***
 ***
 
-![avc-mpg-card-how-to-trim-sideburns-long](https://github.com/user-attachments/assets/7f98129c-e846-4e2a-ad8b-06441c4409bc)
-
-![tp-how-to-trim-your-sideburnss-2](https://github.com/user-attachments/assets/b129b504-7403-4a04-a2b6-b3e85baa934a)
-
 ![07053-3-d blue_1](https://github.com/user-attachments/assets/11f55b41-9e0c-406f-b49e-4204bdf9a614)
 
 ![1Q9A3669_9c217f43-cb4e-4003-a349-988a8abcd2f0_1067x](https://github.com/user-attachments/assets/c705f757-e3bf-4df3-8912-810be15d3d51)
@@ -58,18 +54,6 @@
 ![DSC08873](https://github.com/user-attachments/assets/a7035f7c-4c3e-4f93-af9a-e341abd8ea90)
 
 ![Mens-Fashion-Blogger-Grey-T-Shirt-Skinny-Jeans-Outfit](https://github.com/user-attachments/assets/c748cd7a-3d5d-4c10-9d5a-94009c41f97f)
-
-![AMP_img_5efec4016bdde](https://github.com/user-attachments/assets/92dca656-0957-453b-bbac-b3b7798be36d)
-
-![long_hair](https://github.com/user-attachments/assets/4b5041d4-020a-4679-94e7-9937e40f29c3)
-
-![mens_long_hairstyle](https://github.com/user-attachments/assets/1f858efd-f8ce-48dd-a8fa-a37224025206)
-
-![Ombre-Hairstyle-men-2-1024x1024](https://github.com/user-attachments/assets/a3d056b4-125c-463a-a9ac-be163842a106)
-
-![07-long-top-with-undercut](https://github.com/user-attachments/assets/fa90f0d8-5c6f-407b-8db3-8b5b5e995336)
-
-![15-top-knot](https://github.com/user-attachments/assets/0d2e74f8-26b0-43e2-a015-14210567cfec)
 
 ![menlonghairstyles-lukesabbat-806215aaab5d44e99e0a0ef839530a3f](https://github.com/user-attachments/assets/e1d8c67c-dc90-42ef-8435-f06411ec9ee4)
 

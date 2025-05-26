@@ -6,7 +6,7 @@
 
 * Lustful voice tone because of being [sexually aroused](https://en.wikipedia.org/wiki/Sexual_arousal) and have no self control
 
-* Her hair is not well tied up like gorillas or she cut it
+* [Her hair is not well tied up like gorillas or she cut it](https://github.com/muhamed-hassan/self-care/wiki/Hairstyle-of-countryside)
 
 * She has a bad smell 🤢 🤮 as:
   - farting in public, 

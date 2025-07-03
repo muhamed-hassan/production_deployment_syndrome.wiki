@@ -37,6 +37,9 @@
   - suffering from [stuttering](https://en.wikipedia.org/wiki/Stuttering)
   - suffering from [paranoia](https://en.wikipedia.org/wiki/Paranoia)
   - suffering from [schizophrenia](https://en.wikipedia.org/wiki/Schizophrenia)
+  - suffering from [hubris](https://en.wikipedia.org/wiki/Hubris)
+  - suffering from [vanity](https://en.wikipedia.org/wiki/Vanity)
+  - suffering from [selfishness](https://en.wikipedia.org/wiki/Selfishness)
 
 * Her appearance causes panic to you as thugs because it irritates your instincts as clothes, body shape, ... etc
   - An [eccentric](https://en.wikipedia.org/wiki/Eccentricity_(behavior)) person

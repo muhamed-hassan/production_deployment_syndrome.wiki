@@ -1,6 +1,6 @@
 ![9164-alzheimers-disease](https://github.com/user-attachments/assets/e2113386-9296-46a9-bf62-eec5f39e0164)
 
-[**`Scientist 🤓 term`**](https://youtu.be/aVps7M4DH4s) is a definition of an [uneducated-sorcerer-whore](https://en.wikipedia.org/wiki/Autism).
+[**`Scientist 🤓 term`**](https://en.wikipedia.org/wiki/Scientist) is a definition of an [uneducated-sorcerer-whore](https://en.wikipedia.org/wiki/Autism).
 
 Watch out from [mother-fuckers-syndrome ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Extraversion_and_introversion). Just be a normal-educated-human ✅ 🌍 💯 not an asshole ☠. 
 

@@ -37,9 +37,6 @@
   - [i 2](https://youtu.be/42EUyK3yXlY)
   - [i 3](https://youtu.be/cvYw0QVwwg8)
 * How the fuck an [application (program)](https://en.wikipedia.org/wiki/Computer_program) can be built to support people in their life while they're speaking unrecognized [human language](https://en.wikipedia.org/wiki/Language)???? 
-  - Another topics in [data structures](https://en.wikipedia.org/wiki/Data_structure) and [algorithms](https://en.wikipedia.org/wiki/Algorithm) are used to recognize/interpret voice/words/text to do certain useful life services.
-    - [Speech Recognition](https://en.wikipedia.org/wiki/Speech_recognition)
-    - [Digital Image Processing](https://en.wikipedia.org/wiki/Digital_image_processing)
 
 ### [Video 1](https://www.youtube.com/watch?v=kGM4uYZzfu0)
 

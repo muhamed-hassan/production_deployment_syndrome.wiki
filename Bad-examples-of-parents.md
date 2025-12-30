@@ -1,11 +1,13 @@
 # [Warriors Signature 🤣 😉 🤗 😏 🙀](https://www.youtube.com/watch?v=XG2debKGves)
+
 * [Gangs got mad from the mark.](https://youtu.be/29kjvAey-EM) 
-* [✊ Happiness around the globe 🗺 regarding the first killing stone inside the heart of the mother fuckers 🤣.](https://youtu.be/vCFqpdHQzGs)
+
 * [Greetings to warriors, little sluts.](https://youtu.be/BoN-rkcb6v8)
 
 # [Kahkahat Al Entahakat 🤣](https://www.youtube.com/watch?v=oRrCRTgg8eM)
 
 ## [Just like animals](https://www.youtube.com/watch?v=qpgTC9MDx1o) AND [hypocrites in action](https://youtu.be/J3UesvwWdlA)
+
   * [Some documentaries for your brain cells growth](https://www.youtube.com/playlist?list=PL8WDfn06DASnul6oR5Xra6UrIG_3b_MKa)
 
 ## [Bad example ❌](https://www.youtube.com/watch?v=OZqGXbWlpbQ) of people who do not know their [human rights](https://en.wikipedia.org/wiki/Human_rights) yet besides [countryside savage people](https://en.wikipedia.org/wiki/Uncontacted_peoples) who inject 💉 [poisoned thoughts 💩](https://en.wikipedia.org/wiki/Terrorism) inside their [brain 🧠](https://en.wikipedia.org/wiki/Human_brain) to do such thing. So take care 🛡 ⛔ 🚫. If you want to take your right or express yourself, then there is a legal channels to do that through a [governing system](https://en.wikipedia.org/wiki/Government) that manages a [country](https://en.wikipedia.org/wiki/Country) not as [savage people](https://en.wikipedia.org/wiki/Uncontacted_peoples).

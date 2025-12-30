@@ -94,7 +94,6 @@
     - [i 18](https://youtu.be/1f0enCseRtg)
     - [i 19](https://youtu.be/-CTWcODu82Q)
     - [i 20](https://www.youtube.com/playlist?list=PL29BtMxD7i6Bx4jc7pv884ZgFx6BbP5qj)
-    - [Fake inapplicable DESIGN-PATTERNS ❌ that get stolen wrongly from **Object Oriented Programming Concepts ✅ 💯**](https://www.youtube.com/watch?v=rI4kdGLaUiQ)
     - [How comes ???](https://youtu.be/itAMazOukPY)
     - [Working without a university degree in information technology industry ❌](https://youtu.be/t5163nmV_2Y)
       - FYI/FYA => Kids shall take their time in [legal education](https://en.wikipedia.org/wiki/Education) to get a [university degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree) to know their [rights](https://en.wikipedia.org/wiki/Human_rights) well, so they can add a positive value to the society without turning into terrorists and criminals as the case now.
@@ -112,7 +111,6 @@
       -  يعنى مره مجنونة بتربى كتاكيت (حيوانات) فى البيت وبتطفشهم من غير ما تعرف نزلوا من الرحم بتاعها إزاى كأنهم خره على دماغ دين أمها
     - [Whore 😻](https://youtu.be/VZkOGJahBps)
     - ONLY slaves get sold in exchange of [something](https://youtu.be/q9xpyb6k_OE).
-    - [Prostitution = Hackathons ❌ = Competitive Programming ❌ = IQ ❌ = Money Laundering](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Prostitution-in-Software-Development-Industry)
     - **Mother fuckers parents**
       -  [who seizing their kids capabilities.](https://youtu.be/9K6pMrUXsUs)
       - [who forcing kids on working within illegal jobs](https://youtu.be/Wh3KS1cR7is)
@@ -136,7 +134,6 @@
   - [Crazy kids 11](https://www.youtube.com/watch?v=3Db6t_bySco)
   - [Crazy kids 12](https://youtu.be/4NPf8tH78Hg)
   - [Saklna wi estlwa7 🥚 🍳 AKA sharamet](https://youtu.be/6FlLp-lEwW8)
-  - [Crazy parents who used to ask for some services from witchers 🧙‍♂️ 🤢 😈 🤡 💩 😻 👎 🤮 🐷 🐭 🎃 🥋 ⚠ 🛡 ⛔ 🚫 ❌](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Jiggling)
 * [X 4](https://youtu.be/EpeN8VozPlo)
   - Mama and papa have no existence at all 💩.
   - [No brain at all.](https://youtu.be/VORcO3K8L2A)

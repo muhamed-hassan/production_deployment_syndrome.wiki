@@ -18,6 +18,16 @@ They do not build a well designed stable trusted verified `production environmen
 
 ![creepy-clown-face-on-white-background-free-vector](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/6b2102b6-4bc7-42f7-adb3-a97d34e45d9e)
 
+![77b2802c-f8de-458b-8de5-6485134d0adb_3474x1564](https://github.com/muhamed-hassan/safe_planet/assets/17825804/cb7e25cc-c0b2-4091-a70e-71c0784227e8)
+
+![e4fbb07b8f2858e4f0b82a9f11f9ef21](https://github.com/muhamed-hassan/safe_planet/assets/17825804/83c748e7-d60c-42ca-882b-eb941a9272c9)
+
+![gof-design-patterns-l](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ce9332dc-e862-4d5e-ab27-2a543f13a165)
+
+![grasp-patterns-general-responsibility-assignment-software-patterns-l](https://github.com/user-attachments/assets/946dbf91-003a-4443-9ddf-c3f1431c51e2)
+
+![GSc3lj7WoAA7hFo](https://github.com/user-attachments/assets/8c39974e-9238-4056-b33c-f123a1addbad)
+
 ***
 
 ### [متلازمة انفصام الشخصية](https://en.wikipedia.org/wiki/Schizophrenia)

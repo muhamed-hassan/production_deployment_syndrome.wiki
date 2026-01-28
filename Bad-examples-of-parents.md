@@ -102,7 +102,6 @@
     - [fake stories to steal money AKA hgs](https://youtu.be/Ib0XU3XPXl4)
     - [Teaching the kids unusual vocabularies of their native language which is unrecognized to other humans.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/unusual-vocabularies)
     - [Living in a fantasy world unlike the civilized life which have been taught to us along the history from the prophets and still 😇](https://youtu.be/0KSOMA3QBU0)
-    - [Animal barn habit AKA zreba](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/animal-barn-habit)
     - [WTF ???](https://youtu.be/DrGK6oAH4xk)
     - [Uneducated Family ❌ which violates it's privacy 🛡 and bring that down to the kids](https://youtu.be/R1gaK1XoP2E)
     - [What the fuck???](https://youtu.be/8AGKfwH477c)

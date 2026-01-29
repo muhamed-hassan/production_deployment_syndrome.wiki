@@ -11,7 +11,6 @@
 
 When whores 😻 💋 💘 🤡 🥳 are around, they can act like this [great 🤟 fucken movie](https://youtu.be/2tc-RPjZRm8).
 
-
 ***
 
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/7bc51a6e-d73e-4ccf-bd14-be366b7479fb)

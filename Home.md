@@ -1,3 +1,19 @@
+# karate-syndrome 
+
+![giphy (3)](https://github.com/user-attachments/assets/7c8b2c1b-3158-4eeb-bdfa-4154f4e5ddea)
+![giphy (1)](https://github.com/user-attachments/assets/9b632733-3d8e-4a54-83e7-88e460ad39c9)
+
+![giphy (2)](https://github.com/user-attachments/assets/2710ce12-ce80-4663-86e3-ff8500d06c83)
+
+![giphy (4)](https://github.com/user-attachments/assets/737cbda3-cfb0-40c2-bef0-b8017ba0b862)
+
+![giphy](https://github.com/user-attachments/assets/72fc1d61-e3c6-4608-a2c8-bbbf2ea7ca62)
+
+When whores 😻 💋 💘 🤡 🥳 are around, they can act like this [great 🤟 fucken movie](https://youtu.be/2tc-RPjZRm8).
+
+
+***
+
 ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/7bc51a6e-d73e-4ccf-bd14-be366b7479fb)
 
 Due to uneducated stuff AKA terrorists (thieves) 🤐, the project will last till `judgement day` (status: ongoing 🤪), because of inventing fucken things not based on any scientific background when start developing enterprise-information-systems based on the main specialization java-backend as mentioned before.

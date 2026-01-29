@@ -1,4 +1,4 @@
-# karate-syndrome 
+# karate-syndrome 🥚 😻 🤓 🤫 🤡 🥳 😱 💩 👎 🐥 🐲 🍼 🏆 🎁 🥇 🥋 🧸 🎪 ❌
 
 ![giphy (3)](https://github.com/user-attachments/assets/7c8b2c1b-3158-4eeb-bdfa-4154f4e5ddea)
 ![giphy (1)](https://github.com/user-attachments/assets/9b632733-3d8e-4a54-83e7-88e460ad39c9)

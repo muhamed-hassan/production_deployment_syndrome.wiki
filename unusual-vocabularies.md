@@ -24,5 +24,3 @@ Besides being-to-the-point ✅ is what should be done UNLIKE the disabled-people
 ![THINK-acronym-819x1024](https://user-images.githubusercontent.com/17825804/225908061-f217a0e0-975e-4d1c-b7cd-4cd8d5733c4c.jpg)
 
 ![Speaking+3)+Be+considerate+of+others’+feelings+4)+Be+Open+and+Honest](https://user-images.githubusercontent.com/17825804/225908099-4f1e346d-322d-4dea-80c9-916aa18acfbc.jpg)
-
-![3](https://user-images.githubusercontent.com/17825804/225908135-0888c4c3-895c-4582-a89a-3f5459998d26.png)

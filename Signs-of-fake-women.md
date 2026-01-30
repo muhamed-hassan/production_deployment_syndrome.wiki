@@ -26,20 +26,7 @@
 
 * Does not cut her nails regularly
 
-* She has a brain malfunctioning as:
-  - [saying illogical unconnected things during her normal talking](https://en.wikipedia.org/wiki/Antisocial_personality_disorder)
-  - suffering from [ADHD](https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder)
-  - suffering from [ASD](https://en.wikipedia.org/wiki/Autism)
-  - suffering from [OCD](https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder)
-  - suffering from [SAD](https://en.wikipedia.org/wiki/Social_anxiety_disorder)
-  - suffering from [NPD](https://en.wikipedia.org/wiki/Narcissistic_personality_disorder)
-  - suffering from [homosexuality](https://en.wikipedia.org/wiki/Homosexuality)
-  - suffering from [stuttering](https://en.wikipedia.org/wiki/Stuttering)
-  - suffering from [paranoia](https://en.wikipedia.org/wiki/Paranoia)
-  - suffering from [schizophrenia](https://en.wikipedia.org/wiki/Schizophrenia)
-  - suffering from [hubris](https://en.wikipedia.org/wiki/Hubris)
-  - suffering from [vanity](https://en.wikipedia.org/wiki/Vanity)
-  - suffering from [selfishness](https://en.wikipedia.org/wiki/Selfishness)
+* She has a [brain malfunctioning](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Brain-malfunctioning).
 
 * Her appearance causes panic to you as thugs because it irritates your instincts as clothes, body shape, ... etc
   - An [eccentric](https://en.wikipedia.org/wiki/Eccentricity_(behavior)) person

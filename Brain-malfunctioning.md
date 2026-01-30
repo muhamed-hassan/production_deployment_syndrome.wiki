@@ -13,3 +13,12 @@
   - [hubris](https://en.wikipedia.org/wiki/Hubris)
   - [vanity](https://en.wikipedia.org/wiki/Vanity)
   - [selfishness](https://en.wikipedia.org/wiki/Selfishness)
+
+***
+
+![Conversation](https://github.com/user-attachments/assets/f3dad517-deff-44ea-8909-d7b4e2084eed)
+
+![psychology-explains-what-it-really-means-when-someone-constantly-interrupts-others-while-theyre-speaking](https://github.com/user-attachments/assets/d2a1cacf-fda3-43d6-b74d-f9b699edc6cd)
+
+![some-people-talk-incredibly-loudly-what-that-reveals-about-their-character](https://github.com/user-attachments/assets/e056245b-c096-4a3c-8095-e31974971793)
+

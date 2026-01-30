@@ -1,0 +1,15 @@
+* As [saying illogical unconnected things during her normal talking](https://en.wikipedia.org/wiki/Antisocial_personality_disorder)
+
+* As suffering from:
+  - [ADHD](https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder)
+  - [ASD](https://en.wikipedia.org/wiki/Autism)
+  - [OCD](https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder)
+  - [SAD](https://en.wikipedia.org/wiki/Social_anxiety_disorder)
+  - [NPD](https://en.wikipedia.org/wiki/Narcissistic_personality_disorder)
+  - [homosexuality](https://en.wikipedia.org/wiki/Homosexuality)
+  - [stuttering](https://en.wikipedia.org/wiki/Stuttering)
+  - [paranoia](https://en.wikipedia.org/wiki/Paranoia)
+  - [schizophrenia](https://en.wikipedia.org/wiki/Schizophrenia)
+  - [hubris](https://en.wikipedia.org/wiki/Hubris)
+  - [vanity](https://en.wikipedia.org/wiki/Vanity)
+  - [selfishness](https://en.wikipedia.org/wiki/Selfishness)

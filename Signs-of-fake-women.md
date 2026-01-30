@@ -38,6 +38,16 @@
 
 # Wives of fagots and her illegal parents might sell her in sex-shops if they have shortage in their fake money:
 
+![Dd-portrait](https://github.com/user-attachments/assets/83120df3-e11d-452a-a282-872086096358)
+
+![inge-women-with-tattoos](https://github.com/user-attachments/assets/43ebd788-3c2a-434d-aadf-1332a1421f7d)
+
+![Sixty-and-Me_Tattoos-for-older-women-a-surprising-new-trend](https://github.com/user-attachments/assets/f274fd30-3b82-41bf-b242-0793b0ae13f5)
+
+![Νίκη-Χάγια-Women-with-Tattoos](https://github.com/user-attachments/assets/5f494993-57db-4d13-916e-ae259ed85def)
+
+![wp6579900-tattoo-girls-wallpapers](https://github.com/user-attachments/assets/03f30d5a-302c-426f-9c90-4af8563f69d6)
+
 ![l-intro-1695656613](https://github.com/user-attachments/assets/50b20877-c9d5-4f0d-8b79-b800a4db86fa)
 
 ![red-nail-varnish-11ml-02](https://github.com/user-attachments/assets/5f149892-bb9b-485f-9254-488e27b2a581)

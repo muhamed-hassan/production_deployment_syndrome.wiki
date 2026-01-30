@@ -28,6 +28,8 @@
 
 * She has a [brain malfunctioning](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Brain-malfunctioning).
 
+* Has tattoos over her body.
+
 * Her appearance causes panic to you as thugs because it irritates your instincts as clothes, body shape, ... etc
   - An [eccentric](https://en.wikipedia.org/wiki/Eccentricity_(behavior)) person
 

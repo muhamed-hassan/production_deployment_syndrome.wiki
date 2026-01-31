@@ -21,7 +21,7 @@ There is no manual-verified-information-system in the [**_private_**](https://en
 
 Just milk bottles 🍼 🤭 can be found there which is known as Product Model 👻 🙈 🙉 🙊 that applies [SAAS Theory](https://en.wikipedia.org/wiki/Software_as_a_service). Only manual-verified-information-system AKA accredited-paper-document-system 📚 🖊 🗂 via proven science taught inside a [LEGAL university](https://en.wikipedia.org/wiki/University) can be found within legal entities who follow [governing system](https://en.wikipedia.org/wiki/Government) rules and laws like banks who are controlled via the central bank, governmental services, ..., etc.
 
-[WTF is scientist 🏳️‍🌈](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/WTF-is-scientist).
+[WTF is scientist 🏳️‍🌈](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/scientist‐syndrome).
 
 ***
 

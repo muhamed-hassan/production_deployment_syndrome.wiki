@@ -19,7 +19,9 @@ Due to uneducated stuff AKA terrorists (thieves) 🤐, the project will last til
 
 There is no manual-verified-information-system in the [**_private_**](https://en.wikipedia.org/wiki/Uncontacted_peoples) to start with for full automation using technology later and a [lot of misinformation and mix of unnecessary roles (titles) 🤣 😂 😁 🤔](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents). 
 
-Just milk bottles 🍼 🤭 can be found there which is known as Product Model 👻 🙈 🙉 🙊 that applies [SAAS Theory](https://en.wikipedia.org/wiki/Software_as_a_service). Only manual-verified-information-system AKA accredited-paper-document-system 📚 🖊 🗂 via proven science taught inside a [LEGAL university](https://en.wikipedia.org/wiki/University) can be found within legal entities who follow [governing system](https://en.wikipedia.org/wiki/Government) rules and laws like banks who are controlled via the central bank, governmental services, ...
+Just milk bottles 🍼 🤭 can be found there which is known as Product Model 👻 🙈 🙉 🙊 that applies [SAAS Theory](https://en.wikipedia.org/wiki/Software_as_a_service). Only manual-verified-information-system AKA accredited-paper-document-system 📚 🖊 🗂 via proven science taught inside a [LEGAL university](https://en.wikipedia.org/wiki/University) can be found within legal entities who follow [governing system](https://en.wikipedia.org/wiki/Government) rules and laws like banks who are controlled via the central bank, governmental services, ..., etc.
+
+[WTF is scientist 🏳️‍🌈](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/WTF-is-scientist).
 
 ***
 
@@ -100,7 +102,4 @@ You can identify rabbles with this syndrome. Sometimes they claim the can contro
 
 ![giphy (2)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/cd8000cb-3af9-4474-9d4e-13f08f5a060a) ![giphy](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/30f566b5-428f-465f-91ff-f95a8d91e591) ![giphy (1)](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/09adf702-1ddf-4978-8d16-a71c603b236a)
 
-***
-
-# [WTF is scientist 🏳️‍🌈](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/WTF-is-scientist)
 

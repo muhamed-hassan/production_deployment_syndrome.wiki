@@ -4,6 +4,8 @@
 
 Watch out from [mother-fuckers-syndrome ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Extraversion_and_introversion). Just be a normal-educated-human ✅ 🌍 💯 not an asshole ☠. 
 
+![giphy (1)](https://github.com/user-attachments/assets/eba210a6-a589-49ac-9aa3-5ffab6040bfb) ![giphy (2)](https://github.com/user-attachments/assets/3a226253-6500-4b32-95d7-a83d51ede33c) ![giphy (3)](https://github.com/user-attachments/assets/9bf88c46-ae0e-4324-b7e8-e40a3b688214) ![giphy](https://github.com/user-attachments/assets/6e76e403-e1ee-485d-8446-8b0a643dc887)
+
 In reality, SCIENTIST is called an [employee ✅ 🌍 💯](https://simple.wikipedia.org/wiki/Employee) with a [PHD degree](https://en.wikipedia.org/wiki/Doctor_of_Philosophy) who works for [UN 🌍](https://en.wikipedia.org/wiki/United_Nations) [R&D](https://en.wikipedia.org/wiki/Research_and_development) centers. This employee is re-using the science ✅ 🌍 💯 wisely which is specialized in it, NOT doing inventions 🤪 🤡 as savage-barbarians do.
 
 It has the [symptoms](https://en.wikipedia.org/wiki/Signs_and_symptoms) of [fagots](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) or [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women), if **employee term** is not recognized inside its [brain](https://youtu.be/tuSbQ8osGPc?si=ZULLXRWdv-ZfWmUa). So you can find it lacks the proper communication skills as claiming a continues [alzheimer 🤪 🤡](https://en.wikipedia.org/wiki/Alzheimer%27s_disease).

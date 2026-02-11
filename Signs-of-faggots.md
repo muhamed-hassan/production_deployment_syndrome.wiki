@@ -29,6 +29,8 @@
 
 * Does not cut his nails regularly
 
+* [Not wearing the underwear (underpants)](https://github.com/muhamed-hassan/self-care/wiki/Bad-examples-of-underwear-for-faggots)
+
 * He has a [brain malfunctioning](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Brain-malfunctioning).
 
 * Has tattoos over his body.

@@ -62,17 +62,3 @@
 ![pexels-ralph-rabago-3214784](https://github.com/user-attachments/assets/92bcf07b-49bd-49ad-850f-46b93ebf50eb)
 
 ![Sikh_man,_Agra_10](https://github.com/user-attachments/assets/7b0dbd85-fb02-41e1-92bd-942f00714eda)
-
-![lgbt-pride-parade-london-2017](https://github.com/user-attachments/assets/0efccaa8-c31f-44ba-bf7c-446ff12fe955)
-
-![132b6a1d1e8551e4ed4d1b3d88b16b90 27](https://github.com/user-attachments/assets/59808e86-5dd6-46c4-a6d5-a4eb60c4c208)
-
-![preview](https://github.com/user-attachments/assets/c98c3176-9537-4941-8269-7bfa05f45f6a)
-
-![03](https://github.com/user-attachments/assets/0fcab4e2-73df-417d-b174-96d794ef2143)
-
-![12](https://github.com/user-attachments/assets/46969994-a851-4fc1-8645-c2f9969ceef5)
-
-![14](https://github.com/user-attachments/assets/503236ba-2466-4f4a-a819-f5e9b07121ac)
-
-![azaylia-sen-jackylyn-wallace-naked-pool-bikini-playboy-25](https://github.com/user-attachments/assets/17ddd67f-a579-4d09-833a-02b37e62514a)

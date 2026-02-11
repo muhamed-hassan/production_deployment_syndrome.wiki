@@ -38,7 +38,7 @@
 ***
 ***
 
-# Wives of fagots and her illegal parents might sell her in sex-shops if they have shortage in their fake money:
+# Wives of faggots and her illegal parents might sell her in sex-shops if they have shortage in their fake money:
 
 ![Dd-portrait](https://github.com/user-attachments/assets/83120df3-e11d-452a-a282-872086096358)
 

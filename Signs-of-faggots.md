@@ -1,4 +1,4 @@
-# Signs of fagots that belong to gangs and can not represent good men in marriage: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
+# Signs of faggots that belong to gangs and can not represent good men in marriage: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
 
 * He always show negative [body language](https://en.wikipedia.org/wiki/Body_language)
 

@@ -50,7 +50,7 @@
 
 ![wp6579900-tattoo-girls-wallpapers](https://github.com/user-attachments/assets/03f30d5a-302c-426f-9c90-4af8563f69d6)
 
-![l-intro-1695656613](https://github.com/user-attachments/assets/50b20877-c9d5-4f0d-8b79-b800a4db86fa)
+![1613141312-1612977736210089-pjimage-1](https://github.com/user-attachments/assets/0bb256cf-e593-482d-b199-32afee9cce6d)
 
 ![red-nail-varnish-11ml-02](https://github.com/user-attachments/assets/5f149892-bb9b-485f-9254-488e27b2a581)
 

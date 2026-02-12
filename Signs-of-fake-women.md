@@ -66,7 +66,7 @@
 
 ![6e56f771fb07d208c3ef1d522a3867e1c3073be0_high](https://github.com/user-attachments/assets/8d577290-7304-4f52-98aa-02695b287922)
 
-![9c5ab577-a821-4f3c-a2fb-607146763c5e](https://github.com/user-attachments/assets/5e8638a8-8bb6-4327-b4e0-8aa9a80cffa3)
+![FbUzlugVEAMWZp7](https://github.com/user-attachments/assets/61ebc7c8-189e-4e5e-99d5-3b4b75630fc0)
 
 ![18ec56dc58847d026607f3917c9f6151](https://github.com/user-attachments/assets/30b4f0eb-f5e5-44e3-b023-775913fe31a0)
 

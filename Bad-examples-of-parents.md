@@ -113,7 +113,6 @@
     - **Mother fuckers parents**
       -  [who seizing their kids capabilities.](https://youtu.be/9K6pMrUXsUs)
       - [who forcing kids on working within illegal jobs](https://youtu.be/Wh3KS1cR7is)
-    - [Result of illegal marriage in action](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Fagots-inside-Information-Technology-and-Software-Industry-Across-the-Globe)
     - [Crazy countryside savage parents.](https://www.youtube.com/playlist?list=PLaCGDH6_Ev57WkFvfLJuxEPH0CcG-Hlwu)
     - [Sample crazy mothers of countryside savage people.](https://youtu.be/rQXPqhQWnJk)
     - [Ignorance that branding to petroleum products 🙀 🥋 🛢 ⛽ ⚗ ❌](https://www.youtube.com/watch?v=7Gdv5ywlIHE) instead of keeping [personal cleanness and hygiene 🤣](https://github.com/muhamed-hassan/self-care).

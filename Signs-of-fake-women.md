@@ -68,8 +68,6 @@
 
 ![FbUzlugVEAMWZp7](https://github.com/user-attachments/assets/61ebc7c8-189e-4e5e-99d5-3b4b75630fc0)
 
-![18ec56dc58847d026607f3917c9f6151](https://github.com/user-attachments/assets/30b4f0eb-f5e5-44e3-b023-775913fe31a0)
-
 ![12_7a02ca4b-dbca-43f4-9058-24c8d569c6bb](https://github.com/user-attachments/assets/aaa3361a-98a4-458a-83c6-7dd41fe97087)
 
 ![71yiGRDxQLL _AC_UY1000_](https://github.com/user-attachments/assets/102958eb-0c45-4ed0-8252-d59b77cf0532)
@@ -84,13 +82,7 @@
 
 ![TRACTR_-_STATIC_INSTAGRAM_POSTS_JULY_2023_1](https://github.com/user-attachments/assets/40d64d00-7b63-4f77-805a-7da0993723c0)
 
-![19c8e82cf102563ef909842e18fc90b7895acf36_high](https://github.com/user-attachments/assets/ebc5e45a-1b2b-4d12-82aa-a9db431b33a6)
-
-![93b9b400a1a6264eb650faa4cafe81fa9df41c8e_high](https://github.com/user-attachments/assets/1c2c7be4-938b-46b9-aa10-e12ba6d71bcb)
-
 ![1411048985_kim-kardashian-zoom](https://github.com/user-attachments/assets/09902f39-2f67-47ec-9fd3-a3958fcfd136)
-
-![dh594jh-ba7e80ae-e679-43b9-8eac-021eb47c64fd](https://github.com/user-attachments/assets/2d3cf83c-6ff5-48e1-8520-f22b7207e880)
 
 ![download](https://github.com/user-attachments/assets/7bd3441d-fb80-404a-93dc-535f7317740e)
 

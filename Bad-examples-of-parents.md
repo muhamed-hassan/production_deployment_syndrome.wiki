@@ -25,6 +25,7 @@
 * [Intervention in internal affairs of other countries while they're unemployed and playing a lot as kids 🙄](https://youtu.be/k1ULYylnVvg)
 * [Thieves who stole a country's land](https://www.youtube.com/watch?v=VBIQHiyZmt4)
 * [Result of private-education in action ???](https://youtu.be/XmpaSADK1mY)
+* [The result of not reusing communication skills with others AKA bad manners as thugs](https://www.youtube.com/@AlFrenga).
   - [sample of a private-university who wants to use their savage force to rule the country that belongs to ISIS](https://youtu.be/7b1SNYzQvvQ)  
 * [Prostitution](https://www.youtube.com/watch?v=xOo8BiSLVSE)
   - [WTF 0](https://youtu.be/aIAkzSkePyc)

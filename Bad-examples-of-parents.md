@@ -1,6 +1,4 @@
-# [Warriors Signature 🤣 😉 🤗 😏 🙀](https://www.youtube.com/watch?v=XG2debKGves)
-
-* [Gangs got mad from the mark.](https://youtu.be/29kjvAey-EM) 
+# [Warriors Signature 🤣 😉 🤗 😏 🙀](https://youtu.be/29kjvAey-EM)
 
 * [Greetings to warriors, little sluts.](https://youtu.be/BoN-rkcb6v8)
 
@@ -8,21 +6,18 @@
 
 ## [Just like animals](https://www.youtube.com/watch?v=qpgTC9MDx1o) AND [hypocrites in action](https://youtu.be/J3UesvwWdlA)
 
-  * [Some documentaries for your brain cells growth](https://www.youtube.com/playlist?list=PL8WDfn06DASnul6oR5Xra6UrIG_3b_MKa)
+## [Bad example ❌](https://www.youtube.com/watch?v=OZqGXbWlpbQ) of people who do not know their [human rights](https://en.wikipedia.org/wiki/Human_rights) yet besides [countryside savage people](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) who inject 💉 [poisoned thoughts 💩](https://en.wikipedia.org/wiki/Terrorism) inside their brain 🧠 to do such thing. So take care 🛡 ⛔ 🚫. If you want to take your right or express yourself, then there is a legal channels to do that through a [governing system](https://en.wikipedia.org/wiki/Government) that manages a [country](https://en.wikipedia.org/wiki/Country) not as savage brainless people ☠.
 
-## [Bad example ❌](https://www.youtube.com/watch?v=OZqGXbWlpbQ) of people who do not know their [human rights](https://en.wikipedia.org/wiki/Human_rights) yet besides [countryside savage people](https://en.wikipedia.org/wiki/Uncontacted_peoples) who inject 💉 [poisoned thoughts 💩](https://en.wikipedia.org/wiki/Terrorism) inside their [brain 🧠](https://en.wikipedia.org/wiki/Human_brain) to do such thing. So take care 🛡 ⛔ 🚫. If you want to take your right or express yourself, then there is a legal channels to do that through a [governing system](https://en.wikipedia.org/wiki/Government) that manages a [country](https://en.wikipedia.org/wiki/Country) not as [savage people](https://en.wikipedia.org/wiki/Uncontacted_peoples).
+**`FYI / FYA:`** [protesters (disbelievers)](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/fake-employees-of-private%E2%80%90sector) are the dogs of **private-sector** because they apply their agendas per country. They hire them using their fake money. They use people with no registration papers besides their [**fake employees**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/fake-employees-of-private%E2%80%90sector) that take multiple forms whether [employees in their companies or supporters](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/fake-employees-of-private%E2%80%90sector) to them during any kind of official elections and others. Just check their illegal actions and their nasty thoughts. WTF they're saying during their protests. So you can be aware why both police and military fight them per country. You shall notice the signs of [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-faggots) and [faggots](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) on those dangerous things ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌.
 
-**`FYI / FYA:`** [protesters (disbelievers)](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/fake-employees-of-private%E2%80%90sector) are the dogs of **private-sector** because they apply their agendas per country. They hire them using their fake money. They use people with no registration papers besides their [**fake employees**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/fake-employees-of-private%E2%80%90sector) that take multiple forms whether [employees in their companies or supporters](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/fake-employees-of-private%E2%80%90sector) to them during any kind of official elections and others. Just check their illegal actions and their nasty thoughts. WTF they're saying during their protests. So you can be aware why both police and military fight them per country. You shall notice the signs of [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) and [fagots](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) on those dangerous things ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌.
-
-* [Gangs fights part 1](https://youtu.be/FD4Wc8Wx5mQ)
+* [Gangs fights part 1](https://www.youtube.com/watch?v=37wpXv-Y0hI)
 * [Gangs fights part 2](https://youtu.be/bjj61p3IO3Y)
 * [Conquering the governing system via ignorance 🤣 without using the democracy of election in everything](https://youtu.be/yza1qZ2NEBY)
 * [Manipulating people's emotions to control them later in destructive actions](https://youtu.be/RDenL-vctUk)
-  - [How the fuck this old-pitch had gathered this large number of sheeps to corrupt the public roads and other landmarks](https://youtu.be/rEVvC0v2ewE)
+  - [How the fuck this old-pitch had gathered this large number of sheeps to corrupt the public roads and other landmarks](https://www.youtube.com/watch?v=7N66Zxo46nw)
 * [Due to their ignorance, they refer to a part of the governing system wrongly](https://youtu.be/wf-9CmIouM4)
   - [WTF, seeking civilization while it exists via a governing system 🤣](https://youtu.be/omX2HhjUUYs)
   - [Talks at night clubs 🛡 ✋ -> A.C.A.B 🎉](https://www.youtube.com/watch?v=nVG4TGHLzGo)
-* [Intervention in internal affairs of other countries while they're unemployed and playing a lot as kids 🙄](https://youtu.be/k1ULYylnVvg)
 * [Thieves who stole a country's land](https://www.youtube.com/watch?v=VBIQHiyZmt4)
 * [Result of private-education in action ???](https://youtu.be/XmpaSADK1mY)
 * [The result of not reusing communication skills with others AKA bad manners as thugs](https://www.youtube.com/@AlFrenga).
@@ -30,16 +25,14 @@
 * [Prostitution](https://www.youtube.com/watch?v=xOo8BiSLVSE)
   - [WTF 0](https://youtu.be/aIAkzSkePyc)
   - [WTF 1](https://youtu.be/FjBd_rvZr4U)
-* [Materialized weapons as their fake money](https://youtu.be/lrYZv8qq6fk)
+* [Illegal weapons as their fake money](https://youtu.be/lrYZv8qq6fk)
   - [The origin of their business](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#money-laundering)
 
 ### [Video 0](https://www.youtube.com/watch?v=L04StAP1VzU)
-* Unrecognized words in [Arabic](https://en.wikipedia.org/wiki/Arabic) which its their [native language](https://en.wikipedia.org/wiki/First_language).
+* Unrecognized words in Arabic which its their native language.
   - [i 0](https://youtu.be/y0kopg7SLG4)
-  - [i 1](https://youtu.be/1Fq2Akyyiy8) 
-  - [i 2](https://youtu.be/42EUyK3yXlY)
-  - [i 3](https://youtu.be/cvYw0QVwwg8)
-* How the fuck an [application (program)](https://en.wikipedia.org/wiki/Computer_program) can be built to support people in their life while they're speaking unrecognized [human language](https://en.wikipedia.org/wiki/Language)???? 
+  - [i 1](https://youtu.be/42EUyK3yXlY)
+* How the fuck an application (program) can be built to support people in their life while they're speaking unrecognized human language???? 
 
 ### [Video 1](https://www.youtube.com/watch?v=kGM4uYZzfu0)
 
@@ -86,7 +79,6 @@
     - [i 14](https://youtu.be/nbbJ2zmV6P0)
     - [i 15](https://youtu.be/EWGnXo0oEC0)
     - [i 16](https://youtu.be/1f0enCseRtg)
-    - [How comes ???](https://www.youtube.com/playlist?list=PL29BtMxD7i6Bx4jc7pv884ZgFx6BbP5qj)
     - [Working without a university degree in information technology industry ❌](https://youtu.be/t5163nmV_2Y)
       - FYI/FYA => Kids shall take their time in [legal education](https://en.wikipedia.org/wiki/Education) to get a [university degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree) to know their [rights](https://en.wikipedia.org/wiki/Human_rights) well, so they can add a positive value to the society without turning into terrorists and criminals as the case now globally.
     - [Vague demands in illegal marriage](https://youtu.be/76V1oOQ7QTk)
@@ -116,10 +108,7 @@
   - [Crazy kids 9](https://www.youtube.com/watch?v=3Db6t_bySco)
   - [Crazy kids 10](https://youtu.be/4NPf8tH78Hg)
   - [Saklna wi estlwa7 🥚 🍳 AKA sharamet](https://youtu.be/6FlLp-lEwW8)
-* [X 4](https://youtu.be/EpeN8VozPlo)
-  - Mama and papa have no existence at all 💩.
   - [No brain at all.](https://youtu.be/VORcO3K8L2A)
-  - [Sad reality to reach wealth quickly.](https://youtu.be/fQSTAk3FWcU)
 * [X 5](https://www.youtube.com/watch?v=cMshPNOXIfo)
 * [X 6](https://www.youtube.com/watch?v=uwE73l8H1ww)
   - Business owners mentality and the extension of their families globally. 

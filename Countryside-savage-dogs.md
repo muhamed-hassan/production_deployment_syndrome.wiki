@@ -25,14 +25,14 @@
 ***
 
 # [How mother fuckers get started their shit in the public](https://youtu.be/7YVydzZHU6U)
+
 * [Item 0](https://youtu.be/ylBly0NfCLU)
+
 * [Item 1](https://youtu.be/sV9-4BI5Gss)
-* [Item 2](https://youtu.be/jJ6bwd55WTU)
-* [Item 3](https://youtu.be/Sp1TtLY5cNk)
-* [Item 4](https://youtu.be/edx7gm04pC8)
-* [Item 5](https://youtu.be/3sg72bcVRPQ)
-* [Item 6](https://youtu.be/WrUiWF9poxo)
-* [Item 7](https://www.youtube.com/watch?v=zhmlEB1nwpo)
+
+* [Item 2](https://youtu.be/WrUiWF9poxo)
+
+* [Item 3](https://www.youtube.com/watch?v=zhmlEB1nwpo)
 
 ***
 

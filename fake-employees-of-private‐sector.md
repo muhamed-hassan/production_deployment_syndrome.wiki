@@ -93,8 +93,6 @@
 
 ![the-best-way-to-destress-at-work](https://github.com/user-attachments/assets/e3fb8c92-dafe-4bde-9b39-3104ea3c320e)
 
-![this-office-has-a-corporate-style-that-is](https://github.com/user-attachments/assets/fd248bb8-00bf-4230-ad6f-49e4aaf827b4)
-
 ![tina-kay-keeps-her-coworker-on-a-short-leash](https://github.com/user-attachments/assets/ad69fca2-e144-4fea-8d2b-b719070054de)
 
 ![1645191394_6-titis-org-p-nude-at-work-erotika-6](https://github.com/user-attachments/assets/217017eb-2305-406b-aee6-e354cae40e11)

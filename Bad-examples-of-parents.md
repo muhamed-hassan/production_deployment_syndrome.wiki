@@ -134,6 +134,8 @@
 
 * [s1](https://www.youtube.com/shorts/lqt_e-JsSy0)
 
+* [s2](https://www.youtube.com/shorts/p4h1m-1DA-M)
+
 ***
 
 # [Samples of countryside savage dogs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Countryside-savage-dogs)

@@ -56,3 +56,19 @@
 
 ![sexual-banner](https://github.com/user-attachments/assets/1c90fa6b-ce0a-42cb-a5ca-d7a225329581)
 
+***
+***
+
+# Toxic workplace environment:
+
+![toxic-work-environment-infographic](https://github.com/user-attachments/assets/7ab2d9e7-7da9-4ff2-914e-3f64de9bbff1)
+
+![what_are_signs_of_a_toxic_work_culture](https://github.com/user-attachments/assets/c40edf47-4a80-4748-a6f3-2a9e5dcdec12)
+
+![Happy-collegues-working-on-project-together-workplace-environments](https://github.com/user-attachments/assets/b343b994-61f0-4642-9f0d-d3cebbeaae23)
+
+![pexels-yankrukov-7640814-scaled](https://github.com/user-attachments/assets/57174885-0a52-4bf4-ba74-c34bdeb15bb3)
+
+![Toxic-Work-Environment-11 5 20-1920x1080](https://github.com/user-attachments/assets/642c1709-41a2-4e17-b972-7b463194205d)
+
+

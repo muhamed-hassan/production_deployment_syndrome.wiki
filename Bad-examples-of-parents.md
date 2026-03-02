@@ -47,15 +47,13 @@
 
 ### [Video 3](https://www.youtube.com/watch?v=YnlIQLgVRl0)
 
-### [Video 4](https://www.youtube.com/watch?v=38jgSfqd_8I)
-* [**Mo7n** AKA crazy people who are living in a fantasy world that is not connected to reality.](https://www.youtube.com/watch?v=cXNrylM3b5E)
-  - [i 0](https://youtu.be/uphte4_UTRY)
-  - [i 1](https://youtu.be/MHgBhgJOO4s)
-  - [i 2](https://youtu.be/0P-7Z-1zl64)
-  - [i 3](https://youtu.be/1HohowcPOGg)
-  - [i 4](https://youtu.be/7DtGNaKjOE0)
-  - [i 5](https://www.youtube.com/watch?v=QNXthDc-4zU)
-  - [i 6](https://youtu.be/_Jch0GCKgy0)
+### [**Mo7n** AKA crazy people who are living in a fantasy world that is not connected to reality.](https://www.youtube.com/watch?v=cXNrylM3b5E)
+* [i 0](https://youtu.be/uphte4_UTRY)
+* [i 1](https://youtu.be/MHgBhgJOO4s)
+* [i 3](https://youtu.be/1HohowcPOGg)
+* [i 4](https://youtu.be/7DtGNaKjOE0)
+* [i 6](https://youtu.be/_Jch0GCKgy0)
+* [Fighting cats](https://www.youtube.com/watch?v=QNXthDc-4zU)
 * [Ta3ress in depth](https://www.youtube.com/watch?v=POYw3rm_NGg)
 * [Sample of a slave-employee who has no qualifications with fake graduation certificate !!! => check the full movie for more details](https://www.youtube.com/watch?v=DMOBlEcRuw8)
 * [Falla7a 🤡 in workplace.](https://youtu.be/P8SoYTokl-s)
@@ -71,7 +69,7 @@
       - علم فراسة الفلاحين المعرصين غير مجدى فى الواقع ولابد من دراسة علم النفس بدلا من الاعتماد على جهل اليهود
         - [Psychology:](https://en.wikipedia.org/wiki/Psychology) The science of personality analysis NOT fucken rumors from the uneducated stuff.
           - **`FYI:`** Countryside savage dogs are raised in [barns](https://github.com/muhamed-hassan/self-care/wiki/animal-barn-habit) to be slaves as [rich people](https://github.com/muhamed-hassan/safe_planet/wiki#here-you-have-the-criminal-evidences-and-legal-proofs-on-the-terrorists-business-owners--across-the-globe-besides-the-extension-of-their-families-everywhere) who should throw money under their foots due to their ignorance and criminality level. 
-        - [Dreams](https://en.wikipedia.org/wiki/Dream) are direct messages from [Allah (the god of universe)](https://en.wikipedia.org/wiki/Allah), so do not misinterpret them by sharing with wrong people.
+        - [Dreams](https://en.wikipedia.org/wiki/Dream) are direct messages from Allah (the god of universe), so do not misinterpret them by sharing with wrong people.
       - [What the hell???](https://youtu.be/DtyF7-L_wIw)
     - [i 0](https://youtu.be/2itkFEXtMcE)
     - [i 1](https://youtu.be/Z9wtowvxN_4)
@@ -85,39 +83,29 @@
     - [i 9](https://youtu.be/iAtKvOWBHPE)
     - [i 10](https://youtu.be/E7n0BHCXpZE)
     - [i 11](https://youtu.be/TaMmaS4_D4w)
-    - [i 12](https://youtu.be/MvWjCPAbFIs)
-    - [i 13](https://youtu.be/Dot_rKeRKlE)
-    - [i 14](https://www.youtube.com/watch?v=Gw1zFQ-DkLM)
-    - [i 15](https://youtu.be/nbbJ2zmV6P0)
-    - [i 16](https://youtu.be/EWGnXo0oEC0)
-    - [i 17](https://youtu.be/BxnjYpj8SIo)
-    - [i 18](https://youtu.be/1f0enCseRtg)
-    - [i 19](https://youtu.be/-CTWcODu82Q)
-    - [i 20](https://www.youtube.com/playlist?list=PL29BtMxD7i6Bx4jc7pv884ZgFx6BbP5qj)
-    - [How comes ???](https://youtu.be/itAMazOukPY)
+    - [i 12](https://youtu.be/Dot_rKeRKlE)
+    - [i 13](https://www.youtube.com/watch?v=Gw1zFQ-DkLM)
+    - [i 14](https://youtu.be/nbbJ2zmV6P0)
+    - [i 15](https://youtu.be/EWGnXo0oEC0)
+    - [i 16](https://youtu.be/1f0enCseRtg)
+    - [How comes ???](https://www.youtube.com/playlist?list=PL29BtMxD7i6Bx4jc7pv884ZgFx6BbP5qj)
     - [Working without a university degree in information technology industry ❌](https://youtu.be/t5163nmV_2Y)
-      - FYI/FYA => Kids shall take their time in [legal education](https://en.wikipedia.org/wiki/Education) to get a [university degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree) to know their [rights](https://en.wikipedia.org/wiki/Human_rights) well, so they can add a positive value to the society without turning into terrorists and criminals as the case now.
+      - FYI/FYA => Kids shall take their time in [legal education](https://en.wikipedia.org/wiki/Education) to get a [university degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree) to know their [rights](https://en.wikipedia.org/wiki/Human_rights) well, so they can add a positive value to the society without turning into terrorists and criminals as the case now globally.
     - [Vague demands in illegal marriage](https://youtu.be/76V1oOQ7QTk)
-    - [Childhood issues as being fucked by dad](https://youtu.be/H6ihqXw3iqg)
-    - [fake stories to steal money AKA hgs](https://youtu.be/Ib0XU3XPXl4)
     - Teaching the kids [unusual vocabularies ❌](https://github.com/muhamed-hassan/safe_planet/wiki/unusual-vocabularies) of their native language which is unrecognized to other humans.
     - [Living in a fantasy world unlike the civilized life which have been taught to us along the history from the prophets and still 😇](https://youtu.be/0KSOMA3QBU0)
-    - [WTF ???](https://youtu.be/DrGK6oAH4xk)
     - [Uneducated Family ❌ which violates it's privacy 🛡 and bring that down to the kids](https://youtu.be/R1gaK1XoP2E)
     - [What the fuck???](https://youtu.be/8AGKfwH477c)
-    - Crazy mothers who can not recognize their [body](https://github.com/muhamed-hassan/self-care/wiki/Human-body) yet due to their [ignorance](https://en.wikipedia.org/wiki/Ignorance), so they start attacking kids considering them their [toys](https://youtu.be/QQSL2oQtNAQ) at home using various ways as [illegal marriage](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage) and working early to bring money to them before getting a suitable degree from a legal [education](https://en.wikipedia.org/wiki/Education) as [vocational](https://en.wikipedia.org/wiki/Vocational_education) or [university](https://en.wikipedia.org/wiki/University) one besides others ...
+    - Crazy mothers who can not recognize their [body](https://github.com/muhamed-hassan/self-care/wiki/Human-body) yet due to their [ignorance](https://en.wikipedia.org/wiki/Ignorance), so they start attacking kids considering them their toys at home using various ways as illegal marriage and working early to bring money to them before getting a suitable degree from a legal [education](https://en.wikipedia.org/wiki/Education) as [vocational](https://en.wikipedia.org/wiki/Vocational_education) or [university](https://en.wikipedia.org/wiki/University) one besides others ...
       - Forcing kids on [illegal marriage](https://youtu.be/_BQUQtkOtMI)
       -  يعنى مره مجنونة بتربى كتاكيت (حيوانات) فى البيت وبتطفشهم من غير ما تعرف نزلوا من الرحم بتاعها إزاى كأنهم خره على دماغ دين أمها
     - [Whore 😻](https://youtu.be/VZkOGJahBps)
     - ONLY slaves get sold in exchange of [something](https://youtu.be/q9xpyb6k_OE).
     - **Mother fuckers parents**
-      -  [who seizing their kids capabilities.](https://youtu.be/9K6pMrUXsUs)
+      - [who seizing their kids capabilities.](https://youtu.be/9K6pMrUXsUs)
       - [who forcing kids on working within illegal jobs](https://youtu.be/Wh3KS1cR7is)
-    - [Crazy countryside savage parents.](https://www.youtube.com/playlist?list=PLaCGDH6_Ev57WkFvfLJuxEPH0CcG-Hlwu)
     - [Sample crazy mothers of countryside savage people.](https://youtu.be/rQXPqhQWnJk)
     - [Ignorance that branding to petroleum products 🙀 🥋 🛢 ⛽ ⚗ ❌](https://www.youtube.com/watch?v=7Gdv5ywlIHE) instead of keeping [personal cleanness and hygiene 🤣](https://github.com/muhamed-hassan/self-care).
-  - [Crazy person supports ISIS in Lebanon.](https://www.youtube.com/watch?v=pAoMyoug274)
-    - ISIS is a general name of global terror gangs who hides under a religious cover regardless of its name.
   - [Crazy kids 0](https://youtu.be/b3v7dZOz1eo)
   - [Crazy kids 1](https://youtu.be/3cD8tRUHvHo)
   - [Crazy kids 2](https://youtu.be/7nUu5fizwjw)

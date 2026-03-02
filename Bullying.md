@@ -71,4 +71,10 @@
 
 ![Toxic-Work-Environment-11 5 20-1920x1080](https://github.com/user-attachments/assets/642c1709-41a2-4e17-b972-7b463194205d)
 
+![OJvQabsa8I6s8nGzEdbH8xAPZblLXxXaK-mnoakRFksKEK73P5zRjY](https://github.com/user-attachments/assets/1c39df71-d63f-450b-9184-b9514a435a3c)
 
+![0x0-webp](https://github.com/user-attachments/assets/00504c00-b397-4f73-9fd9-b0288aa6f33a)
+
+![boss-screaming-at-employee-in-office-toxic-work-environment-stockpack-adobe-stock-scaled](https://github.com/user-attachments/assets/da767ba0-e76a-466e-93c2-3d3f6a3f37e8)
+
+![Transgender-Business-Manager-Overlooking-Colleague-Working](https://github.com/user-attachments/assets/288a4210-ac3e-4dda-bb0b-dfe329009d1b)

@@ -60,18 +60,17 @@
 * [Sample of a slave-employee who has no qualifications with fake graduation certificate !!! => check the full movie for more details](https://www.youtube.com/watch?v=DMOBlEcRuw8)
 * [Falla7a 🤡 in workplace.](https://youtu.be/P8SoYTokl-s)
   - [Soon 😉](https://youtu.be/-ZhwV12DhrE)
-* [X 0](https://www.youtube.com/watch?v=06cZvaViwcg)
+* [Sample of feminists in action](https://youtu.be/f5wvuVDeFrM)
 * [X 1](https://www.youtube.com/watch?v=9A4_GnALZd4)
 * [X 2](https://youtu.be/bHwfzrpkRQs)
-* [X 3](https://youtu.be/FuaMg5o9sWQ)
-  - Outsiders. [Private education](https://en.wikipedia.org/wiki/Uncontacted_peoples) promotion regarding countryside savage people who promotes always to [extremism](https://en.wikipedia.org/wiki/Extremism)
+  - Outsiders. [Private education](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) promotion regarding countryside savage people who promotes always to [extremism](https://en.wikipedia.org/wiki/Extremism)
     - [Illegal families](https://en.wikipedia.org/wiki/Prostitution) says: طلب التوظيف عناية إسم مدير بعينه بدون الخضوع لإختبارات وظيفية
       - [Corrupted Citizen = Unqualified Employee = معرص ابن فلاحة جاهل إرهابي](https://en.wikipedia.org/wiki/Uncontacted_peoples)
         - ابن/بنت الناس -> ابن/بنت الزنا فى اللغة العربية ولا يصح تعليمها للأطفال 
           - تعنى شخص لا يعرف أباه وأمه و من المفترض أن يقال بإسم إبن/بنت الأب/الأم مباشرة  
       - علم فراسة الفلاحين المعرصين غير مجدى فى الواقع ولابد من دراسة علم النفس بدلا من الاعتماد على جهل اليهود
         - [Psychology:](https://en.wikipedia.org/wiki/Psychology) The science of personality analysis NOT fucken rumors from the uneducated stuff.
-          - **`FYI:`** Countryside savage dogs are raised in [barns](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/animal-barn-habit) to be slaves and consider people who [clean](https://github.com/muhamed-hassan/self-care) themselves as [rich people](https://github.com/muhamed-hassan/safe_planet/wiki#here-you-have-the-criminal-evidences-and-legal-proofs-on-the-terrorists-business-owners--across-the-globe-besides-the-extension-of-their-families-everywhere) who should throw money under their foots due to their ignorance and criminality level. 
+          - **`FYI:`** Countryside savage dogs are raised in [barns](https://github.com/muhamed-hassan/self-care/wiki/animal-barn-habit) to be slaves and consider people who [clean](https://github.com/muhamed-hassan/self-care) themselves as [rich people](https://github.com/muhamed-hassan/safe_planet/wiki#here-you-have-the-criminal-evidences-and-legal-proofs-on-the-terrorists-business-owners--across-the-globe-besides-the-extension-of-their-families-everywhere) who should throw money under their foots due to their ignorance and criminality level. 
         - [Dreams](https://en.wikipedia.org/wiki/Dream) are direct messages from [Allah (the god of universe)](https://en.wikipedia.org/wiki/Allah), so do not misinterpret them by sharing with wrong people.
       - [What the hell???](https://youtu.be/DtyF7-L_wIw)
     - [i 0](https://youtu.be/2itkFEXtMcE)

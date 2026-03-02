@@ -126,6 +126,9 @@
 
 ### Bad [playlist ❌](https://www.youtube.com/playlist?list=PLxUQsWVyaCPlMwMPMkP-re6wV8HKh0fwb)
 
+### SLUT that acts as an employee
+* [s0](https://www.youtube.com/watch?v=DYJl_HDGv5o)
+
 ***
 
 # [Samples of countryside savage dogs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Countryside-savage-dogs)

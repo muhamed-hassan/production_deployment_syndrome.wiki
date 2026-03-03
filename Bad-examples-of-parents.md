@@ -130,7 +130,9 @@
 
 # SLUT that acts as an employee 😻 🔞 🚨 🥳 🤥 🤡 🙊 🙉 🙈 😈 💘 💋
 
-Illegal surveillance from terrorists inside corporates who act as employees 😻 (fake employees with ZERO productivity 🥳) that actually do not work but spy on other real employees who do the work for blackmailing 🔞 purposes for instance.
+Illegal surveillance 😻 👀 from terrorists 🏳️‍🌈 inside corporates who act as employees 😻 (fake employees with ZERO productivity 🥳) that actually do not work but spy on other real employees who do the work for blackmailing 🔞 purposes for instance.
+
+Those fake employees ☠ are known by their bad attitude where they emit ❌ negative energy, [gossip ❌](https://en.wikipedia.org/wiki/Gossip) about coworkers, spread [rumors ❌](https://en.wikipedia.org/wiki/Rumor) in workplace, ..., etc.
 
 * [s0](https://www.youtube.com/watch?v=DYJl_HDGv5o)
 

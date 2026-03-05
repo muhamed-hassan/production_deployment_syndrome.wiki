@@ -27,6 +27,7 @@
   - [WTF 1](https://youtu.be/FjBd_rvZr4U)
 * [Illegal weapons as their fake money](https://youtu.be/lrYZv8qq6fk)
   - [The origin of their business](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#money-laundering)
+* [Sample of bullshit in corporates](https://www.youtube.com/@Gossipsonline1) 
 
 ### [Video 0](https://www.youtube.com/watch?v=L04StAP1VzU)
 * Unrecognized words in Arabic which its their native language.

@@ -1,3 +1,11 @@
+![79d71dc4-69ac-4dea-8b68-37c395518a11](https://github.com/user-attachments/assets/abf9bbbc-6212-4d8e-95b8-3b7029e0d88d)
+
+![86825l_1-webp](https://github.com/user-attachments/assets/fff5f844-6e39-4b55-a232-8da7ef828e8c)
+
+![tousled-professor-examining-samples-under-microscope-looking-surprised](https://github.com/user-attachments/assets/c046fad1-2083-4710-b3a0-9de049faf70c)
+
+![2f0f10ac-545b-4595-8481-76471e14d663](https://github.com/user-attachments/assets/df316d5d-6b48-48b3-8a24-86729b810f01)
+
 ![9164-alzheimers-disease](https://github.com/user-attachments/assets/e2113386-9296-46a9-bf62-eec5f39e0164)
 
 [**`Current scientist 🤓 term bullshit 💩 🏳️‍🌈`**](https://en.wikipedia.org/wiki/Scientist) is a definition of an [uneducated-whore](https://en.wikipedia.org/wiki/Autism).

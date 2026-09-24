@@ -35,6 +35,8 @@
 * Her appearance causes panic to you as thugs because it irritates your instincts as clothes, body shape, ... etc
   - An [eccentric](https://en.wikipedia.org/wiki/Eccentricity_(behavior)) person
 
+* Giving a tip to other thugs 🏳️‍🌈 is considering a sign of possessing fake money ☠.
+
 ***
 ***
 
